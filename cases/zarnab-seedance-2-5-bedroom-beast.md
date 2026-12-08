@@ -35,9 +35,9 @@ Maintain consistent character appearances, clothing, hairstyles, and facial feat
 
 ## Output
 
-[![Seedance 2.5 Bedroom Transformation Horror Short — play on EvalCases](https://files.evalcases.com/cases/zarnab-seedance-2-5-bedroom-beast/x-image-ab2878d537b5.jpg)](https://www.evalcases.com/cases/zarnab-seedance-2-5-bedroom-beast)
+[![Seedance 2.5 Bedroom Transformation Horror Short — watch on EvalCases](https://files.evalcases.com/cases/zarnab-seedance-2-5-bedroom-beast/x-image-ab2878d537b5.jpg)](https://www.evalcases.com/cases/zarnab-seedance-2-5-bedroom-beast)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/zarnab-seedance-2-5-bedroom-beast) · [Video file](https://files.evalcases.com/cases/zarnab-seedance-2-5-bedroom-beast/x-video-7b38b9a15959.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/zarnab-seedance-2-5-bedroom-beast)
 
 ---
 [Original post](https://x.com/Zarnab_with_Ai/status/2129770907183030533) by @Zarnab_with_Ai · added to EvalCases on 2026-12-07 · [View on evalcases.com](https://www.evalcases.com/cases/zarnab-seedance-2-5-bedroom-beast)

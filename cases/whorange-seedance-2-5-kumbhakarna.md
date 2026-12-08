@@ -13,9 +13,9 @@ whorange__ made a Seedance 2.5 Ramayana-inspired short on PixVerse in which drum
 
 ## Output
 
-[![Seedance 2.5 Kumbhakarna Wakes for Food — play on EvalCases](https://files.evalcases.com/cases/whorange-seedance-2-5-kumbhakarna/x-image-869826d8312e.jpg)](https://www.evalcases.com/cases/whorange-seedance-2-5-kumbhakarna)
+[![Seedance 2.5 Kumbhakarna Wakes for Food — watch on EvalCases](https://files.evalcases.com/cases/whorange-seedance-2-5-kumbhakarna/x-image-869826d8312e.jpg)](https://www.evalcases.com/cases/whorange-seedance-2-5-kumbhakarna)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/whorange-seedance-2-5-kumbhakarna) · [Video file](https://files.evalcases.com/cases/whorange-seedance-2-5-kumbhakarna/x-video-1f2b8ba5c81c.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/whorange-seedance-2-5-kumbhakarna)
 
 ---
 [Original post](https://x.com/whorange__/status/2129509195145974156) by @whorange__ · added to EvalCases on 2026-12-06 · [View on evalcases.com](https://www.evalcases.com/cases/whorange-seedance-2-5-kumbhakarna)

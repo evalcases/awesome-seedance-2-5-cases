@@ -13,9 +13,9 @@ abxxai said Seedance 2.5 nailed a Vox-style documentary, made in a Fish Creative
 
 ## Output
 
-[![Seedance 2.5 Vox-Style Documentary — play on EvalCases](https://files.evalcases.com/cases/abxxai-seedance-2-5-vox-documentary/x-image-e8248237368e.jpg)](https://www.evalcases.com/cases/abxxai-seedance-2-5-vox-documentary)
+[![Seedance 2.5 Vox-Style Documentary — watch on EvalCases](https://files.evalcases.com/cases/abxxai-seedance-2-5-vox-documentary/x-image-e8248237368e.jpg)](https://www.evalcases.com/cases/abxxai-seedance-2-5-vox-documentary)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/abxxai-seedance-2-5-vox-documentary) · [Video file](https://files.evalcases.com/cases/abxxai-seedance-2-5-vox-documentary/x-video-89983d4e9595.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/abxxai-seedance-2-5-vox-documentary)
 
 ---
 [Original post](https://x.com/abxxai/status/2129567838721757490) by @abxxai · added to EvalCases on 2026-12-06 · [View on evalcases.com](https://www.evalcases.com/cases/abxxai-seedance-2-5-vox-documentary)

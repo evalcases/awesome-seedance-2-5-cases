@@ -13,9 +13,9 @@ wiliam_web3 posted another Family Guy-style episode made with Seedance 2.5.
 
 ## Output
 
-[![Seedance 2.5 Family Guy Episode — play on EvalCases](https://files.evalcases.com/cases/wiliam-web3-seedance-2-5-family-guy/x-image-61792ed86456.jpg)](https://www.evalcases.com/cases/wiliam-web3-seedance-2-5-family-guy)
+[![Seedance 2.5 Family Guy Episode — watch on EvalCases](https://files.evalcases.com/cases/wiliam-web3-seedance-2-5-family-guy/x-image-61792ed86456.jpg)](https://www.evalcases.com/cases/wiliam-web3-seedance-2-5-family-guy)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/wiliam-web3-seedance-2-5-family-guy) · [Video file](https://files.evalcases.com/cases/wiliam-web3-seedance-2-5-family-guy/x-video-fc809f76e116.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/wiliam-web3-seedance-2-5-family-guy)
 
 ---
 [Original post](https://x.com/wiliam_web3/status/2129526255556907316) by @wiliam_web3 · added to EvalCases on 2026-12-06 · [View on evalcases.com](https://www.evalcases.com/cases/wiliam-web3-seedance-2-5-family-guy)

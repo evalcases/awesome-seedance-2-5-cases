@@ -13,9 +13,9 @@ Day 8 of the author's grotesque little comedies: a Seedance 2.5 short about a bu
 
 ## Output
 
-[![Seedance 2.5 Grotesque Comedy Short Single Fare — play on EvalCases](https://files.evalcases.com/cases/solopopsss-seedance-2-5-single-fare/x-image-28c39daead53.jpg)](https://www.evalcases.com/cases/solopopsss-seedance-2-5-single-fare)
+[![Seedance 2.5 Grotesque Comedy Short Single Fare — watch on EvalCases](https://files.evalcases.com/cases/solopopsss-seedance-2-5-single-fare/x-image-28c39daead53.jpg)](https://www.evalcases.com/cases/solopopsss-seedance-2-5-single-fare)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/solopopsss-seedance-2-5-single-fare) · [Video file](https://files.evalcases.com/cases/solopopsss-seedance-2-5-single-fare/x-video-e3711eab656f.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/solopopsss-seedance-2-5-single-fare)
 
 **Note:** Author posted the film via Dreamina; the model named in the post is Seedance 2.5.
 

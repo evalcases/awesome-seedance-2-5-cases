@@ -33,9 +33,9 @@ Format: Vertical 9:16, high-quality cinematic animation.
 
 ## Output
 
-[![Seedance 2.5: Flowers Bloom from a Mother's Cracked Back — play on EvalCases](https://files.evalcases.com/cases/zarnab-with-ai-seedance-2-5-mother-flower-cracks/x-image-8186242119d9.jpg)](https://www.evalcases.com/cases/zarnab-with-ai-seedance-2-5-mother-flower-cracks)
+[![Seedance 2.5: Flowers Bloom from a Mother's Cracked Back — watch on EvalCases](https://files.evalcases.com/cases/zarnab-with-ai-seedance-2-5-mother-flower-cracks/x-image-8186242119d9.jpg)](https://www.evalcases.com/cases/zarnab-with-ai-seedance-2-5-mother-flower-cracks)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/zarnab-with-ai-seedance-2-5-mother-flower-cracks) · [Video file](https://files.evalcases.com/cases/zarnab-with-ai-seedance-2-5-mother-flower-cracks/x-video-6189f52ad21d.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/zarnab-with-ai-seedance-2-5-mother-flower-cracks)
 
 **Note:** Author credits Seedance 2.5 and shared the full prompt for this Pixar-style mother-and-child floral transformation short.
 

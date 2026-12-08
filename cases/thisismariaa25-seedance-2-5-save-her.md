@@ -13,9 +13,9 @@ thisismariaa25 made a short film with Seedance 2.5 about a woman running from th
 
 ## Output
 
-[![Seedance 2.5: The One Trying to Save Her — play on EvalCases](https://files.evalcases.com/cases/thisismariaa25-seedance-2-5-save-her/x-image-5d0d0f7106f9.jpg)](https://www.evalcases.com/cases/thisismariaa25-seedance-2-5-save-her)
+[![Seedance 2.5: The One Trying to Save Her — watch on EvalCases](https://files.evalcases.com/cases/thisismariaa25-seedance-2-5-save-her/x-image-5d0d0f7106f9.jpg)](https://www.evalcases.com/cases/thisismariaa25-seedance-2-5-save-her)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/thisismariaa25-seedance-2-5-save-her) · [Video file](https://files.evalcases.com/cases/thisismariaa25-seedance-2-5-save-her/x-video-cd2fc0671ad6.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/thisismariaa25-seedance-2-5-save-her)
 
 ---
 [Original post](https://x.com/thisismariaa25/status/2129795539529277898) by @thisismariaa25 · added to EvalCases on 2026-12-07 · [View on evalcases.com](https://www.evalcases.com/cases/thisismariaa25-seedance-2-5-save-her)

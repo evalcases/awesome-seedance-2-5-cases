@@ -13,9 +13,9 @@ Ratte's ninth episode, with video credited to Seedance 2.5, follows a nameless d
 
 ## Output
 
-[![Seedance 2.5 Episode 9: Can a Fallen Angel Be Deleted? — play on EvalCases](https://files.evalcases.com/cases/rattesub-seedance-2-5-fallen-angel-ep9/x-image-2beda79a3058.jpg)](https://www.evalcases.com/cases/rattesub-seedance-2-5-fallen-angel-ep9)
+[![Seedance 2.5 Episode 9: Can a Fallen Angel Be Deleted? — watch on EvalCases](https://files.evalcases.com/cases/rattesub-seedance-2-5-fallen-angel-ep9/x-image-2beda79a3058.jpg)](https://www.evalcases.com/cases/rattesub-seedance-2-5-fallen-angel-ep9)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/rattesub-seedance-2-5-fallen-angel-ep9) · [Video file](https://video.twimg.com/amplify_video/2128858190549004288/vid/avc1/2560x1440/nJ-2Nitpry_65wgK.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/rattesub-seedance-2-5-fallen-angel-ep9)
 
 ---
 [Original post](https://x.com/RatteSub/status/2128859940739822078) by @RatteSub · added to EvalCases on 2026-12-04 · [View on evalcases.com](https://www.evalcases.com/cases/rattesub-seedance-2-5-fallen-angel-ep9)

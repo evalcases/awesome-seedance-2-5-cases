@@ -13,9 +13,9 @@ Xmbluee posted a Seedance 2.5 video about ancients who were capable of bringing 
 
 ## Output
 
-[![Seedance 2.5 Ancients Bring People Back to Life — play on EvalCases](https://files.evalcases.com/cases/xmbluee-seedance-2-5-ancients-revive/x-image-889179380e51.jpg)](https://www.evalcases.com/cases/xmbluee-seedance-2-5-ancients-revive)
+[![Seedance 2.5 Ancients Bring People Back to Life — watch on EvalCases](https://files.evalcases.com/cases/xmbluee-seedance-2-5-ancients-revive/x-image-889179380e51.jpg)](https://www.evalcases.com/cases/xmbluee-seedance-2-5-ancients-revive)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/xmbluee-seedance-2-5-ancients-revive) · [Video file](https://files.evalcases.com/cases/xmbluee-seedance-2-5-ancients-revive/x-video-de6c5bc70681.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/xmbluee-seedance-2-5-ancients-revive)
 
 ---
 [Original post](https://x.com/Xmbluee/status/2129525241319923799) by @Xmbluee · added to EvalCases on 2026-12-06 · [View on evalcases.com](https://www.evalcases.com/cases/xmbluee-seedance-2-5-ancients-revive)

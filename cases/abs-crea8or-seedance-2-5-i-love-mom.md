@@ -37,9 +37,9 @@ Format: Vertical 9:16, cinematic storytelling, smooth transitions, consistent ch
 
 ## Output
 
-[![Seedance 2.5 Mother and Daughter Short — play on EvalCases](https://files.evalcases.com/cases/abs-crea8or-seedance-2-5-i-love-mom/x-image-b111642e6d05.jpg)](https://www.evalcases.com/cases/abs-crea8or-seedance-2-5-i-love-mom)
+[![Seedance 2.5 Mother and Daughter Short — watch on EvalCases](https://files.evalcases.com/cases/abs-crea8or-seedance-2-5-i-love-mom/x-image-b111642e6d05.jpg)](https://www.evalcases.com/cases/abs-crea8or-seedance-2-5-i-love-mom)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/abs-crea8or-seedance-2-5-i-love-mom) · [Video file](https://files.evalcases.com/cases/abs-crea8or-seedance-2-5-i-love-mom/x-video-866ea6bad731.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/abs-crea8or-seedance-2-5-i-love-mom)
 
 ---
 [Original post](https://x.com/abs_crea8or/status/2129492326175146139) by @abs_crea8or · added to EvalCases on 2026-12-06 · [View on evalcases.com](https://www.evalcases.com/cases/abs-crea8or-seedance-2-5-i-love-mom)

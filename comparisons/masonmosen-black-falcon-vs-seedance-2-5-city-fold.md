@@ -13,9 +13,9 @@ Mason Mosen compared Black Falcon and Seedance 2.5 on the same Inception-style c
 
 ## Side-by-side output
 
-[![Black Falcon vs Seedance 2.5: Inception-Style City Fold — play on EvalCases](https://files.evalcases.com/cases/masonmosen-black-falcon-vs-seedance-2-5-city-fold/x-image-d448eaf8bef3.jpg)](https://www.evalcases.com/cases/masonmosen-black-falcon-vs-seedance-2-5-city-fold)
+[![Black Falcon vs Seedance 2.5: Inception-Style City Fold — watch on EvalCases](https://files.evalcases.com/cases/masonmosen-black-falcon-vs-seedance-2-5-city-fold/x-image-d448eaf8bef3.jpg)](https://www.evalcases.com/cases/masonmosen-black-falcon-vs-seedance-2-5-city-fold)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/masonmosen-black-falcon-vs-seedance-2-5-city-fold) · [Video file](https://files.evalcases.com/cases/masonmosen-black-falcon-vs-seedance-2-5-city-fold/x-video-e346aca55ed4.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/masonmosen-black-falcon-vs-seedance-2-5-city-fold)
 
 ## What the author said
 

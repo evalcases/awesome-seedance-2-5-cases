@@ -13,9 +13,9 @@ AI_with_Antonio made a cinematic Seedance 2.5 video on PixVerse, described as ra
 
 ## Output
 
-[![Seedance 2.5: Rain, Steel, Afterburners — play on EvalCases](https://files.evalcases.com/cases/ai-with-antonio-seedance-2-5-rain-steel-afterburners/x-image-1b7e5cf04592.jpg)](https://www.evalcases.com/cases/ai-with-antonio-seedance-2-5-rain-steel-afterburners)
+[![Seedance 2.5: Rain, Steel, Afterburners — watch on EvalCases](https://files.evalcases.com/cases/ai-with-antonio-seedance-2-5-rain-steel-afterburners/x-image-1b7e5cf04592.jpg)](https://www.evalcases.com/cases/ai-with-antonio-seedance-2-5-rain-steel-afterburners)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/ai-with-antonio-seedance-2-5-rain-steel-afterburners) · [Video file](https://files.evalcases.com/cases/ai-with-antonio-seedance-2-5-rain-steel-afterburners/x-video-eb58b7e34146.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/ai-with-antonio-seedance-2-5-rain-steel-afterburners)
 
 **Note:** Author credits Seedance 2.5 on PixVerse.
 

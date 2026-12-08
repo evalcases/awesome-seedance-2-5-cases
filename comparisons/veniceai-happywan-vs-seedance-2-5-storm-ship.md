@@ -13,9 +13,9 @@ Venice AI compared HappyWan and Seedance 2.5 on the same storm prompt at 15s 108
 
 ## Side-by-side output
 
-[![HappyWan vs Seedance 2.5: Same Storm Ship — play on EvalCases](https://files.evalcases.com/cases/veniceai-happywan-vs-seedance-2-5-storm-ship/x-image-72a44283aff9.jpg)](https://www.evalcases.com/cases/veniceai-happywan-vs-seedance-2-5-storm-ship)
+[![HappyWan vs Seedance 2.5: Same Storm Ship — watch on EvalCases](https://files.evalcases.com/cases/veniceai-happywan-vs-seedance-2-5-storm-ship/x-image-72a44283aff9.jpg)](https://www.evalcases.com/cases/veniceai-happywan-vs-seedance-2-5-storm-ship)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/veniceai-happywan-vs-seedance-2-5-storm-ship) · [Video file](https://files.evalcases.com/cases/veniceai-happywan-vs-seedance-2-5-storm-ship/x-video-47b3ec21dcdd.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/veniceai-happywan-vs-seedance-2-5-storm-ship)
 
 ## What the author said
 

@@ -13,9 +13,9 @@ JSFILMZ compared HappyWan and Seedance 2.5 at 45 seconds each. The stacked video
 
 ## Side-by-side output
 
-[![HappyWan vs Seedance 2.5: 45s Cyberpunk Bar — play on EvalCases](https://files.evalcases.com/cases/jsfilmz0412-happywan-vs-seedance-2-5-cyberpunk-bar-45s/x-image-2508bb7d4de9.jpg)](https://www.evalcases.com/cases/jsfilmz0412-happywan-vs-seedance-2-5-cyberpunk-bar-45s)
+[![HappyWan vs Seedance 2.5: 45s Cyberpunk Bar — watch on EvalCases](https://files.evalcases.com/cases/jsfilmz0412-happywan-vs-seedance-2-5-cyberpunk-bar-45s/x-image-2508bb7d4de9.jpg)](https://www.evalcases.com/cases/jsfilmz0412-happywan-vs-seedance-2-5-cyberpunk-bar-45s)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/jsfilmz0412-happywan-vs-seedance-2-5-cyberpunk-bar-45s) · [Video file](https://files.evalcases.com/cases/jsfilmz0412-happywan-vs-seedance-2-5-cyberpunk-bar-45s/x-video-5cc8b1c8d9a7.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/jsfilmz0412-happywan-vs-seedance-2-5-cyberpunk-bar-45s)
 
 ## What the author said
 

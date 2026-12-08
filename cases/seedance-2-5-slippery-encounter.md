@@ -19,7 +19,9 @@
 
 ## Output
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/seedance-2-5-slippery-encounter) · [Video file](https://files.evalcases.com/cases/seedance-2-5-slippery-encounter/x-video-29e2fe028886.mp4)
+[![Seedance 2.5 冰原骑兽短片 — watch on EvalCases](https://files.evalcases.com/cases/seedance-2-5-slippery-encounter/cover-cd66c206e340.jpg)](https://www.evalcases.com/cases/seedance-2-5-slippery-encounter)
+
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/seedance-2-5-slippery-encounter)
 
 ---
 [Original post](https://x.com/Dustfinger2077/status/2128512855154868730) by @Dustfinger2077 · added to EvalCases on 2026-12-03 · [View on evalcases.com](https://www.evalcases.com/cases/seedance-2-5-slippery-encounter)

@@ -13,9 +13,9 @@ TechieBySA posted a Seedance 2.5 short asking what if a Navy SEAL fought vikings
 
 ## Output
 
-[![Seedance 2.5 Navy SEAL Versus Vikings — play on EvalCases](https://files.evalcases.com/cases/techiebysa-seedance-2-5-navy-seal-vikings/x-image-e687e0312ec6.jpg)](https://www.evalcases.com/cases/techiebysa-seedance-2-5-navy-seal-vikings)
+[![Seedance 2.5 Navy SEAL Versus Vikings — watch on EvalCases](https://files.evalcases.com/cases/techiebysa-seedance-2-5-navy-seal-vikings/x-image-e687e0312ec6.jpg)](https://www.evalcases.com/cases/techiebysa-seedance-2-5-navy-seal-vikings)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/techiebysa-seedance-2-5-navy-seal-vikings) · [Video file](https://files.evalcases.com/cases/techiebysa-seedance-2-5-navy-seal-vikings/x-video-3a6ab1845223.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/techiebysa-seedance-2-5-navy-seal-vikings)
 
 ---
 [Original post](https://x.com/TechieBySA/status/2129579271693730115) by @TechieBySA · added to EvalCases on 2026-12-06 · [View on evalcases.com](https://www.evalcases.com/cases/techiebysa-seedance-2-5-navy-seal-vikings)

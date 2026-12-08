@@ -13,9 +13,9 @@ JSFILMZ posted a first HappyWan vs Seedance 2.5 test clip from Topview. The stac
 
 ## Side-by-side output
 
-[![HappyWan vs Seedance 2.5: First Test Bunny Alley — play on EvalCases](https://files.evalcases.com/cases/jsfilmz0412-happywan-vs-seedance-2-5-bunny-alley-first-test/x-image-0e9524b36cf1.jpg)](https://www.evalcases.com/cases/jsfilmz0412-happywan-vs-seedance-2-5-bunny-alley-first-test)
+[![HappyWan vs Seedance 2.5: First Test Bunny Alley — watch on EvalCases](https://files.evalcases.com/cases/jsfilmz0412-happywan-vs-seedance-2-5-bunny-alley-first-test/x-image-0e9524b36cf1.jpg)](https://www.evalcases.com/cases/jsfilmz0412-happywan-vs-seedance-2-5-bunny-alley-first-test)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/jsfilmz0412-happywan-vs-seedance-2-5-bunny-alley-first-test) · [Video file](https://files.evalcases.com/cases/jsfilmz0412-happywan-vs-seedance-2-5-bunny-alley-first-test/x-video-807e6e8d6a14.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/jsfilmz0412-happywan-vs-seedance-2-5-bunny-alley-first-test)
 
 ---
 [Original post](https://x.com/JSFILMZ0412/status/2129123413549552007) by @JSFILMZ0412 · added to EvalCases on 2026-12-08 · [View on evalcases.com](https://www.evalcases.com/cases/jsfilmz0412-happywan-vs-seedance-2-5-bunny-alley-first-test)

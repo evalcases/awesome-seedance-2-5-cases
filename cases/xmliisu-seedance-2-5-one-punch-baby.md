@@ -13,9 +13,9 @@ xmliisu posted a Seedance 2.5 animation of One Punch Baby saving the world, sayi
 
 ## Output
 
-[![Seedance 2.5 One Punch Baby Animation — play on EvalCases](https://files.evalcases.com/cases/xmliisu-seedance-2-5-one-punch-baby/x-image-246f09d964a4.jpg)](https://www.evalcases.com/cases/xmliisu-seedance-2-5-one-punch-baby)
+[![Seedance 2.5 One Punch Baby Animation — watch on EvalCases](https://files.evalcases.com/cases/xmliisu-seedance-2-5-one-punch-baby/x-image-246f09d964a4.jpg)](https://www.evalcases.com/cases/xmliisu-seedance-2-5-one-punch-baby)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/xmliisu-seedance-2-5-one-punch-baby) · [Video file](https://files.evalcases.com/cases/xmliisu-seedance-2-5-one-punch-baby/x-video-1635775537a3.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/xmliisu-seedance-2-5-one-punch-baby)
 
 ---
 [Original post](https://x.com/xmliisu/status/2129525628324254183) by @xmliisu · added to EvalCases on 2026-12-06 · [View on evalcases.com](https://www.evalcases.com/cases/xmliisu-seedance-2-5-one-punch-baby)

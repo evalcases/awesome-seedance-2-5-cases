@@ -37,9 +37,9 @@ Format: Vertical 9:16, cinematic storytelling, smooth transitions, consistent ch
 
 ## Output
 
-[![Seedance 2.5 Mother and Daughter Morning Short — play on EvalCases](https://files.evalcases.com/cases/zarnab-seedance-2-5-mother-daughter-morning/x-image-311c2dd24ff0.jpg)](https://www.evalcases.com/cases/zarnab-seedance-2-5-mother-daughter-morning)
+[![Seedance 2.5 Mother and Daughter Morning Short — watch on EvalCases](https://files.evalcases.com/cases/zarnab-seedance-2-5-mother-daughter-morning/x-image-311c2dd24ff0.jpg)](https://www.evalcases.com/cases/zarnab-seedance-2-5-mother-daughter-morning)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/zarnab-seedance-2-5-mother-daughter-morning) · [Video file](https://files.evalcases.com/cases/zarnab-seedance-2-5-mother-daughter-morning/x-video-24a6d75c3f15.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/zarnab-seedance-2-5-mother-daughter-morning)
 
 ---
 [Original post](https://x.com/Zarnab_with_Ai/status/2129175607296843964) by @Zarnab_with_Ai · added to EvalCases on 2026-12-06 · [View on evalcases.com](https://www.evalcases.com/cases/zarnab-seedance-2-5-mother-daughter-morning)

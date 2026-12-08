@@ -95,9 +95,9 @@ Reproduce the exact visual storytelling, character interactions, shot progressio
 
 ## Output
 
-[![Seedance 2.5: Dragon Life Episode 14, Ice Dragon and Bubble Magic — play on EvalCases](https://files.evalcases.com/cases/zunairasaeedai-seedance-2-5-dragon-life-ep14/x-image-d29f88c819ea.jpg)](https://www.evalcases.com/cases/zunairasaeedai-seedance-2-5-dragon-life-ep14)
+[![Seedance 2.5: Dragon Life Episode 14, Ice Dragon and Bubble Magic — watch on EvalCases](https://files.evalcases.com/cases/zunairasaeedai-seedance-2-5-dragon-life-ep14/x-image-d29f88c819ea.jpg)](https://www.evalcases.com/cases/zunairasaeedai-seedance-2-5-dragon-life-ep14)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/zunairasaeedai-seedance-2-5-dragon-life-ep14) · [Video file](https://files.evalcases.com/cases/zunairasaeedai-seedance-2-5-dragon-life-ep14/x-video-3c4f92ad628e.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/zunairasaeedai-seedance-2-5-dragon-life-ep14)
 
 **Note:** Author credits Seedance 2.5 and posted the full storyboard prompt in a follow-up reply in the same thread.
 

@@ -13,9 +13,9 @@ Mairaa_804 used Seedance 2.5 to make a short film imagining how the pyramids wer
 
 ## Output
 
-[![Seedance 2.5 How the Pyramids Were Built — play on EvalCases](https://files.evalcases.com/cases/mairaa-seedance-2-5-pyramid-construction/x-image-0d52eb447e42.jpg)](https://www.evalcases.com/cases/mairaa-seedance-2-5-pyramid-construction)
+[![Seedance 2.5 How the Pyramids Were Built — watch on EvalCases](https://files.evalcases.com/cases/mairaa-seedance-2-5-pyramid-construction/x-image-0d52eb447e42.jpg)](https://www.evalcases.com/cases/mairaa-seedance-2-5-pyramid-construction)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/mairaa-seedance-2-5-pyramid-construction) · [Video file](https://files.evalcases.com/cases/mairaa-seedance-2-5-pyramid-construction/x-video-529db8dcfb62.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/mairaa-seedance-2-5-pyramid-construction)
 
 ---
 [Original post](https://x.com/Mairaa_804/status/2129195868008161504) by @Mairaa_804 · added to EvalCases on 2026-12-06 · [View on evalcases.com](https://www.evalcases.com/cases/mairaa-seedance-2-5-pyramid-construction)

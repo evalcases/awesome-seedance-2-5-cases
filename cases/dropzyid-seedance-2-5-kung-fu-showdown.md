@@ -13,9 +13,9 @@ DropzyID created a Seedance 2.5 action short on AZ8 in which one woman takes on 
 
 ## Output
 
-[![Seedance 2.5 Kung Fu Showdown — play on EvalCases](https://files.evalcases.com/cases/dropzyid-seedance-2-5-kung-fu-showdown/x-image-470aab2a7181.jpg)](https://www.evalcases.com/cases/dropzyid-seedance-2-5-kung-fu-showdown)
+[![Seedance 2.5 Kung Fu Showdown — watch on EvalCases](https://files.evalcases.com/cases/dropzyid-seedance-2-5-kung-fu-showdown/x-image-470aab2a7181.jpg)](https://www.evalcases.com/cases/dropzyid-seedance-2-5-kung-fu-showdown)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/dropzyid-seedance-2-5-kung-fu-showdown) · [Video file](https://files.evalcases.com/cases/dropzyid-seedance-2-5-kung-fu-showdown/x-video-8e03fb2d5b7c.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/dropzyid-seedance-2-5-kung-fu-showdown)
 
 ---
 [Original post](https://x.com/DropzyID/status/2129524292790751659) by @DropzyID · added to EvalCases on 2026-12-06 · [View on evalcases.com](https://www.evalcases.com/cases/dropzyid-seedance-2-5-kung-fu-showdown)

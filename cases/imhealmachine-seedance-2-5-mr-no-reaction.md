@@ -13,9 +13,9 @@ imhealmachine made a Seedance 2.5 video titled Mr. No Reaction in Beancat.
 
 ## Output
 
-[![Seedance 2.5 Mr. No Reaction — play on EvalCases](https://files.evalcases.com/cases/imhealmachine-seedance-2-5-mr-no-reaction/x-image-343503266c2a.jpg)](https://www.evalcases.com/cases/imhealmachine-seedance-2-5-mr-no-reaction)
+[![Seedance 2.5 Mr. No Reaction — watch on EvalCases](https://files.evalcases.com/cases/imhealmachine-seedance-2-5-mr-no-reaction/x-image-343503266c2a.jpg)](https://www.evalcases.com/cases/imhealmachine-seedance-2-5-mr-no-reaction)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/imhealmachine-seedance-2-5-mr-no-reaction) · [Video file](https://files.evalcases.com/cases/imhealmachine-seedance-2-5-mr-no-reaction/x-video-19070349521e.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/imhealmachine-seedance-2-5-mr-no-reaction)
 
 ---
 [Original post](https://x.com/imhealmachine/status/2129549532132458749) by @imhealmachine · added to EvalCases on 2026-12-06 · [View on evalcases.com](https://www.evalcases.com/cases/imhealmachine-seedance-2-5-mr-no-reaction)

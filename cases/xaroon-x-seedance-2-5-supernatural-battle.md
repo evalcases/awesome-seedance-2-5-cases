@@ -13,9 +13,9 @@ Xaroon_x brought a cinematic supernatural showdown with intense action and red e
 
 ## Output
 
-[![Seedance 2.5 Supernatural Red-Energy Battle — play on EvalCases](https://files.evalcases.com/cases/xaroon-x-seedance-2-5-supernatural-battle/x-image-4de1bc609955.jpg)](https://www.evalcases.com/cases/xaroon-x-seedance-2-5-supernatural-battle)
+[![Seedance 2.5 Supernatural Red-Energy Battle — watch on EvalCases](https://files.evalcases.com/cases/xaroon-x-seedance-2-5-supernatural-battle/x-image-4de1bc609955.jpg)](https://www.evalcases.com/cases/xaroon-x-seedance-2-5-supernatural-battle)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/xaroon-x-seedance-2-5-supernatural-battle) · [Video file](https://files.evalcases.com/cases/xaroon-x-seedance-2-5-supernatural-battle/x-video-03b5c29d312c.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/xaroon-x-seedance-2-5-supernatural-battle)
 
 ---
 [Original post](https://x.com/Xaroon_x/status/2129525258134884483) by @Xaroon_x · added to EvalCases on 2026-12-06 · [View on evalcases.com](https://www.evalcases.com/cases/xaroon-x-seedance-2-5-supernatural-battle)

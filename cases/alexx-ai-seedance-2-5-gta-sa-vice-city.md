@@ -13,9 +13,9 @@ Alexx__ai posted a Seedance 2.5 video crossing GTA San Andreas with Vice City.
 
 ## Output
 
-[![Seedance 2.5 GTA San Andreas x Vice City — play on EvalCases](https://files.evalcases.com/cases/alexx-ai-seedance-2-5-gta-sa-vice-city/x-image-609a3f3db9db.jpg)](https://www.evalcases.com/cases/alexx-ai-seedance-2-5-gta-sa-vice-city)
+[![Seedance 2.5 GTA San Andreas x Vice City — watch on EvalCases](https://files.evalcases.com/cases/alexx-ai-seedance-2-5-gta-sa-vice-city/x-image-609a3f3db9db.jpg)](https://www.evalcases.com/cases/alexx-ai-seedance-2-5-gta-sa-vice-city)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/alexx-ai-seedance-2-5-gta-sa-vice-city) · [Video file](https://files.evalcases.com/cases/alexx-ai-seedance-2-5-gta-sa-vice-city/x-video-1f5a07d8efb6.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/alexx-ai-seedance-2-5-gta-sa-vice-city)
 
 ---
 [Original post](https://x.com/Alexx__ai/status/2129571805236953277) by @Alexx__ai · added to EvalCases on 2026-12-06 · [View on evalcases.com](https://www.evalcases.com/cases/alexx-ai-seedance-2-5-gta-sa-vice-city)

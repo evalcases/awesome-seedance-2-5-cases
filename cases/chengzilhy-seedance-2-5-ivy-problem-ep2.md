@@ -13,9 +13,9 @@ Chengzilhy made The Ivy Problem Episode 2 with Seedance 2.5, using dialogue writ
 
 ## Output
 
-[![Seedance 2.5 The Ivy Problem, Episode 2 — play on EvalCases](https://files.evalcases.com/cases/chengzilhy-seedance-2-5-ivy-problem-ep2/x-image-00654c236af9.jpg)](https://www.evalcases.com/cases/chengzilhy-seedance-2-5-ivy-problem-ep2)
+[![Seedance 2.5 The Ivy Problem, Episode 2 — watch on EvalCases](https://files.evalcases.com/cases/chengzilhy-seedance-2-5-ivy-problem-ep2/x-image-00654c236af9.jpg)](https://www.evalcases.com/cases/chengzilhy-seedance-2-5-ivy-problem-ep2)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/chengzilhy-seedance-2-5-ivy-problem-ep2) · [Video file](https://files.evalcases.com/cases/chengzilhy-seedance-2-5-ivy-problem-ep2/x-video-ad954bac6667.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/chengzilhy-seedance-2-5-ivy-problem-ep2)
 
 ---
 [Original post](https://x.com/Chengzilhy/status/2129501071215390986) by @Chengzilhy · added to EvalCases on 2026-12-06 · [View on evalcases.com](https://www.evalcases.com/cases/chengzilhy-seedance-2-5-ivy-problem-ep2)

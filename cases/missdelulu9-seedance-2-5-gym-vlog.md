@@ -38,9 +38,9 @@ FINAL QUALITY: Photorealistic, candid Instagram fitness influencer vlog, confide
 
 ## Output
 
-[![Seedance 2.5 Late-Night Gym Vlog — play on EvalCases](https://files.evalcases.com/cases/missdelulu9-seedance-2-5-gym-vlog/x-image-2e7efc63fdc2.jpg)](https://www.evalcases.com/cases/missdelulu9-seedance-2-5-gym-vlog)
+[![Seedance 2.5 Late-Night Gym Vlog — watch on EvalCases](https://files.evalcases.com/cases/missdelulu9-seedance-2-5-gym-vlog/x-image-2e7efc63fdc2.jpg)](https://www.evalcases.com/cases/missdelulu9-seedance-2-5-gym-vlog)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/missdelulu9-seedance-2-5-gym-vlog) · [Video file](https://files.evalcases.com/cases/missdelulu9-seedance-2-5-gym-vlog/x-video-5ac6a18208ae.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/missdelulu9-seedance-2-5-gym-vlog)
 
 ---
 [Original post](https://x.com/MissDelulu9/status/2129550089215672533) by @MissDelulu9 · added to EvalCases on 2026-12-06 · [View on evalcases.com](https://www.evalcases.com/cases/missdelulu9-seedance-2-5-gym-vlog)

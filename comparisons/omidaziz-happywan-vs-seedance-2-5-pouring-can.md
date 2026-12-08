@@ -13,9 +13,9 @@ Omid Aziz put HappyWan against Seedance 2.5 on opening and pouring a can. The st
 
 ## Side-by-side output
 
-[![HappyWan vs Seedance 2.5: Opening and Pouring a Can — play on EvalCases](https://files.evalcases.com/cases/omidaziz-happywan-vs-seedance-2-5-pouring-can/x-image-e80e1e7775d7.jpg)](https://www.evalcases.com/cases/omidaziz-happywan-vs-seedance-2-5-pouring-can)
+[![HappyWan vs Seedance 2.5: Opening and Pouring a Can — watch on EvalCases](https://files.evalcases.com/cases/omidaziz-happywan-vs-seedance-2-5-pouring-can/x-image-e80e1e7775d7.jpg)](https://www.evalcases.com/cases/omidaziz-happywan-vs-seedance-2-5-pouring-can)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/omidaziz-happywan-vs-seedance-2-5-pouring-can) · [Video file](https://files.evalcases.com/cases/omidaziz-happywan-vs-seedance-2-5-pouring-can/x-video-bee062af8d1b.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/omidaziz-happywan-vs-seedance-2-5-pouring-can)
 
 ## What the author said
 

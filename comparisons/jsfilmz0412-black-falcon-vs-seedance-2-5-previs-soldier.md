@@ -13,9 +13,9 @@ JSFILMZ compared Black Falcon / HappyWan and Seedance 2.5 side-by-side from a pr
 
 ## Side-by-side output
 
-[![Black Falcon vs Seedance 2.5: Previs Soldier Walk — play on EvalCases](https://files.evalcases.com/cases/jsfilmz0412-black-falcon-vs-seedance-2-5-previs-soldier/x-image-75ff6d375da1.jpg)](https://www.evalcases.com/cases/jsfilmz0412-black-falcon-vs-seedance-2-5-previs-soldier)
+[![Black Falcon vs Seedance 2.5: Previs Soldier Walk — watch on EvalCases](https://files.evalcases.com/cases/jsfilmz0412-black-falcon-vs-seedance-2-5-previs-soldier/x-image-75ff6d375da1.jpg)](https://www.evalcases.com/cases/jsfilmz0412-black-falcon-vs-seedance-2-5-previs-soldier)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/jsfilmz0412-black-falcon-vs-seedance-2-5-previs-soldier) · [Video file](https://files.evalcases.com/cases/jsfilmz0412-black-falcon-vs-seedance-2-5-previs-soldier/x-video-b5b9fed3350f.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/jsfilmz0412-black-falcon-vs-seedance-2-5-previs-soldier)
 
 ## What the author said
 

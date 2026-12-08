@@ -13,9 +13,9 @@ TrixiHQ made a Seedance 2.5 short in which a man jokes that a woman has gained w
 
 ## Output
 
-[![Seedance 2.5 Frying-Pan Comeback — play on EvalCases](https://files.evalcases.com/cases/trixihq-seedance-2-5-frying-pan-joke/x-image-acdba9f29ed1.jpg)](https://www.evalcases.com/cases/trixihq-seedance-2-5-frying-pan-joke)
+[![Seedance 2.5 Frying-Pan Comeback — watch on EvalCases](https://files.evalcases.com/cases/trixihq-seedance-2-5-frying-pan-joke/x-image-acdba9f29ed1.jpg)](https://www.evalcases.com/cases/trixihq-seedance-2-5-frying-pan-joke)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/trixihq-seedance-2-5-frying-pan-joke) · [Video file](https://files.evalcases.com/cases/trixihq-seedance-2-5-frying-pan-joke/x-video-2357081c56ec.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/trixihq-seedance-2-5-frying-pan-joke)
 
 ---
 [Original post](https://x.com/TrixiHQ/status/2129508301222076865) by @TrixiHQ · added to EvalCases on 2026-12-06 · [View on evalcases.com](https://www.evalcases.com/cases/trixihq-seedance-2-5-frying-pan-joke)

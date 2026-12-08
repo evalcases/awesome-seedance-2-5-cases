@@ -13,9 +13,9 @@
 
 ## Output
 
-[![Seedance 2.5 短片：Spartan vs Samurai — play on EvalCases](https://files.evalcases.com/cases/seedance-2-5-spartan-vs-samurai/x-image-8fcab0e64fd7.jpg)](https://www.evalcases.com/cases/seedance-2-5-spartan-vs-samurai)
+[![Seedance 2.5 短片：Spartan vs Samurai — watch on EvalCases](https://files.evalcases.com/cases/seedance-2-5-spartan-vs-samurai/x-image-8fcab0e64fd7.jpg)](https://www.evalcases.com/cases/seedance-2-5-spartan-vs-samurai)
 
-▶ [Watch on EvalCases](https://www.evalcases.com/cases/seedance-2-5-spartan-vs-samurai) · [Video file](https://files.evalcases.com/cases/seedance-2-5-spartan-vs-samurai/x-video-d30ca3446844.mp4)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/seedance-2-5-spartan-vs-samurai)
 
 ---
 [Original post](https://x.com/TechieBySA/status/2128533687772094843) by @TechieBySA · added to EvalCases on 2026-12-04 · [View on evalcases.com](https://www.evalcases.com/cases/seedance-2-5-spartan-vs-samurai)
