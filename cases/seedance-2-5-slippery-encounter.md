@@ -19,7 +19,7 @@
 
 ## Output
 
-[![Seedance 2.5 冰原骑兽短片 — watch on VibeBench](https://files.evalcases.com/cases/seedance-2-5-slippery-encounter/cover-cd66c206e340.jpg)](https://www.evalcases.com/cases/seedance-2-5-slippery-encounter)
+[![Seedance 2.5 冰原骑兽短片 — watch on VibeBench](https://files.evalcases.com/cases/seedance-2-5-slippery-encounter/poster-9c9a267d0334.jpg)](https://www.evalcases.com/cases/seedance-2-5-slippery-encounter)
 
 ▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/seedance-2-5-slippery-encounter)
 

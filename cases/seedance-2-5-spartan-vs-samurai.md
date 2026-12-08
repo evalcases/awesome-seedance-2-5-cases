@@ -9,7 +9,7 @@
 | Model | [Seedance 2.5](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@TechieBySA](https://x.com/TechieBySA) |
-| Original post | 15k views · 281 likes · 35 reposts · 20 replies (as of 2026-12-07) |
+| Original post | 15k views · 284 likes · 35 reposts · 93 bookmarks · 20 replies (as of 2026-12-08) |
 
 ## Output
 
