@@ -1,0 +1,27 @@
+# Seedance 2.5 冰原骑兽短片
+
+> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/seedance-2-5-slippery-encounter
+
+作者用 Dreamina 上的 Seedance 2.5 做了一段冰原上女子骑着长毛巨兽的短片。
+
+| | |
+|---|---|
+| Model | [Seedance 2.5](../README.md) |
+| Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
+| Author | [@Dustfinger2077](https://x.com/Dustfinger2077) |
+| Original post | 7.1k views · 343 likes · 30 reposts · 21 replies (as of 2026-12-07) |
+
+## Prompt
+
+```text
+未提供
+```
+
+## Output
+
+▶ [Watch on EvalCases](https://www.evalcases.com/cases/seedance-2-5-slippery-encounter) · [Video file](https://files.evalcases.com/cases/seedance-2-5-slippery-encounter/x-video-29e2fe028886.mp4)
+
+---
+[Original post](https://x.com/Dustfinger2077/status/2128512855154868730) by @Dustfinger2077 · added to EvalCases on 2026-12-03 · [View on evalcases.com](https://www.evalcases.com/cases/seedance-2-5-slippery-encounter)
+
+_The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-seedance-2-5-cases/issues/new)._
