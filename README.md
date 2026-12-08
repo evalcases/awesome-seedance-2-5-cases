@@ -1,17 +1,17 @@
 # Awesome Seedance 2.5 cases
 
-The best real-world Seedance 2.5 outputs people posted, picked by [EvalCases](https://www.evalcases.com). Click a preview to watch or run the case on evalcases.com; click a title for its context, prompt (when the author shared it) and output.
+The best real-world Seedance 2.5 outputs people posted, picked by [VibeBench](https://www.evalcases.com). Click a preview to watch or run the case on evalcases.com; click a title for its context, prompt (when the author shared it) and output.
 
 **Vendor:** ByteDance Seed  
 **Released:** 2026-08-07  
-**On EvalCases:** https://www.evalcases.com/models/seedance-2-5
+**On VibeBench:** https://www.evalcases.com/models/seedance-2-5
 
 ## Cases (32)
 
 <table>
 <tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/xmliisu-seedance-2-5-one-punch-baby"><img src="assets/thumbs/xmliisu-seedance-2-5-one-punch-baby.jpg" width="200" alt="Seedance 2.5 One Punch Baby Animation"></a><br><a href="cases/xmliisu-seedance-2-5-one-punch-baby.md">Seedance 2.5 One Punch Baby Animation</a> · 👍 9.9k</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/zarnab-seedance-2-5-mother-daughter-morning"><img src="assets/thumbs/zarnab-seedance-2-5-mother-daughter-morning.jpg" width="200" alt="Seedance 2.5 Mother and Daughter Morning Short"></a><br><a href="cases/zarnab-seedance-2-5-mother-daughter-morning.md">Seedance 2.5 Mother and Daughter Morning Short</a> · 👍 2.7k</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/zarnab-seedance-2-5-mother-daughter-morning"><img src="assets/thumbs/zarnab-seedance-2-5-mother-daughter-morning.jpg" width="200" alt="Seedance 2.5 Mother and Daughter Morning Short"></a><br><a href="cases/zarnab-seedance-2-5-mother-daughter-morning.md">Seedance 2.5 Mother and Daughter Morning Short</a> · 👍 3.4k</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/polijus8654-seedance-2-5-one-point"><img src="assets/thumbs/polijus8654-seedance-2-5-one-point.jpg" width="200" alt="Seedance 2.5 Episode 1: One Point"></a><br><a href="cases/polijus8654-seedance-2-5-one-point.md">Seedance 2.5 Episode 1: One Point</a> · 👍 1.2k</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/ai-with-antonio-seedance-2-5-rain-steel-afterburners"><img src="assets/thumbs/ai-with-antonio-seedance-2-5-rain-steel-afterburners.jpg" width="200" alt="Seedance 2.5: Rain, Steel, Afterburners"></a><br><a href="cases/ai-with-antonio-seedance-2-5-rain-steel-afterburners.md">Seedance 2.5: Rain, Steel, Afterburners</a> · 👍 1.9k</td>
 </tr>
@@ -34,22 +34,22 @@ The best real-world Seedance 2.5 outputs people posted, picked by [EvalCases](ht
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/abxxai-seedance-2-5-vox-documentary"><img src="assets/thumbs/abxxai-seedance-2-5-vox-documentary.jpg" width="200" alt="Seedance 2.5 Vox-Style Documentary"></a><br><a href="cases/abxxai-seedance-2-5-vox-documentary.md">Seedance 2.5 Vox-Style Documentary</a> · 👍 211</td>
 </tr>
 <tr>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/zarnab-with-ai-seedance-2-5-mother-flower-cracks"><img src="assets/thumbs/zarnab-with-ai-seedance-2-5-mother-flower-cracks.jpg" width="200" alt="Seedance 2.5: Flowers Bloom from a Mother's Cracked Back"></a><br><a href="cases/zarnab-with-ai-seedance-2-5-mother-flower-cracks.md">Seedance 2.5: Flowers Bloom from a Mother's Cracked Back</a> · 👍 252</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/seedance-2-5-slippery-encounter"><img src="assets/thumbs/seedance-2-5-slippery-encounter.jpg" width="200" alt="Seedance 2.5 冰原骑兽短片"></a><br><a href="cases/seedance-2-5-slippery-encounter.md">Seedance 2.5 冰原骑兽短片</a> · 👍 343</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/seedance-2-5-spartan-vs-samurai"><img src="assets/thumbs/seedance-2-5-spartan-vs-samurai.jpg" width="200" alt="Seedance 2.5 短片：Spartan vs Samurai"></a><br><a href="cases/seedance-2-5-spartan-vs-samurai.md">Seedance 2.5 短片：Spartan vs Samurai</a> · 👍 281</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/zarnab-with-ai-seedance-2-5-mother-flower-cracks"><img src="assets/thumbs/zarnab-with-ai-seedance-2-5-mother-flower-cracks.jpg" width="200" alt="Seedance 2.5: Flowers Bloom from a Mother's Cracked Back"></a><br><a href="cases/zarnab-with-ai-seedance-2-5-mother-flower-cracks.md">Seedance 2.5: Flowers Bloom from a Mother's Cracked Back</a> · 👍 252</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/mythstudio-seedance-2-5-rainy-love-story-ep1"><img src="assets/thumbs/mythstudio-seedance-2-5-rainy-love-story-ep1.jpg" width="200" alt="Seedance 2.5 Love Story, Episode 1, in the Rain"></a><br><a href="cases/mythstudio-seedance-2-5-rainy-love-story-ep1.md">Seedance 2.5 Love Story, Episode 1, in the Rain</a> · 👍 249</td>
 </tr>
 <tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/khanwasdn-seedance-2-5-cinematic-car"><img src="assets/thumbs/khanwasdn-seedance-2-5-cinematic-car.jpg" width="200" alt="Seedance 2.5 Cinematic Car Adrenaline"></a><br><a href="cases/khanwasdn-seedance-2-5-cinematic-car.md">Seedance 2.5 Cinematic Car Adrenaline</a> · 👍 206</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/trixihq-seedance-2-5-frying-pan-joke"><img src="assets/thumbs/trixihq-seedance-2-5-frying-pan-joke.jpg" width="200" alt="Seedance 2.5 Frying-Pan Comeback"></a><br><a href="cases/trixihq-seedance-2-5-frying-pan-joke.md">Seedance 2.5 Frying-Pan Comeback</a> · 👍 103</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/zunairasaeedai-seedance-2-5-dragon-life-ep14"><img src="assets/thumbs/zunairasaeedai-seedance-2-5-dragon-life-ep14.jpg" width="200" alt="Seedance 2.5: Dragon Life Episode 14, Ice Dragon and Bubble Magic"></a><br><a href="cases/zunairasaeedai-seedance-2-5-dragon-life-ep14.md">Seedance 2.5: Dragon Life Episode 14, Ice Dragon and Bubble Magic</a> · 👍 129</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/xaroon-x-seedance-2-5-supernatural-battle"><img src="assets/thumbs/xaroon-x-seedance-2-5-supernatural-battle.jpg" width="200" alt="Seedance 2.5 Supernatural Red-Energy Battle"></a><br><a href="cases/xaroon-x-seedance-2-5-supernatural-battle.md">Seedance 2.5 Supernatural Red-Energy Battle</a> · 👍 173</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/whorange-seedance-2-5-kumbhakarna"><img src="assets/thumbs/whorange-seedance-2-5-kumbhakarna.jpg" width="200" alt="Seedance 2.5 Kumbhakarna Wakes for Food"></a><br><a href="cases/whorange-seedance-2-5-kumbhakarna.md">Seedance 2.5 Kumbhakarna Wakes for Food</a> · 👍 115</td>
 </tr>
 <tr>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/whorange-seedance-2-5-kumbhakarna"><img src="assets/thumbs/whorange-seedance-2-5-kumbhakarna.jpg" width="200" alt="Seedance 2.5 Kumbhakarna Wakes for Food"></a><br><a href="cases/whorange-seedance-2-5-kumbhakarna.md">Seedance 2.5 Kumbhakarna Wakes for Food</a> · 👍 115</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/abs-crea8or-seedance-2-5-i-love-mom"><img src="assets/thumbs/abs-crea8or-seedance-2-5-i-love-mom.jpg" width="200" alt="Seedance 2.5 Mother and Daughter Short"></a><br><a href="cases/abs-crea8or-seedance-2-5-i-love-mom.md">Seedance 2.5 Mother and Daughter Short</a> · 👍 82</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/zarnab-seedance-2-5-bedroom-beast"><img src="assets/thumbs/zarnab-seedance-2-5-bedroom-beast.jpg" width="200" alt="Seedance 2.5 Bedroom Transformation Horror Short"></a><br><a href="cases/zarnab-seedance-2-5-bedroom-beast.md">Seedance 2.5 Bedroom Transformation Horror Short</a> · 👍 130</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/techiebysa-seedance-2-5-navy-seal-vikings"><img src="assets/thumbs/techiebysa-seedance-2-5-navy-seal-vikings.jpg" width="200" alt="Seedance 2.5 Navy SEAL Versus Vikings"></a><br><a href="cases/techiebysa-seedance-2-5-navy-seal-vikings.md">Seedance 2.5 Navy SEAL Versus Vikings</a> · 👍 82</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/zunairasaeedai-seedance-2-5-dragon-life-ep14"><img src="assets/thumbs/zunairasaeedai-seedance-2-5-dragon-life-ep14.jpg" width="200" alt="Seedance 2.5: Dragon Life Episode 14, Ice Dragon and Bubble Magic"></a><br><a href="cases/zunairasaeedai-seedance-2-5-dragon-life-ep14.md">Seedance 2.5: Dragon Life Episode 14, Ice Dragon and Bubble Magic</a> · 👍 129</td>
 </tr>
 <tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/chengzilhy-seedance-2-5-ivy-problem-ep2"><img src="assets/thumbs/chengzilhy-seedance-2-5-ivy-problem-ep2.jpg" width="200" alt="Seedance 2.5 The Ivy Problem, Episode 2"></a><br><a href="cases/chengzilhy-seedance-2-5-ivy-problem-ep2.md">Seedance 2.5 The Ivy Problem, Episode 2</a> · 👍 77</td>
@@ -78,7 +78,7 @@ Seedance 2.5 side by side with other models. Each comparison also appears in the
 
 ## What gets in
 
-Only good cases: ones EvalCases marked amazing or featured, or whose original post earned at least 100 points (likes + 2 × bookmarks).
+Only good cases: ones VibeBench marked amazing or featured, or whose original post earned at least 100 points (likes + 2 × bookmarks).
 
 ## Credit and removal
 

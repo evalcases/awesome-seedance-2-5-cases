@@ -1,6 +1,6 @@
 # Black Falcon vs Seedance 2.5: Inception-Style City Fold
 
-> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/masonmosen-black-falcon-vs-seedance-2-5-city-fold
+> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/masonmosen-black-falcon-vs-seedance-2-5-city-fold
 
 Mason Mosen compared Black Falcon and Seedance 2.5 on the same Inception-style city-fold prompt on Higgsfield Arena. The stacked video labels Black Falcon on top and Seedance 2.5 below.
 
@@ -13,15 +13,15 @@ Mason Mosen compared Black Falcon and Seedance 2.5 on the same Inception-style c
 
 ## Side-by-side output
 
-[![Black Falcon vs Seedance 2.5: Inception-Style City Fold — watch on EvalCases](https://files.evalcases.com/cases/masonmosen-black-falcon-vs-seedance-2-5-city-fold/x-image-d448eaf8bef3.jpg)](https://www.evalcases.com/cases/masonmosen-black-falcon-vs-seedance-2-5-city-fold)
+[![Black Falcon vs Seedance 2.5: Inception-Style City Fold — watch on VibeBench](https://files.evalcases.com/cases/masonmosen-black-falcon-vs-seedance-2-5-city-fold/x-image-d448eaf8bef3.jpg)](https://www.evalcases.com/cases/masonmosen-black-falcon-vs-seedance-2-5-city-fold)
 
-▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/masonmosen-black-falcon-vs-seedance-2-5-city-fold)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/masonmosen-black-falcon-vs-seedance-2-5-city-fold)
 
 ## What the author said
 
 > Black Falcon nails the 3D spatial physics.
 
 ---
-[Original post](https://x.com/MasonMosen/status/2129526158815645709) by @MasonMosen · added to EvalCases on 2026-12-08 · [View on evalcases.com](https://www.evalcases.com/cases/masonmosen-black-falcon-vs-seedance-2-5-city-fold)
+[Original post](https://x.com/MasonMosen/status/2129526158815645709) by @MasonMosen · added to VibeBench on 2026-12-08 · [View on evalcases.com](https://www.evalcases.com/cases/masonmosen-black-falcon-vs-seedance-2-5-city-fold)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-seedance-2-5-cases/issues/new)._

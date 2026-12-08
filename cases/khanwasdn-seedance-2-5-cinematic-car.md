@@ -1,6 +1,6 @@
 # Seedance 2.5 Cinematic Car Adrenaline
 
-> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/khanwasdn-seedance-2-5-cinematic-car
+> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/khanwasdn-seedance-2-5-cinematic-car
 
 KhanWasdn created a Seedance 2.5 cinematic short centered on a powerful car and pure adrenaline.
 
@@ -13,11 +13,11 @@ KhanWasdn created a Seedance 2.5 cinematic short centered on a powerful car and 
 
 ## Output
 
-[![Seedance 2.5 Cinematic Car Adrenaline — watch on EvalCases](https://files.evalcases.com/cases/khanwasdn-seedance-2-5-cinematic-car/x-image-3e5bdbd930a0.jpg)](https://www.evalcases.com/cases/khanwasdn-seedance-2-5-cinematic-car)
+[![Seedance 2.5 Cinematic Car Adrenaline — watch on VibeBench](https://files.evalcases.com/cases/khanwasdn-seedance-2-5-cinematic-car/x-image-3e5bdbd930a0.jpg)](https://www.evalcases.com/cases/khanwasdn-seedance-2-5-cinematic-car)
 
-▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/khanwasdn-seedance-2-5-cinematic-car)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/khanwasdn-seedance-2-5-cinematic-car)
 
 ---
-[Original post](https://x.com/KhanWasdn/status/2129578434615816681) by @KhanWasdn · added to EvalCases on 2026-12-06 · [View on evalcases.com](https://www.evalcases.com/cases/khanwasdn-seedance-2-5-cinematic-car)
+[Original post](https://x.com/KhanWasdn/status/2129578434615816681) by @KhanWasdn · added to VibeBench on 2026-12-06 · [View on evalcases.com](https://www.evalcases.com/cases/khanwasdn-seedance-2-5-cinematic-car)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-seedance-2-5-cases/issues/new)._

@@ -1,6 +1,6 @@
 # Seedance 2.5: Dragon Life Episode 14, Ice Dragon and Bubble Magic
 
-> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/zunairasaeedai-seedance-2-5-dragon-life-ep14
+> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/zunairasaeedai-seedance-2-5-dragon-life-ep14
 
 ZunairaSaeedAi shared a Seedance 2.5 short from her Dragon Life series in which a girl and an ice dragon play with a magic soap bubble in a countryside village.
 
@@ -9,7 +9,7 @@ ZunairaSaeedAi shared a Seedance 2.5 short from her Dragon Life series in which 
 | Model | [Seedance 2.5](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@ZunairaSaeedAi](https://x.com/ZunairaSaeedAi) |
-| Original post | 3.3k views · 129 likes · 11 reposts · 14 replies (as of 2026-12-07) |
+| Original post | 3.3k views · 129 likes · 11 reposts · 34 bookmarks · 14 replies (as of 2026-12-08) |
 
 ## Prompt
 
@@ -95,13 +95,13 @@ Reproduce the exact visual storytelling, character interactions, shot progressio
 
 ## Output
 
-[![Seedance 2.5: Dragon Life Episode 14, Ice Dragon and Bubble Magic — watch on EvalCases](https://files.evalcases.com/cases/zunairasaeedai-seedance-2-5-dragon-life-ep14/x-image-d29f88c819ea.jpg)](https://www.evalcases.com/cases/zunairasaeedai-seedance-2-5-dragon-life-ep14)
+[![Seedance 2.5: Dragon Life Episode 14, Ice Dragon and Bubble Magic — watch on VibeBench](https://files.evalcases.com/cases/zunairasaeedai-seedance-2-5-dragon-life-ep14/x-image-d29f88c819ea.jpg)](https://www.evalcases.com/cases/zunairasaeedai-seedance-2-5-dragon-life-ep14)
 
-▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/zunairasaeedai-seedance-2-5-dragon-life-ep14)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/zunairasaeedai-seedance-2-5-dragon-life-ep14)
 
 **Note:** Author credits Seedance 2.5 and posted the full storyboard prompt in a follow-up reply in the same thread.
 
 ---
-[Original post](https://x.com/ZunairaSaeedAi/status/2129043620338798895) by @ZunairaSaeedAi · added to EvalCases on 2026-12-05 · [View on evalcases.com](https://www.evalcases.com/cases/zunairasaeedai-seedance-2-5-dragon-life-ep14)
+[Original post](https://x.com/ZunairaSaeedAi/status/2129043620338798895) by @ZunairaSaeedAi · added to VibeBench on 2026-12-05 · [View on evalcases.com](https://www.evalcases.com/cases/zunairasaeedai-seedance-2-5-dragon-life-ep14)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-seedance-2-5-cases/issues/new)._

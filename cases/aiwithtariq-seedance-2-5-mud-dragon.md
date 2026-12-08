@@ -1,6 +1,6 @@
 # Seedance 2.5 Mud Dragon Revenge
 
-> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/aiwithtariq-seedance-2-5-mud-dragon
+> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/aiwithtariq-seedance-2-5-mud-dragon
 
 AiWithTariq created a Seedance 2.5 short in ElevenLabs Creative in which a muddy prank awakens a giant mud dragon and a furious girl gets her revenge.
 
@@ -13,11 +13,11 @@ AiWithTariq created a Seedance 2.5 short in ElevenLabs Creative in which a muddy
 
 ## Output
 
-[![Seedance 2.5 Mud Dragon Revenge — watch on EvalCases](https://files.evalcases.com/cases/aiwithtariq-seedance-2-5-mud-dragon/x-image-4e0fe852429b.jpg)](https://www.evalcases.com/cases/aiwithtariq-seedance-2-5-mud-dragon)
+[![Seedance 2.5 Mud Dragon Revenge — watch on VibeBench](https://files.evalcases.com/cases/aiwithtariq-seedance-2-5-mud-dragon/x-image-4e0fe852429b.jpg)](https://www.evalcases.com/cases/aiwithtariq-seedance-2-5-mud-dragon)
 
-▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/aiwithtariq-seedance-2-5-mud-dragon)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/aiwithtariq-seedance-2-5-mud-dragon)
 
 ---
-[Original post](https://x.com/AiWithTariq/status/2129495758764490984) by @AiWithTariq · added to EvalCases on 2026-12-06 · [View on evalcases.com](https://www.evalcases.com/cases/aiwithtariq-seedance-2-5-mud-dragon)
+[Original post](https://x.com/AiWithTariq/status/2129495758764490984) by @AiWithTariq · added to VibeBench on 2026-12-06 · [View on evalcases.com](https://www.evalcases.com/cases/aiwithtariq-seedance-2-5-mud-dragon)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-seedance-2-5-cases/issues/new)._

@@ -1,6 +1,6 @@
 # Seedance 2.5 Episode 1: One Point
 
-> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/polijus8654-seedance-2-5-one-point
+> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/polijus8654-seedance-2-5-one-point
 
 polijus8654 created a Seedance 2.5 British-drama short on YouArtStudio, Episode 1: One Point, about a student who keeps finishing second because the other person loses the points on purpose.
 
@@ -13,11 +13,11 @@ polijus8654 created a Seedance 2.5 British-drama short on YouArtStudio, Episode 
 
 ## Output
 
-[![Seedance 2.5 Episode 1: One Point — watch on EvalCases](https://files.evalcases.com/cases/polijus8654-seedance-2-5-one-point/x-image-757ae0d874f7.jpg)](https://www.evalcases.com/cases/polijus8654-seedance-2-5-one-point)
+[![Seedance 2.5 Episode 1: One Point — watch on VibeBench](https://files.evalcases.com/cases/polijus8654-seedance-2-5-one-point/x-image-757ae0d874f7.jpg)](https://www.evalcases.com/cases/polijus8654-seedance-2-5-one-point)
 
-▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/polijus8654-seedance-2-5-one-point)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/polijus8654-seedance-2-5-one-point)
 
 ---
-[Original post](https://x.com/polijus8654/status/2129560331613786222) by @polijus8654 · added to EvalCases on 2026-12-06 · [View on evalcases.com](https://www.evalcases.com/cases/polijus8654-seedance-2-5-one-point)
+[Original post](https://x.com/polijus8654/status/2129560331613786222) by @polijus8654 · added to VibeBench on 2026-12-06 · [View on evalcases.com](https://www.evalcases.com/cases/polijus8654-seedance-2-5-one-point)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-seedance-2-5-cases/issues/new)._

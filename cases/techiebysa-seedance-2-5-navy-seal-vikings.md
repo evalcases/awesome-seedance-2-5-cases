@@ -1,6 +1,6 @@
 # Seedance 2.5 Navy SEAL Versus Vikings
 
-> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/techiebysa-seedance-2-5-navy-seal-vikings
+> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/techiebysa-seedance-2-5-navy-seal-vikings
 
 TechieBySA posted a Seedance 2.5 short asking what if a Navy SEAL fought vikings, and pointed to a prompt link.
 
@@ -13,11 +13,11 @@ TechieBySA posted a Seedance 2.5 short asking what if a Navy SEAL fought vikings
 
 ## Output
 
-[![Seedance 2.5 Navy SEAL Versus Vikings — watch on EvalCases](https://files.evalcases.com/cases/techiebysa-seedance-2-5-navy-seal-vikings/x-image-e687e0312ec6.jpg)](https://www.evalcases.com/cases/techiebysa-seedance-2-5-navy-seal-vikings)
+[![Seedance 2.5 Navy SEAL Versus Vikings — watch on VibeBench](https://files.evalcases.com/cases/techiebysa-seedance-2-5-navy-seal-vikings/x-image-e687e0312ec6.jpg)](https://www.evalcases.com/cases/techiebysa-seedance-2-5-navy-seal-vikings)
 
-▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/techiebysa-seedance-2-5-navy-seal-vikings)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/techiebysa-seedance-2-5-navy-seal-vikings)
 
 ---
-[Original post](https://x.com/TechieBySA/status/2129579271693730115) by @TechieBySA · added to EvalCases on 2026-12-06 · [View on evalcases.com](https://www.evalcases.com/cases/techiebysa-seedance-2-5-navy-seal-vikings)
+[Original post](https://x.com/TechieBySA/status/2129579271693730115) by @TechieBySA · added to VibeBench on 2026-12-06 · [View on evalcases.com](https://www.evalcases.com/cases/techiebysa-seedance-2-5-navy-seal-vikings)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-seedance-2-5-cases/issues/new)._

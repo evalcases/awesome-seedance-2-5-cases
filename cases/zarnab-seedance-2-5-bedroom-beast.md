@@ -1,6 +1,6 @@
 # Seedance 2.5 Bedroom Transformation Horror Short
 
-> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/zarnab-seedance-2-5-bedroom-beast
+> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/zarnab-seedance-2-5-bedroom-beast
 
 Zarnab_with_Ai used Seedance 2.5 to make a 30-second vertical 3D animated horror-drama in which a man transforms into a beast in a bedroom, then returns to human form to embrace the woman.
 
@@ -35,11 +35,11 @@ Maintain consistent character appearances, clothing, hairstyles, and facial feat
 
 ## Output
 
-[![Seedance 2.5 Bedroom Transformation Horror Short — watch on EvalCases](https://files.evalcases.com/cases/zarnab-seedance-2-5-bedroom-beast/x-image-ab2878d537b5.jpg)](https://www.evalcases.com/cases/zarnab-seedance-2-5-bedroom-beast)
+[![Seedance 2.5 Bedroom Transformation Horror Short — watch on VibeBench](https://files.evalcases.com/cases/zarnab-seedance-2-5-bedroom-beast/x-image-ab2878d537b5.jpg)](https://www.evalcases.com/cases/zarnab-seedance-2-5-bedroom-beast)
 
-▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/zarnab-seedance-2-5-bedroom-beast)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/zarnab-seedance-2-5-bedroom-beast)
 
 ---
-[Original post](https://x.com/Zarnab_with_Ai/status/2129770907183030533) by @Zarnab_with_Ai · added to EvalCases on 2026-12-07 · [View on evalcases.com](https://www.evalcases.com/cases/zarnab-seedance-2-5-bedroom-beast)
+[Original post](https://x.com/Zarnab_with_Ai/status/2129770907183030533) by @Zarnab_with_Ai · added to VibeBench on 2026-12-07 · [View on evalcases.com](https://www.evalcases.com/cases/zarnab-seedance-2-5-bedroom-beast)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-seedance-2-5-cases/issues/new)._

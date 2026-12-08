@@ -1,6 +1,6 @@
 # Seedance 2.5 The Ivy Problem, Episode 2
 
-> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/chengzilhy-seedance-2-5-ivy-problem-ep2
+> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/chengzilhy-seedance-2-5-ivy-problem-ep2
 
 Chengzilhy made The Ivy Problem Episode 2 with Seedance 2.5, using dialogue written by Gemini 4 Neon, about forgetting to put on your glasses.
 
@@ -13,11 +13,11 @@ Chengzilhy made The Ivy Problem Episode 2 with Seedance 2.5, using dialogue writ
 
 ## Output
 
-[![Seedance 2.5 The Ivy Problem, Episode 2 — watch on EvalCases](https://files.evalcases.com/cases/chengzilhy-seedance-2-5-ivy-problem-ep2/x-image-00654c236af9.jpg)](https://www.evalcases.com/cases/chengzilhy-seedance-2-5-ivy-problem-ep2)
+[![Seedance 2.5 The Ivy Problem, Episode 2 — watch on VibeBench](https://files.evalcases.com/cases/chengzilhy-seedance-2-5-ivy-problem-ep2/x-image-00654c236af9.jpg)](https://www.evalcases.com/cases/chengzilhy-seedance-2-5-ivy-problem-ep2)
 
-▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/chengzilhy-seedance-2-5-ivy-problem-ep2)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/chengzilhy-seedance-2-5-ivy-problem-ep2)
 
 ---
-[Original post](https://x.com/Chengzilhy/status/2129501071215390986) by @Chengzilhy · added to EvalCases on 2026-12-06 · [View on evalcases.com](https://www.evalcases.com/cases/chengzilhy-seedance-2-5-ivy-problem-ep2)
+[Original post](https://x.com/Chengzilhy/status/2129501071215390986) by @Chengzilhy · added to VibeBench on 2026-12-06 · [View on evalcases.com](https://www.evalcases.com/cases/chengzilhy-seedance-2-5-ivy-problem-ep2)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-seedance-2-5-cases/issues/new)._

@@ -1,6 +1,6 @@
 # Seedance 2.5 Mr. No Reaction
 
-> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/imhealmachine-seedance-2-5-mr-no-reaction
+> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/imhealmachine-seedance-2-5-mr-no-reaction
 
 imhealmachine made a Seedance 2.5 video titled Mr. No Reaction in Beancat.
 
@@ -13,11 +13,11 @@ imhealmachine made a Seedance 2.5 video titled Mr. No Reaction in Beancat.
 
 ## Output
 
-[![Seedance 2.5 Mr. No Reaction — watch on EvalCases](https://files.evalcases.com/cases/imhealmachine-seedance-2-5-mr-no-reaction/x-image-343503266c2a.jpg)](https://www.evalcases.com/cases/imhealmachine-seedance-2-5-mr-no-reaction)
+[![Seedance 2.5 Mr. No Reaction — watch on VibeBench](https://files.evalcases.com/cases/imhealmachine-seedance-2-5-mr-no-reaction/x-image-343503266c2a.jpg)](https://www.evalcases.com/cases/imhealmachine-seedance-2-5-mr-no-reaction)
 
-▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/imhealmachine-seedance-2-5-mr-no-reaction)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/imhealmachine-seedance-2-5-mr-no-reaction)
 
 ---
-[Original post](https://x.com/imhealmachine/status/2129549532132458749) by @imhealmachine · added to EvalCases on 2026-12-06 · [View on evalcases.com](https://www.evalcases.com/cases/imhealmachine-seedance-2-5-mr-no-reaction)
+[Original post](https://x.com/imhealmachine/status/2129549532132458749) by @imhealmachine · added to VibeBench on 2026-12-06 · [View on evalcases.com](https://www.evalcases.com/cases/imhealmachine-seedance-2-5-mr-no-reaction)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-seedance-2-5-cases/issues/new)._
