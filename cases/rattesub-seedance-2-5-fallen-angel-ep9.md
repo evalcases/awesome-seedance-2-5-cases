@@ -9,7 +9,7 @@ Ratte's ninth episode, with video credited to Seedance 2.5, follows a nameless d
 | Model | [Seedance 2.5](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@RatteSub](https://x.com/RatteSub) |
-| Original post | 40k views · 898 likes · 194 reposts · 35 replies (as of 2026-12-07) |
+| Original post | 42k views · 899 likes · 196 reposts · 24 bookmarks · 35 replies (as of 2026-12-08) |
 
 ## Output
 
