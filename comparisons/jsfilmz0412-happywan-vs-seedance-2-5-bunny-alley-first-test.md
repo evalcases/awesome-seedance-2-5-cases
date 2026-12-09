@@ -1,6 +1,6 @@
 # HappyWan vs Seedance 2.5: First Test Bunny Alley
 
-> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/jsfilmz0412-happywan-vs-seedance-2-5-bunny-alley-first-test
+> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/jsfilmz0412-happywan-vs-seedance-2-5-bunny-alley-first-test
 
 JSFILMZ posted a first HappyWan vs Seedance 2.5 test clip from Topview. The stacked video labels HappyWan on top and Seedance 2.5 below.
 
@@ -13,11 +13,11 @@ JSFILMZ posted a first HappyWan vs Seedance 2.5 test clip from Topview. The stac
 
 ## Side-by-side output
 
-[![HappyWan vs Seedance 2.5: First Test Bunny Alley — watch on VibeBench](https://files.evalcases.com/cases/jsfilmz0412-happywan-vs-seedance-2-5-bunny-alley-first-test/x-image-0e9524b36cf1.jpg)](https://www.evalcases.com/cases/jsfilmz0412-happywan-vs-seedance-2-5-bunny-alley-first-test)
+[![HappyWan vs Seedance 2.5: First Test Bunny Alley — watch on EvalCases](https://files.evalcases.com/cases/jsfilmz0412-happywan-vs-seedance-2-5-bunny-alley-first-test/x-image-0e9524b36cf1.jpg)](https://www.evalcases.com/cases/jsfilmz0412-happywan-vs-seedance-2-5-bunny-alley-first-test)
 
-▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/jsfilmz0412-happywan-vs-seedance-2-5-bunny-alley-first-test)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/jsfilmz0412-happywan-vs-seedance-2-5-bunny-alley-first-test)
 
 ---
-[Original post](https://x.com/JSFILMZ0412/status/2129123413549552007) by @JSFILMZ0412 · added to VibeBench on 2026-12-08 · [View on evalcases.com](https://www.evalcases.com/cases/jsfilmz0412-happywan-vs-seedance-2-5-bunny-alley-first-test)
+[Original post](https://x.com/JSFILMZ0412/status/2129123413549552007) by @JSFILMZ0412 · added to EvalCases on 2026-12-08 · [View on evalcases.com](https://www.evalcases.com/cases/jsfilmz0412-happywan-vs-seedance-2-5-bunny-alley-first-test)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-seedance-2-5-cases/issues/new)._

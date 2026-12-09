@@ -1,14 +1,14 @@
-<a href="https://www.evalcases.com/models/seedance-2-5"><img src="assets/banner.png" width="100%" alt="Seedance 2.5 examples &amp; prompts on VibeBench"></a>
+<a href="https://www.evalcases.com/models/seedance-2-5"><img src="assets/banner.png" width="100%" alt="Seedance 2.5 examples &amp; prompts on EvalCases"></a>
 
 # Awesome Seedance 2.5 cases: examples & prompts
 
-The best real-world Seedance 2.5 outputs people posted, picked by [VibeBench](https://www.evalcases.com). Click a preview to watch or run the case on evalcases.com; click a title for its context, prompt (when the author shared it) and output.
+The best real-world Seedance 2.5 outputs people posted, picked by [EvalCases](https://www.evalcases.com). Click a preview to watch or run the case on evalcases.com; click a title for its context, prompt (when the author shared it) and output.
 
 **Vendor:** ByteDance Seed  
 **Released:** 2026-08-07  
-**On VibeBench:** https://www.evalcases.com/models/seedance-2-5
+**On EvalCases:** https://www.evalcases.com/models/seedance-2-5
 
-## Cases (63)
+## Cases (50)
 
 <table>
 <tr>
@@ -86,29 +86,10 @@ The best real-world Seedance 2.5 outputs people posted, picked by [VibeBench](ht
 <tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/simplyannisa-seedance-2-5-little-snap"><img src="assets/thumbs/simplyannisa-seedance-2-5-little-snap.jpg" width="200" alt="Seedance 2.5: A Little Snap Can Change Everything"></a><br><a href="cases/simplyannisa-seedance-2-5-little-snap.md">Seedance 2.5: A Little Snap Can Change Everything</a> · 👍 90</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/aiwithsynthia-seedance-2-5-karma-icecream"><img src="assets/thumbs/aiwithsynthia-seedance-2-5-karma-icecream.jpg" width="200" alt="Seedance 2.5: Karma Served Frozen on a Seoul Street"></a><br><a href="cases/aiwithsynthia-seedance-2-5-karma-icecream.md">Seedance 2.5: Karma Served Frozen on a Seoul Street</a> · 👍 73</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/mohdadnana86218-seedance-2-5-tiny-world"><img src="assets/thumbs/mohdadnana86218-seedance-2-5-tiny-world.jpg" width="200" alt="Seedance 2.5 A Tiny World"></a><br><a href="cases/mohdadnana86218-seedance-2-5-tiny-world.md">Seedance 2.5 A Tiny World</a> · 👍 77</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/simplyannisa-seedance-2-5-busan-summer-vlog"><img src="assets/thumbs/simplyannisa-seedance-2-5-busan-summer-vlog.jpg" width="200" alt="Seedance 2.5: A 2003 Camcorder Summer Vlog in Busan"></a><br><a href="cases/simplyannisa-seedance-2-5-busan-summer-vlog.md">Seedance 2.5: A 2003 Camcorder Summer Vlog in Busan</a> · 👍 73</td>
-</tr>
-<tr>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/hey-am-cherry-seedance-2-5-city-sleeps-tokyo-vlog"><img src="assets/thumbs/hey-am-cherry-seedance-2-5-city-sleeps-tokyo-vlog.jpg" width="200" alt="Seedance 2.5: When the City Sleeps"></a><br><a href="cases/hey-am-cherry-seedance-2-5-city-sleeps-tokyo-vlog.md">Seedance 2.5: When the City Sleeps</a> · 👍 66</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/seedance-2-5-life-with-dragon-ep27"><img src="assets/thumbs/seedance-2-5-life-with-dragon-ep27.jpg" width="200" alt="Life With Dragon Episode 27, Made with Seedance 2.5"></a><br><a href="cases/seedance-2-5-life-with-dragon-ep27.md">Life With Dragon Episode 27, Made with Seedance 2.5</a> · 👍 54</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/esha6300-seedance-2-5-woman-and-dog"><img src="assets/thumbs/esha6300-seedance-2-5-woman-and-dog.jpg" width="200" alt="Seedance 2.5: Woman and Dog in a Dim Room"></a><br><a href="cases/esha6300-seedance-2-5-woman-and-dog.md">Seedance 2.5: Woman and Dog in a Dim Room</a> · 👍 55</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/federicountry-seedance-2-5-cliff-gorge-flight"><img src="assets/thumbs/federicountry-seedance-2-5-cliff-gorge-flight.jpg" width="200" alt="Seedance 2.5 Single-Prompt Cliff Gorge Flight"></a><br><a href="cases/federicountry-seedance-2-5-cliff-gorge-flight.md">Seedance 2.5 Single-Prompt Cliff Gorge Flight</a> · 👍 42</td>
-</tr>
-<tr>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/punpuninuhime-seedance-2-5-hurry-everyday"><img src="assets/thumbs/punpuninuhime-seedance-2-5-hurry-everyday.jpg" width="200" alt="Seedance 2.5: A 60-Second Short About Everyday Hurry"></a><br><a href="cases/punpuninuhime-seedance-2-5-hurry-everyday.md">Seedance 2.5: A 60-Second Short About Everyday Hurry</a> · 👍 68</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/szounft-seedance-2-5-santa-not-home"><img src="assets/thumbs/szounft-seedance-2-5-santa-not-home.jpg" width="200" alt="Seedance 2.5 サンタ宅、ご不在ッス"></a><br><a href="cases/szounft-seedance-2-5-santa-not-home.md">Seedance 2.5 サンタ宅、ご不在ッス</a> · 👍 68</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/missdelulu9-seedance-2-5-summer-festival-evening"><img src="assets/thumbs/missdelulu9-seedance-2-5-summer-festival-evening.jpg" width="200" alt="Seedance 2.5: Summer Festival Evening"></a><br><a href="cases/missdelulu9-seedance-2-5-summer-festival-evening.md">Seedance 2.5: Summer Festival Evening</a> · 👍 54</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/punpuninuhime-seedance-2-5-christmas-audition"><img src="assets/thumbs/punpuninuhime-seedance-2-5-christmas-audition.jpg" width="200" alt="Seedance 2.5: Christmas Audition Short with a Teddy Bear"></a><br><a href="cases/punpuninuhime-seedance-2-5-christmas-audition.md">Seedance 2.5: Christmas Audition Short with a Teddy Bear</a> · 👍 65</td>
-</tr>
-<tr>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/ginipigi-seedance-2-5-parallel-world-portrait"><img src="assets/thumbs/ginipigi-seedance-2-5-parallel-world-portrait.jpg" width="200" alt="Seedance 2.5: Parallel-World Portrait"></a><br><a href="cases/ginipigi-seedance-2-5-parallel-world-portrait.md">Seedance 2.5: Parallel-World Portrait</a> · 👍 21</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/yourplugai-seedance-2-5-avalanche-of-iron"><img src="assets/thumbs/yourplugai-seedance-2-5-avalanche-of-iron.jpg" width="200" alt="Seedance 2.5: Avalanche of Iron"></a><br><a href="cases/yourplugai-seedance-2-5-avalanche-of-iron.md">Seedance 2.5: Avalanche of Iron</a> · 👍 52</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/amiranoor996-seedance-2-5-vertical-cinematic"><img src="assets/thumbs/amiranoor996-seedance-2-5-vertical-cinematic.jpg" width="200" alt="Seedance 2.5 Vertical Ultra-Realistic Cinematic"></a><br><a href="cases/amiranoor996-seedance-2-5-vertical-cinematic.md">Seedance 2.5 Vertical Ultra-Realistic Cinematic</a> · 👍 2</td>
 </tr>
 </table>
 
-## Comparisons (26)
+## Comparisons (14)
 
 Seedance 2.5 side by side with other models. Each comparison also appears in the other models' repos.
 
@@ -134,30 +115,12 @@ Seedance 2.5 side by side with other models. Each comparison also appears in the
 <tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/jsfilmz0412-happywan-vs-seedance-2-5-bunny-alley-first-test"><img src="assets/thumbs/jsfilmz0412-happywan-vs-seedance-2-5-bunny-alley-first-test.jpg" width="200" alt="HappyWan vs Seedance 2.5: First Test Bunny Alley"></a><br><a href="comparisons/jsfilmz0412-happywan-vs-seedance-2-5-bunny-alley-first-test.md">HappyWan vs Seedance 2.5: First Test Bunny Alley</a> · 👍 83</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/thanksgiving-turkey-heist-comparison"><img src="assets/thumbs/thanksgiving-turkey-heist-comparison.jpg" width="200" alt="Thanksgiving Turkey Heist Comparison"></a><br><a href="comparisons/thanksgiving-turkey-heist-comparison.md">Thanksgiving Turkey Heist Comparison</a> · 👍 91</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/aiwithraza-seedance-2-5-vs-black-falcon"><img src="assets/thumbs/aiwithraza-seedance-2-5-vs-black-falcon.jpg" width="200" alt="Seedance 2.5 vs Black Falcon: Street and Skyscraper Dragon"></a><br><a href="comparisons/aiwithraza-seedance-2-5-vs-black-falcon.md">Seedance 2.5 vs Black Falcon: Street and Skyscraper Dragon</a> · 👍 35</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/leaf-sanren-seedance-2-5-vs-black-falcon-zombie-warrior"><img src="assets/thumbs/leaf-sanren-seedance-2-5-vs-black-falcon-zombie-warrior.jpg" width="200" alt="Seedance 2.5 vs Black Falcon: Qing-Official Zombie Warrior, Same Prompt"></a><br><a href="comparisons/leaf-sanren-seedance-2-5-vs-black-falcon-zombie-warrior.md">Seedance 2.5 vs Black Falcon: Qing-Official Zombie Warrior, Same Prompt</a> · 👍 24</td>
-</tr>
-<tr>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/sunra-ai-happywan-vs-seedance-2-5-colossal-creatures"><img src="assets/thumbs/sunra-ai-happywan-vs-seedance-2-5-colossal-creatures.jpg" width="200" alt="HappyWan vs Seedance 2.5: Colossal Creatures"></a><br><a href="comparisons/sunra-ai-happywan-vs-seedance-2-5-colossal-creatures.md">HappyWan vs Seedance 2.5: Colossal Creatures</a> · 👍 47</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/sunra-ai-happywan-vs-seedance-2-5-war-armies"><img src="assets/thumbs/sunra-ai-happywan-vs-seedance-2-5-war-armies.jpg" width="200" alt="HappyWan vs Seedance 2.5: War Movie Scale Test"></a><br><a href="comparisons/sunra-ai-happywan-vs-seedance-2-5-war-armies.md">HappyWan vs Seedance 2.5: War Movie Scale Test</a> · 👍 44</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/sunra-ai-happywan-vs-seedance-2-5-detail-stress"><img src="assets/thumbs/sunra-ai-happywan-vs-seedance-2-5-detail-stress.jpg" width="200" alt="HappyWan vs Seedance 2.5: Detail Stress Test"></a><br><a href="comparisons/sunra-ai-happywan-vs-seedance-2-5-detail-stress.md">HappyWan vs Seedance 2.5: Detail Stress Test</a> · 👍 36</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/maddiesmitxfs1-happywan-vs-seedance-2-5-same-prompt-ref"><img src="assets/thumbs/maddiesmitxfs1-happywan-vs-seedance-2-5-same-prompt-ref.jpg" width="200" alt="HappyWan vs Seedance 2.5: Same Prompt and Reference"></a><br><a href="comparisons/maddiesmitxfs1-happywan-vs-seedance-2-5-same-prompt-ref.md">HappyWan vs Seedance 2.5: Same Prompt and Reference</a> · 👍 23</td>
-</tr>
-<tr>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/sunra-ai-happywan-vs-seedance-2-5-continuous-take"><img src="assets/thumbs/sunra-ai-happywan-vs-seedance-2-5-continuous-take.jpg" width="200" alt="HappyWan vs Seedance 2.5: One Continuous Take"></a><br><a href="comparisons/sunra-ai-happywan-vs-seedance-2-5-continuous-take.md">HappyWan vs Seedance 2.5: One Continuous Take</a> · 👍 16</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/sunra-ai-happywan-vs-seedance-2-5-impossible-scale"><img src="assets/thumbs/sunra-ai-happywan-vs-seedance-2-5-impossible-scale.jpg" width="200" alt="HappyWan vs Seedance 2.5: Impossible Scale City Hit"></a><br><a href="comparisons/sunra-ai-happywan-vs-seedance-2-5-impossible-scale.md">HappyWan vs Seedance 2.5: Impossible Scale City Hit</a> · 👍 14</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/sunra-ai-happywan-vs-seedance-2-5-fight-scene"><img src="assets/thumbs/sunra-ai-happywan-vs-seedance-2-5-fight-scene.jpg" width="200" alt="HappyWan vs Seedance 2.5: Fight Scene Edition"></a><br><a href="comparisons/sunra-ai-happywan-vs-seedance-2-5-fight-scene.md">HappyWan vs Seedance 2.5: Fight Scene Edition</a> · 👍 8</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/sunra-ai-happywan-vs-seedance-2-5-frozen-time"><img src="assets/thumbs/sunra-ai-happywan-vs-seedance-2-5-frozen-time.jpg" width="200" alt="HappyWan vs Seedance 2.5: Frozen-Time Explosion"></a><br><a href="comparisons/sunra-ai-happywan-vs-seedance-2-5-frozen-time.md">HappyWan vs Seedance 2.5: Frozen-Time Explosion</a> · 👍 5</td>
-</tr>
-<tr>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/sunra-ai-happywan-vs-seedance-2-5-blockbuster-breach"><img src="assets/thumbs/sunra-ai-happywan-vs-seedance-2-5-blockbuster-breach.jpg" width="200" alt="HappyWan vs Seedance 2.5: Blockbuster Breach"></a><br><a href="comparisons/sunra-ai-happywan-vs-seedance-2-5-blockbuster-breach.md">HappyWan vs Seedance 2.5: Blockbuster Breach</a> · 👍 3</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/aira368-happywan-vs-seedance-424518"><img src="assets/thumbs/aira368-happywan-vs-seedance-424518.jpg" width="200" alt="Paper-cutout animation test: HappyWan vs. Seedance (sound on)."></a><br><a href="comparisons/aira368-happywan-vs-seedance-424518.md">Paper-cutout animation test: HappyWan vs. Seedance (sound on).</a> · 👍 3</td>
 </tr>
 </table>
 
 ## What gets in
 
-Only good cases: ones VibeBench marked amazing or featured, or whose original post earned at least 100 points (likes + 2 × bookmarks).
+Only good cases: ones EvalCases marked amazing or featured, or whose original post earned at least 100 points (likes + 2 × bookmarks).
 
 ## Credit and removal
 

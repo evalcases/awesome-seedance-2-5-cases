@@ -1,6 +1,6 @@
 # Seedance 2.5: Icebreaker in a Frozen Ocean
 
-> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/zarnishnael-seedance-2-5-icebreaker-frozen-ocean
+> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/zarnishnael-seedance-2-5-icebreaker-frozen-ocean
 
 ZarnishNael shares an icebreaker moving through a frozen Arctic ocean, made with Seedance 2.5.
 
@@ -19,11 +19,11 @@ A massive modern icebreaker ship slowly navigating through a vast frozen Arctic 
 
 ## Output
 
-[![Seedance 2.5: Icebreaker in a Frozen Ocean — watch on VibeBench](https://files.evalcases.com/cases/zarnishnael-seedance-2-5-icebreaker-frozen-ocean/x-image-be6cd11cb48d.jpg)](https://www.evalcases.com/cases/zarnishnael-seedance-2-5-icebreaker-frozen-ocean)
+[![Seedance 2.5: Icebreaker in a Frozen Ocean — watch on EvalCases](https://files.evalcases.com/cases/zarnishnael-seedance-2-5-icebreaker-frozen-ocean/x-image-be6cd11cb48d.jpg)](https://www.evalcases.com/cases/zarnishnael-seedance-2-5-icebreaker-frozen-ocean)
 
-▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/zarnishnael-seedance-2-5-icebreaker-frozen-ocean)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/zarnishnael-seedance-2-5-icebreaker-frozen-ocean)
 
 ---
-[Original post](https://x.com/ZarnishNael/status/2130159927788478805) by @ZarnishNael · added to VibeBench on 2026-12-08 · [View on evalcases.com](https://www.evalcases.com/cases/zarnishnael-seedance-2-5-icebreaker-frozen-ocean)
+[Original post](https://x.com/ZarnishNael/status/2130159927788478805) by @ZarnishNael · added to EvalCases on 2026-12-08 · [View on evalcases.com](https://www.evalcases.com/cases/zarnishnael-seedance-2-5-icebreaker-frozen-ocean)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-seedance-2-5-cases/issues/new)._

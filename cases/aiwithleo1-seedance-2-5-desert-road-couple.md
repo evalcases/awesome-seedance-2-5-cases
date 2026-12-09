@@ -1,6 +1,6 @@
 # Seedance 2.5: Desert Road
 
-> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/aiwithleo1-seedance-2-5-desert-road-couple
+> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/aiwithleo1-seedance-2-5-desert-road-couple
 
 aiwithleo1 shares a Seedance 2.5 scene of two people beside a car on a desert road and praises the visual detail.
 
@@ -13,11 +13,11 @@ aiwithleo1 shares a Seedance 2.5 scene of two people beside a car on a desert ro
 
 ## Output
 
-[![Seedance 2.5: Desert Road — watch on VibeBench](https://files.evalcases.com/cases/aiwithleo1-seedance-2-5-desert-road-couple/x-image-d616c41dea72.jpg)](https://www.evalcases.com/cases/aiwithleo1-seedance-2-5-desert-road-couple)
+[![Seedance 2.5: Desert Road — watch on EvalCases](https://files.evalcases.com/cases/aiwithleo1-seedance-2-5-desert-road-couple/x-image-d616c41dea72.jpg)](https://www.evalcases.com/cases/aiwithleo1-seedance-2-5-desert-road-couple)
 
-▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/aiwithleo1-seedance-2-5-desert-road-couple)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/aiwithleo1-seedance-2-5-desert-road-couple)
 
 ---
-[Original post](https://x.com/aiwithleo1/status/2130157926769987826) by @aiwithleo1 · added to VibeBench on 2026-12-08 · [View on evalcases.com](https://www.evalcases.com/cases/aiwithleo1-seedance-2-5-desert-road-couple)
+[Original post](https://x.com/aiwithleo1/status/2130157926769987826) by @aiwithleo1 · added to EvalCases on 2026-12-08 · [View on evalcases.com](https://www.evalcases.com/cases/aiwithleo1-seedance-2-5-desert-road-couple)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-seedance-2-5-cases/issues/new)._

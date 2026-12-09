@@ -1,6 +1,6 @@
 # Seedance 2.5 One Punch Baby Animation
 
-> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/xmliisu-seedance-2-5-one-punch-baby
+> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/xmliisu-seedance-2-5-one-punch-baby
 
 xmliisu posted a Seedance 2.5 animation of One Punch Baby saving the world, saying the clip was so much better than Disney.
 
@@ -13,11 +13,11 @@ xmliisu posted a Seedance 2.5 animation of One Punch Baby saving the world, sayi
 
 ## Output
 
-[![Seedance 2.5 One Punch Baby Animation — watch on VibeBench](https://files.evalcases.com/cases/xmliisu-seedance-2-5-one-punch-baby/x-image-246f09d964a4.jpg)](https://www.evalcases.com/cases/xmliisu-seedance-2-5-one-punch-baby)
+[![Seedance 2.5 One Punch Baby Animation — watch on EvalCases](https://files.evalcases.com/cases/xmliisu-seedance-2-5-one-punch-baby/x-image-246f09d964a4.jpg)](https://www.evalcases.com/cases/xmliisu-seedance-2-5-one-punch-baby)
 
-▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/xmliisu-seedance-2-5-one-punch-baby)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/xmliisu-seedance-2-5-one-punch-baby)
 
 ---
-[Original post](https://x.com/xmliisu/status/2129525628324254183) by @xmliisu · added to VibeBench on 2026-12-06 · [View on evalcases.com](https://www.evalcases.com/cases/xmliisu-seedance-2-5-one-punch-baby)
+[Original post](https://x.com/xmliisu/status/2129525628324254183) by @xmliisu · added to EvalCases on 2026-12-06 · [View on evalcases.com](https://www.evalcases.com/cases/xmliisu-seedance-2-5-one-punch-baby)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-seedance-2-5-cases/issues/new)._

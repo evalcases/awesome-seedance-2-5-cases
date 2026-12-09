@@ -1,6 +1,6 @@
 # Seedance 2.5: Karma Served Frozen on a Seoul Street
 
-> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/aiwithsynthia-seedance-2-5-karma-icecream
+> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/aiwithsynthia-seedance-2-5-karma-icecream
 
 AIwithSynthia used Seedance 2.5 to make a photorealistic Korean revenge-comedy in which a woman soaks the man who stole her ice cream.
 
@@ -19,11 +19,11 @@ A photorealistic Korean revenge-comedy scene on a busy Seoul street. A stylish y
 
 ## Output
 
-[![Seedance 2.5: Karma Served Frozen on a Seoul Street — watch on VibeBench](https://files.evalcases.com/cases/aiwithsynthia-seedance-2-5-karma-icecream/x-image-a6ab2c63db43.jpg)](https://www.evalcases.com/cases/aiwithsynthia-seedance-2-5-karma-icecream)
+[![Seedance 2.5: Karma Served Frozen on a Seoul Street — watch on EvalCases](https://files.evalcases.com/cases/aiwithsynthia-seedance-2-5-karma-icecream/x-image-a6ab2c63db43.jpg)](https://www.evalcases.com/cases/aiwithsynthia-seedance-2-5-karma-icecream)
 
-▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/aiwithsynthia-seedance-2-5-karma-icecream)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/aiwithsynthia-seedance-2-5-karma-icecream)
 
 ---
-[Original post](https://x.com/AIwithSynthia/status/2129809291804819585) by @AIwithSynthia · added to VibeBench on 2026-12-07 · [View on evalcases.com](https://www.evalcases.com/cases/aiwithsynthia-seedance-2-5-karma-icecream)
+[Original post](https://x.com/AIwithSynthia/status/2129809291804819585) by @AIwithSynthia · added to EvalCases on 2026-12-07 · [View on evalcases.com](https://www.evalcases.com/cases/aiwithsynthia-seedance-2-5-karma-icecream)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-seedance-2-5-cases/issues/new)._

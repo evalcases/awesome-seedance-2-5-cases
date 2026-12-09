@@ -1,6 +1,6 @@
 # Seedance 2.5: Flowers Bloom from a Mother's Cracked Back
 
-> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/zarnab-with-ai-seedance-2-5-mother-flower-cracks
+> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/zarnab-with-ai-seedance-2-5-mother-flower-cracks
 
 Zarnab_with_Ai shared a vertical Seedance 2.5 short in which a toddler touches dark cracks on his mother's back and flowers bloom from them as she turns and they hug.
 
@@ -33,13 +33,13 @@ Format: Vertical 9:16, high-quality cinematic animation.
 
 ## Output
 
-[![Seedance 2.5: Flowers Bloom from a Mother's Cracked Back — watch on VibeBench](https://files.evalcases.com/cases/zarnab-with-ai-seedance-2-5-mother-flower-cracks/x-image-8186242119d9.jpg)](https://www.evalcases.com/cases/zarnab-with-ai-seedance-2-5-mother-flower-cracks)
+[![Seedance 2.5: Flowers Bloom from a Mother's Cracked Back — watch on EvalCases](https://files.evalcases.com/cases/zarnab-with-ai-seedance-2-5-mother-flower-cracks/x-image-8186242119d9.jpg)](https://www.evalcases.com/cases/zarnab-with-ai-seedance-2-5-mother-flower-cracks)
 
-▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/zarnab-with-ai-seedance-2-5-mother-flower-cracks)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/zarnab-with-ai-seedance-2-5-mother-flower-cracks)
 
 **Note:** Author credits Seedance 2.5 and shared the full prompt for this Pixar-style mother-and-child floral transformation short.
 
 ---
-[Original post](https://x.com/Zarnab_with_Ai/status/2129050405959299555) by @Zarnab_with_Ai · added to VibeBench on 2026-12-05 · [View on evalcases.com](https://www.evalcases.com/cases/zarnab-with-ai-seedance-2-5-mother-flower-cracks)
+[Original post](https://x.com/Zarnab_with_Ai/status/2129050405959299555) by @Zarnab_with_Ai · added to EvalCases on 2026-12-05 · [View on evalcases.com](https://www.evalcases.com/cases/zarnab-with-ai-seedance-2-5-mother-flower-cracks)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-seedance-2-5-cases/issues/new)._

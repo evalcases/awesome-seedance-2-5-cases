@@ -1,6 +1,6 @@
 # Thanksgiving Turkey Heist Comparison
 
-> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/thanksgiving-turkey-heist-comparison
+> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/thanksgiving-turkey-heist-comparison
 
 A vertical cost comparison of a whimsical Thanksgiving turkey-heist animation rendered by MAGI-2 and Seedance 2.5.
 
@@ -13,9 +13,9 @@ A vertical cost comparison of a whimsical Thanksgiving turkey-heist animation re
 
 ## Side-by-side output
 
-[![Thanksgiving Turkey Heist Comparison — watch on VibeBench](https://files.evalcases.com/cases/thanksgiving-turkey-heist-comparison/video-1-poster-e789f6a7405b.jpg)](https://www.evalcases.com/cases/thanksgiving-turkey-heist-comparison)
+[![Thanksgiving Turkey Heist Comparison — watch on EvalCases](https://files.evalcases.com/cases/thanksgiving-turkey-heist-comparison/video-1-poster-e789f6a7405b.jpg)](https://www.evalcases.com/cases/thanksgiving-turkey-heist-comparison)
 
-▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/thanksgiving-turkey-heist-comparison)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/thanksgiving-turkey-heist-comparison)
 
 ## What the author said
 
@@ -23,6 +23,6 @@ A vertical cost comparison of a whimsical Thanksgiving turkey-heist animation re
 > #MAGI2 #YouArt #aivideos
 
 ---
-[Original post](https://x.com/sunitapivs/status/2126221652744941947) by @sunitapivs · added to VibeBench on 2026-11-27 · [View on evalcases.com](https://www.evalcases.com/cases/thanksgiving-turkey-heist-comparison)
+[Original post](https://x.com/sunitapivs/status/2126221652744941947) by @sunitapivs · added to EvalCases on 2026-11-27 · [View on evalcases.com](https://www.evalcases.com/cases/thanksgiving-turkey-heist-comparison)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-seedance-2-5-cases/issues/new)._

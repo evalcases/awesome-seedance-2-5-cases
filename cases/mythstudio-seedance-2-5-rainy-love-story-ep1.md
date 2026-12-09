@@ -1,6 +1,6 @@
 # Seedance 2.5 Love Story, Episode 1, in the Rain
 
-> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/mythstudio-seedance-2-5-rainy-love-story-ep1
+> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/mythstudio-seedance-2-5-rainy-love-story-ep1
 
 A Seedance 2.5 narrative short follows a woman standing under a stone arch with a book on her head on a rainy evening, then meeting a stranger at the edge of the frame.
 
@@ -13,11 +13,11 @@ A Seedance 2.5 narrative short follows a woman standing under a stone arch with 
 
 ## Output
 
-[![Seedance 2.5 Love Story, Episode 1, in the Rain — watch on VibeBench](https://files.evalcases.com/cases/mythstudio-seedance-2-5-rainy-love-story-ep1/x-image-0f55cc951361.jpg)](https://www.evalcases.com/cases/mythstudio-seedance-2-5-rainy-love-story-ep1)
+[![Seedance 2.5 Love Story, Episode 1, in the Rain — watch on EvalCases](https://files.evalcases.com/cases/mythstudio-seedance-2-5-rainy-love-story-ep1/x-image-0f55cc951361.jpg)](https://www.evalcases.com/cases/mythstudio-seedance-2-5-rainy-love-story-ep1)
 
-▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/mythstudio-seedance-2-5-rainy-love-story-ep1)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/mythstudio-seedance-2-5-rainy-love-story-ep1)
 
 ---
-[Original post](https://x.com/mythstudio_/status/2128835995068248070) by @mythstudio_ · added to VibeBench on 2026-12-04 · [View on evalcases.com](https://www.evalcases.com/cases/mythstudio-seedance-2-5-rainy-love-story-ep1)
+[Original post](https://x.com/mythstudio_/status/2128835995068248070) by @mythstudio_ · added to EvalCases on 2026-12-04 · [View on evalcases.com](https://www.evalcases.com/cases/mythstudio-seedance-2-5-rainy-love-story-ep1)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-seedance-2-5-cases/issues/new)._

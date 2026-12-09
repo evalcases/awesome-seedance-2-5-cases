@@ -1,6 +1,6 @@
 # Seedance 2.5 Late-Night Gym Vlog
 
-> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/missdelulu9-seedance-2-5-gym-vlog
+> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/missdelulu9-seedance-2-5-gym-vlog
 
 MissDelulu9 created a Seedance 2.5 cinematic gym vlog from a long prompt that asks for a late-night, handheld 16mm-style workout in an empty modern gym.
 
@@ -38,11 +38,11 @@ FINAL QUALITY: Photorealistic, candid Instagram fitness influencer vlog, confide
 
 ## Output
 
-[![Seedance 2.5 Late-Night Gym Vlog — watch on VibeBench](https://files.evalcases.com/cases/missdelulu9-seedance-2-5-gym-vlog/x-image-2e7efc63fdc2.jpg)](https://www.evalcases.com/cases/missdelulu9-seedance-2-5-gym-vlog)
+[![Seedance 2.5 Late-Night Gym Vlog — watch on EvalCases](https://files.evalcases.com/cases/missdelulu9-seedance-2-5-gym-vlog/x-image-2e7efc63fdc2.jpg)](https://www.evalcases.com/cases/missdelulu9-seedance-2-5-gym-vlog)
 
-▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/missdelulu9-seedance-2-5-gym-vlog)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/missdelulu9-seedance-2-5-gym-vlog)
 
 ---
-[Original post](https://x.com/MissDelulu9/status/2129550089215672533) by @MissDelulu9 · added to VibeBench on 2026-12-06 · [View on evalcases.com](https://www.evalcases.com/cases/missdelulu9-seedance-2-5-gym-vlog)
+[Original post](https://x.com/MissDelulu9/status/2129550089215672533) by @MissDelulu9 · added to EvalCases on 2026-12-06 · [View on evalcases.com](https://www.evalcases.com/cases/missdelulu9-seedance-2-5-gym-vlog)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-seedance-2-5-cases/issues/new)._

@@ -1,6 +1,6 @@
 # Seedance 2.5: Wordless Kitchen Pat Romantic Comedy
 
-> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/trixihq-seedance-2-5-kitchen-pat-comedy
+> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/trixihq-seedance-2-5-kitchen-pat-comedy
 
 TrixiHQ used Seedance 2.5 to make a 15-second vertical Pixar-style wordless romantic comedy in which a man twice pats his partner as he walks by, skips it the third time, and she later invites him to do it again.
 
@@ -118,11 +118,11 @@ Made with Seedance 2.5 on @Wivyai
 
 ## Output
 
-[![Seedance 2.5: Wordless Kitchen Pat Romantic Comedy — watch on VibeBench](https://files.evalcases.com/cases/trixihq-seedance-2-5-kitchen-pat-comedy/x-image-cbca259d35e4.jpg)](https://www.evalcases.com/cases/trixihq-seedance-2-5-kitchen-pat-comedy)
+[![Seedance 2.5: Wordless Kitchen Pat Romantic Comedy — watch on EvalCases](https://files.evalcases.com/cases/trixihq-seedance-2-5-kitchen-pat-comedy/x-image-cbca259d35e4.jpg)](https://www.evalcases.com/cases/trixihq-seedance-2-5-kitchen-pat-comedy)
 
-▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/trixihq-seedance-2-5-kitchen-pat-comedy)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/trixihq-seedance-2-5-kitchen-pat-comedy)
 
 ---
-[Original post](https://x.com/TrixiHQ/status/2129835434284834858) by @TrixiHQ · added to VibeBench on 2026-12-07 · [View on evalcases.com](https://www.evalcases.com/cases/trixihq-seedance-2-5-kitchen-pat-comedy)
+[Original post](https://x.com/TrixiHQ/status/2129835434284834858) by @TrixiHQ · added to EvalCases on 2026-12-07 · [View on evalcases.com](https://www.evalcases.com/cases/trixihq-seedance-2-5-kitchen-pat-comedy)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-seedance-2-5-cases/issues/new)._

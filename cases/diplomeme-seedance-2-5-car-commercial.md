@@ -1,6 +1,6 @@
 # Seedance 2.5: High-End Car Commercial
 
-> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/diplomeme-seedance-2-5-car-commercial
+> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/diplomeme-seedance-2-5-car-commercial
 
 Diplomeme shares a high-end car commercial generated with Seedance 2.5 on OpenArt.
 
@@ -41,11 +41,11 @@ Picture and sound: ARRI Alexa Mini LF visual character, restrained anamorphic fr
 
 ## Output
 
-[![Seedance 2.5: High-End Car Commercial — watch on VibeBench](https://files.evalcases.com/cases/diplomeme-seedance-2-5-car-commercial/x-image-3d4caef29f85.jpg)](https://www.evalcases.com/cases/diplomeme-seedance-2-5-car-commercial)
+[![Seedance 2.5: High-End Car Commercial — watch on EvalCases](https://files.evalcases.com/cases/diplomeme-seedance-2-5-car-commercial/x-image-3d4caef29f85.jpg)](https://www.evalcases.com/cases/diplomeme-seedance-2-5-car-commercial)
 
-▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/diplomeme-seedance-2-5-car-commercial)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/diplomeme-seedance-2-5-car-commercial)
 
 ---
-[Original post](https://x.com/Diplomeme/status/2130157873829413167) by @Diplomeme · added to VibeBench on 2026-12-08 · [View on evalcases.com](https://www.evalcases.com/cases/diplomeme-seedance-2-5-car-commercial)
+[Original post](https://x.com/Diplomeme/status/2130157873829413167) by @Diplomeme · added to EvalCases on 2026-12-08 · [View on evalcases.com](https://www.evalcases.com/cases/diplomeme-seedance-2-5-car-commercial)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-seedance-2-5-cases/issues/new)._

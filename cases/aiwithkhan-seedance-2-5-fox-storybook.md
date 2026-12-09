@@ -1,6 +1,6 @@
 # Seedance 2.5: The Little Fox's Magical Storybook Adventure
 
-> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/aiwithkhan-seedance-2-5-fox-storybook
+> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/aiwithkhan-seedance-2-5-fox-storybook
 
 AIwithkhan used Seedance 2.5 to make a continuous-shot short in which a watercolor fox comes alive on a sketchbook page, then climbs out as a paper-craft figure on a desk.
 
@@ -23,11 +23,11 @@ Sound: Gentle orchestral music, soft brush strokes, birds chirping, magical chim
 
 ## Output
 
-[![Seedance 2.5: The Little Fox's Magical Storybook Adventure — watch on VibeBench](https://files.evalcases.com/cases/aiwithkhan-seedance-2-5-fox-storybook/x-image-297fd2e69d6a.jpg)](https://www.evalcases.com/cases/aiwithkhan-seedance-2-5-fox-storybook)
+[![Seedance 2.5: The Little Fox's Magical Storybook Adventure — watch on EvalCases](https://files.evalcases.com/cases/aiwithkhan-seedance-2-5-fox-storybook/x-image-297fd2e69d6a.jpg)](https://www.evalcases.com/cases/aiwithkhan-seedance-2-5-fox-storybook)
 
-▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/aiwithkhan-seedance-2-5-fox-storybook)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/aiwithkhan-seedance-2-5-fox-storybook)
 
 ---
-[Original post](https://x.com/AIwithkhan/status/2129802151841177818) by @AIwithkhan · added to VibeBench on 2026-12-07 · [View on evalcases.com](https://www.evalcases.com/cases/aiwithkhan-seedance-2-5-fox-storybook)
+[Original post](https://x.com/AIwithkhan/status/2129802151841177818) by @AIwithkhan · added to EvalCases on 2026-12-07 · [View on evalcases.com](https://www.evalcases.com/cases/aiwithkhan-seedance-2-5-fox-storybook)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-seedance-2-5-cases/issues/new)._

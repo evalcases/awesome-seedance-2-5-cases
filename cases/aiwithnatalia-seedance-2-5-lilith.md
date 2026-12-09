@@ -1,6 +1,6 @@
 # Seedance 2.5: Lilith, the First Shadow
 
-> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/aiwithnatalia-seedance-2-5-lilith
+> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/aiwithnatalia-seedance-2-5-lilith
 
 AIwithNatalia used Seedance 2.5 to make a 30-second live-action-style dark fantasy introduction of Lilith, filmed as one continuous take in an ancient ruin under a full moon.
 
@@ -97,11 +97,11 @@ One continuous cinematic performance, exact character reference consistency, rea
 
 ## Output
 
-[![Seedance 2.5: Lilith, the First Shadow — watch on VibeBench](https://files.evalcases.com/cases/aiwithnatalia-seedance-2-5-lilith/x-image-459170d055f2.jpg)](https://www.evalcases.com/cases/aiwithnatalia-seedance-2-5-lilith)
+[![Seedance 2.5: Lilith, the First Shadow — watch on EvalCases](https://files.evalcases.com/cases/aiwithnatalia-seedance-2-5-lilith/x-image-459170d055f2.jpg)](https://www.evalcases.com/cases/aiwithnatalia-seedance-2-5-lilith)
 
-▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/aiwithnatalia-seedance-2-5-lilith)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/aiwithnatalia-seedance-2-5-lilith)
 
 ---
-[Original post](https://x.com/AIwithNatalia/status/2129803096008151524) by @AIwithNatalia · added to VibeBench on 2026-12-07 · [View on evalcases.com](https://www.evalcases.com/cases/aiwithnatalia-seedance-2-5-lilith)
+[Original post](https://x.com/AIwithNatalia/status/2129803096008151524) by @AIwithNatalia · added to EvalCases on 2026-12-07 · [View on evalcases.com](https://www.evalcases.com/cases/aiwithnatalia-seedance-2-5-lilith)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-seedance-2-5-cases/issues/new)._

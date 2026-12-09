@@ -1,6 +1,6 @@
 # Seedance 2.5 Pixar-Style Toddler Store Comedy
 
-> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/zarnab-with-ai-seedance-2-5-toddler-store-comedy
+> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/zarnab-with-ai-seedance-2-5-toddler-store-comedy
 
 A 30-second vertical Seedance 2.5 short follows a sunglass-wearing toddler through a store, from walking in to picking up a coin and joining the family, in a Pixar-inspired 3D style.
 
@@ -35,11 +35,11 @@ Format: Vertical 9:16, 30 seconds, cinematic storytelling, smooth transitions, n
 
 ## Output
 
-[![Seedance 2.5 Pixar-Style Toddler Store Comedy — watch on VibeBench](https://files.evalcases.com/cases/zarnab-with-ai-seedance-2-5-toddler-store-comedy/x-image-02e86ad708c6.jpg)](https://www.evalcases.com/cases/zarnab-with-ai-seedance-2-5-toddler-store-comedy)
+[![Seedance 2.5 Pixar-Style Toddler Store Comedy — watch on EvalCases](https://files.evalcases.com/cases/zarnab-with-ai-seedance-2-5-toddler-store-comedy/x-image-02e86ad708c6.jpg)](https://www.evalcases.com/cases/zarnab-with-ai-seedance-2-5-toddler-store-comedy)
 
-▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/zarnab-with-ai-seedance-2-5-toddler-store-comedy)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/zarnab-with-ai-seedance-2-5-toddler-store-comedy)
 
 ---
-[Original post](https://x.com/Zarnab_with_Ai/status/2128821333962498445) by @Zarnab_with_Ai · added to VibeBench on 2026-12-04 · [View on evalcases.com](https://www.evalcases.com/cases/zarnab-with-ai-seedance-2-5-toddler-store-comedy)
+[Original post](https://x.com/Zarnab_with_Ai/status/2128821333962498445) by @Zarnab_with_Ai · added to EvalCases on 2026-12-04 · [View on evalcases.com](https://www.evalcases.com/cases/zarnab-with-ai-seedance-2-5-toddler-store-comedy)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-seedance-2-5-cases/issues/new)._
