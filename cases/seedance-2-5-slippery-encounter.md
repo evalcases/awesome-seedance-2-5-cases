@@ -9,7 +9,7 @@
 | Model | [Seedance 2.5](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@Dustfinger2077](https://x.com/Dustfinger2077) |
-| Original post | 7.1k views · 343 likes · 30 reposts · 21 replies (as of 2026-12-07) |
+| Original post | 8.3k views · 351 likes · 30 reposts · 39 bookmarks · 21 replies (as of 2026-12-08) |
 
 ## Prompt
 

@@ -9,7 +9,7 @@ ZunairaSaeedAi shared a Seedance 2.5 short from her Dragon Life series in which 
 | Model | [Seedance 2.5](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@ZunairaSaeedAi](https://x.com/ZunairaSaeedAi) |
-| Original post | 3.3k views · 129 likes · 11 reposts · 34 bookmarks · 14 replies (as of 2026-12-08) |
+| Original post | 3.4k views · 130 likes · 12 reposts · 34 bookmarks · 14 replies (as of 2026-12-09) |
 
 ## Prompt
 

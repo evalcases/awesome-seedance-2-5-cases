@@ -7,9 +7,9 @@ Mason Mosen compared Black Falcon and Seedance 2.5 on the same Inception-style c
 | | |
 |---|---|
 | Models | [HappyWan](https://github.com/evalcases/awesome-happywan-cases) vs [Seedance 2.5](../README.md) |
-| Category | [Comparisons](https://www.evalcases.com/categories/comparison), [3D worlds](https://www.evalcases.com/categories/world-3d) |
+| Category | [Animation & video](https://www.evalcases.com/categories/animation-music), [Comparisons](https://www.evalcases.com/categories/comparison) |
 | Author | [@MasonMosen](https://x.com/MasonMosen) |
-| Original post | 8k views · 102 likes · 7 reposts · 49 bookmarks · 10 replies (as of 2026-12-08) |
+| Original post | 8.5k views · 102 likes · 7 reposts · 50 bookmarks · 10 replies (as of 2026-12-09) |
 
 ## Side-by-side output
 

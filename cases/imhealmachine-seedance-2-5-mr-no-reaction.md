@@ -9,7 +9,7 @@ imhealmachine made a Seedance 2.5 video titled Mr. No Reaction in Beancat.
 | Model | [Seedance 2.5](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@imhealmachine](https://x.com/imhealmachine) |
-| Original post | 15k views · 687 likes · 67 reposts · 309 bookmarks · 8 replies (as of 2026-12-08) |
+| Original post | 16k views · 735 likes · 73 reposts · 333 bookmarks · 9 replies (as of 2026-12-09) |
 
 ## Output
 

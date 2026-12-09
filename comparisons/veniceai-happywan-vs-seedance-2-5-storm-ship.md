@@ -9,7 +9,7 @@ Venice AI compared HappyWan and Seedance 2.5 on the same storm prompt at 15s 108
 | Models | [HappyWan](https://github.com/evalcases/awesome-happywan-cases) vs [Seedance 2.5](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music), [Comparisons](https://www.evalcases.com/categories/comparison) |
 | Author | [@VeniceAI](https://x.com/VeniceAI) |
-| Original post | 38k views · 116 likes · 4 reposts · 13 bookmarks · 12 replies (as of 2026-12-08) |
+| Original post | 82k views · 166 likes · 4 reposts · 21 bookmarks · 14 replies (as of 2026-12-09) |
 
 ## Side-by-side output
 

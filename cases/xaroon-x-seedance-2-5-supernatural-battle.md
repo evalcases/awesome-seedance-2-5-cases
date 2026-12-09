@@ -9,7 +9,7 @@ Xaroon_x brought a cinematic supernatural showdown with intense action and red e
 | Model | [Seedance 2.5](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@Xaroon_x](https://x.com/Xaroon_x) |
-| Original post | 17k views · 173 likes · 39 reposts · 11 bookmarks · 48 replies (as of 2026-12-08) |
+| Original post | 17k views · 174 likes · 39 reposts · 11 bookmarks · 48 replies (as of 2026-12-09) |
 
 ## Output
 

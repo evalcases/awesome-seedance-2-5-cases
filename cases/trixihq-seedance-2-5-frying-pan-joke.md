@@ -9,7 +9,7 @@ TrixiHQ made a Seedance 2.5 short in which a man jokes that a woman has gained w
 | Model | [Seedance 2.5](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@TrixiHQ](https://x.com/TrixiHQ) |
-| Original post | 270k views · 103 likes · 8 reposts · 64 bookmarks · 17 replies (as of 2026-12-08) |
+| Original post | 291k views · 119 likes · 8 reposts · 67 bookmarks · 17 replies (as of 2026-12-09) |
 
 ## Output
 
