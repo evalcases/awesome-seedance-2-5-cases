@@ -9,7 +9,7 @@ AI_with_Antonio made a cinematic Seedance 2.5 video on PixVerse, described as ra
 | Model | [Seedance 2.5](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@AI_with_Antonio](https://x.com/AI_with_Antonio) |
-| Original post | 102k views · 1.9k likes · 15 reposts · 121 bookmarks · 97 replies (as of 2026-12-08) |
+| Original post | 103k views · 1.9k likes · 16 reposts · 121 bookmarks · 97 replies (as of 2026-12-09) |
 
 ## Output
 
