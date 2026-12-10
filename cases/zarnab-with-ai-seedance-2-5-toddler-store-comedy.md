@@ -9,7 +9,7 @@ A 30-second vertical Seedance 2.5 short follows a sunglass-wearing toddler throu
 | Model | [Seedance 2.5](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@Zarnab_with_Ai](https://x.com/Zarnab_with_Ai) |
-| Original post | 4.8k views · 101 likes · 13 reposts · 37 bookmarks · 35 replies (as of 2026-12-08) |
+| Original post | 5k views · 101 likes · 13 reposts · 39 bookmarks · 35 replies (as of 2026-12-09) |
 
 ## Prompt
 

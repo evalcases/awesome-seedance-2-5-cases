@@ -9,7 +9,7 @@ hey_am_cherry shares When The City Sleeps, a late-night Tokyo street vlog genera
 | Model | [Seedance 2.5](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@hey_am_cherry](https://x.com/hey_am_cherry) |
-| Original post | 934 views · 66 likes · 6 reposts · 9 bookmarks · 55 replies (as of 2026-12-08) |
+| Original post | 3.1k views · 116 likes · 7 reposts · 26 bookmarks · 84 replies (as of 2026-12-09) |
 
 ## Prompt
 
