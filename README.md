@@ -103,8 +103,8 @@ The best real-world Seedance 2.5 outputs people posted, picked by [EvalCases](ht
 </tr>
 <tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/federicountry-seedance-2-5-cliff-gorge-flight"><img src="assets/thumbs/federicountry-seedance-2-5-cliff-gorge-flight.jpg" width="200" alt="Seedance 2.5 Single-Prompt Cliff Gorge Flight"></a><br><a href="cases/federicountry-seedance-2-5-cliff-gorge-flight.md">Seedance 2.5 Single-Prompt Cliff Gorge Flight</a> · 👍 42</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/punpuninuhime-seedance-2-5-hurry-everyday"><img src="assets/thumbs/punpuninuhime-seedance-2-5-hurry-everyday.jpg" width="200" alt="Seedance 2.5: A 60-Second Short About Everyday Hurry"></a><br><a href="cases/punpuninuhime-seedance-2-5-hurry-everyday.md">Seedance 2.5: A 60-Second Short About Everyday Hurry</a> · 👍 68</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/szounft-seedance-2-5-santa-not-home"><img src="assets/thumbs/szounft-seedance-2-5-santa-not-home.jpg" width="200" alt="Seedance 2.5 サンタ宅、ご不在ッス"></a><br><a href="cases/szounft-seedance-2-5-santa-not-home.md">Seedance 2.5 サンタ宅、ご不在ッス</a> · 👍 68</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/punpuninuhime-seedance-2-5-hurry-everyday"><img src="assets/thumbs/punpuninuhime-seedance-2-5-hurry-everyday.jpg" width="200" alt="Seedance 2.5: A 60-Second Short About Everyday Hurry"></a><br><a href="cases/punpuninuhime-seedance-2-5-hurry-everyday.md">Seedance 2.5: A 60-Second Short About Everyday Hurry</a> · 👍 68</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/punpuninuhime-seedance-2-5-christmas-audition"><img src="assets/thumbs/punpuninuhime-seedance-2-5-christmas-audition.jpg" width="200" alt="Seedance 2.5: Christmas Audition Short with a Teddy Bear"></a><br><a href="cases/punpuninuhime-seedance-2-5-christmas-audition.md">Seedance 2.5: Christmas Audition Short with a Teddy Bear</a> · 👍 65</td>
 </tr>
 <tr>
@@ -157,8 +157,8 @@ Seedance 2.5 side by side with other models. Each comparison also appears in the
 </tr>
 <tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/sunra-ai-happywan-vs-seedance-2-5-frozen-time"><img src="assets/thumbs/sunra-ai-happywan-vs-seedance-2-5-frozen-time.jpg" width="200" alt="HappyWan vs Seedance 2.5: Frozen-Time Explosion"></a><br><a href="comparisons/sunra-ai-happywan-vs-seedance-2-5-frozen-time.md">HappyWan vs Seedance 2.5: Frozen-Time Explosion</a> · 👍 5</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/sunra-ai-happywan-vs-seedance-2-5-blockbuster-breach"><img src="assets/thumbs/sunra-ai-happywan-vs-seedance-2-5-blockbuster-breach.jpg" width="200" alt="HappyWan vs Seedance 2.5: Blockbuster Breach"></a><br><a href="comparisons/sunra-ai-happywan-vs-seedance-2-5-blockbuster-breach.md">HappyWan vs Seedance 2.5: Blockbuster Breach</a> · 👍 3</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/aira368-happywan-vs-seedance-424518"><img src="assets/thumbs/aira368-happywan-vs-seedance-424518.jpg" width="200" alt="Paper-cutout animation test: HappyWan vs. Seedance (sound on)."></a><br><a href="comparisons/aira368-happywan-vs-seedance-424518.md">Paper-cutout animation test: HappyWan vs. Seedance (sound on).</a> · 👍 3</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/sunra-ai-happywan-vs-seedance-2-5-blockbuster-breach"><img src="assets/thumbs/sunra-ai-happywan-vs-seedance-2-5-blockbuster-breach.jpg" width="200" alt="HappyWan vs Seedance 2.5: Blockbuster Breach"></a><br><a href="comparisons/sunra-ai-happywan-vs-seedance-2-5-blockbuster-breach.md">HappyWan vs Seedance 2.5: Blockbuster Breach</a> · 👍 3</td>
 </tr>
 </table>
 
