@@ -9,7 +9,7 @@ SimplyAnnisa posted a 30-second video made with Seedance 2.5, captioned that a l
 | Model | [Seedance 2.5](../README.md) |
 | Category | [video-other](https://www.evalcases.com/categories/video-other) |
 | Author | [@SimplyAnnisa](https://x.com/SimplyAnnisa) |
-| Original post | 4.3k views · 90 likes · 11 reposts · 9 bookmarks · 58 replies (as of 2026-12-08) |
+| Original post | 4.4k views · 90 likes · 11 reposts · 9 bookmarks · 58 replies (as of 2026-12-11) |
 
 ## Output
 

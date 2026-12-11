@@ -9,7 +9,7 @@ leaf_sanren ran the same Chinese-fantasy action prompt on Seedance 2.5 and Black
 | Models | [Seedance 2.5](../README.md) vs [HappyWan](https://github.com/evalcases/awesome-happywan-cases) |
 | Category | [Comparisons](https://www.evalcases.com/categories/comparison), [video-other](https://www.evalcases.com/categories/video-other) |
 | Author | [@leaf_sanren](https://x.com/leaf_sanren) |
-| Original post | 5.5k views · 24 likes · 3 reposts · 19 bookmarks · 11 replies (as of 2026-12-08) |
+| Original post | 6.1k views · 24 likes · 3 reposts · 20 bookmarks · 11 replies (as of 2026-12-11) |
 
 ## Prompt
 

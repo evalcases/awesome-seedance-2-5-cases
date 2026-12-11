@@ -7,9 +7,9 @@ AIwithSynthia used Seedance 2.5 to make a photorealistic Korean revenge-comedy i
 | | |
 |---|---|
 | Model | [Seedance 2.5](../README.md) |
-| Category | [video-other](https://www.evalcases.com/categories/video-other) |
+| Category | [video-daily-comedy](https://www.evalcases.com/categories/video-daily-comedy) |
 | Author | [@AIwithSynthia](https://x.com/AIwithSynthia) |
-| Original post | 8.3k views · 73 likes · 2 reposts · 16 bookmarks · 47 replies (as of 2026-12-08) |
+| Original post | 8.9k views · 73 likes · 2 reposts · 15 bookmarks · 47 replies (as of 2026-12-11) |
 
 ## Prompt
 

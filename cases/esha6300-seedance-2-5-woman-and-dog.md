@@ -7,7 +7,7 @@ Esha6300 shared a Seedance 2.5 video of a woman sitting on a mattress with a dog
 | | |
 |---|---|
 | Model | [Seedance 2.5](../README.md) |
-| Category | [video-other](https://www.evalcases.com/categories/video-other) |
+| Category | [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@Esha6300](https://x.com/Esha6300) |
 | Original post | 14k views · 55 likes · 9 reposts · 12 bookmarks · 30 replies (as of 2026-12-09) |
 

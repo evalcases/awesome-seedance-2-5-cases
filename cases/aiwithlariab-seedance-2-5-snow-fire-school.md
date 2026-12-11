@@ -7,9 +7,9 @@ AiwithLariab generated an action-fantasy short with Seedance 2.5 about a girl bu
 | | |
 |---|---|
 | Model | [Seedance 2.5](../README.md) |
-| Category | [video-other](https://www.evalcases.com/categories/video-other) |
+| Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@AiwithLariab](https://x.com/AiwithLariab) |
-| Original post | 5.5k views · 108 likes · 6 reposts · 13 bookmarks · 81 replies (as of 2026-12-08) |
+| Original post | 6.1k views · 117 likes · 6 reposts · 15 bookmarks · 88 replies (as of 2026-12-11) |
 
 ## Output
 

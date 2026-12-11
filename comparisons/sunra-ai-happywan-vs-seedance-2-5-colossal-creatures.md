@@ -9,7 +9,7 @@ Sunra compared HappyWan and Seedance 2.5 on one prompt with two colossal creatur
 | Models | [HappyWan](https://github.com/evalcases/awesome-happywan-cases) vs [Seedance 2.5](../README.md) |
 | Category | [Comparisons](https://www.evalcases.com/categories/comparison), [video-other](https://www.evalcases.com/categories/video-other) |
 | Author | [@sunra_ai](https://x.com/sunra_ai) |
-| Original post | 22k views · 47 likes · 2 reposts · 6 bookmarks · 3 replies (as of 2026-12-09) |
+| Original post | 24k views · 56 likes · 2 reposts · 8 bookmarks · 3 replies (as of 2026-12-11) |
 
 ## Side-by-side output
 

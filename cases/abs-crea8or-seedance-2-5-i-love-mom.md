@@ -7,7 +7,7 @@ abs_crea8or made a Seedance 2.5 Pixar-inspired 3D short about a mother getting h
 | | |
 |---|---|
 | Model | [Seedance 2.5](../README.md) |
-| Category | [video-other](https://www.evalcases.com/categories/video-other) |
+| Category | [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@abs_crea8or](https://x.com/abs_crea8or) |
 | Original post | 3.9k views · 82 likes · 7 reposts · 35 bookmarks · 31 replies (as of 2026-12-09) |
 

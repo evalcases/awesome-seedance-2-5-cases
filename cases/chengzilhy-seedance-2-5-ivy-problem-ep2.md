@@ -7,9 +7,9 @@ Chengzilhy made The Ivy Problem Episode 2 with Seedance 2.5, using dialogue writ
 | | |
 |---|---|
 | Model | [Seedance 2.5](../README.md) |
-| Category | [video-other](https://www.evalcases.com/categories/video-other) |
+| Category | [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@Chengzilhy](https://x.com/Chengzilhy) |
-| Original post | 4.7k views · 81 likes · 9 reposts · 24 bookmarks · 21 replies (as of 2026-12-09) |
+| Original post | 5k views · 83 likes · 10 reposts · 25 bookmarks · 21 replies (as of 2026-12-11) |
 
 ## Output
 

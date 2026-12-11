@@ -9,7 +9,7 @@ soulful__ai made a short film with Seedance 2.5 in which a bride and a groom, ea
 | Model | [Seedance 2.5](../README.md) |
 | Category | [video-other](https://www.evalcases.com/categories/video-other) |
 | Author | [@soulful__ai](https://x.com/soulful__ai) |
-| Original post | 12k views · 172 likes · 1 reposts · 1 bookmarks · 57 replies (as of 2026-12-08) |
+| Original post | 32k views · 165 likes · 1 reposts · 1 bookmarks · 57 replies (as of 2026-12-11) |
 
 ## Output
 

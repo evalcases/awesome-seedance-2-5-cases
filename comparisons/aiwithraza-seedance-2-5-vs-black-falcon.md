@@ -9,7 +9,7 @@ AIWithRaza ran the same prompt on Seedance 2.5 and Black Falcon. The video place
 | Models | [HappyWan](https://github.com/evalcases/awesome-happywan-cases) vs [Seedance 2.5](../README.md) |
 | Category | [Comparisons](https://www.evalcases.com/categories/comparison), [video-other](https://www.evalcases.com/categories/video-other) |
 | Author | [@AIWithRaza](https://x.com/AIWithRaza) |
-| Original post | 8.4k views · 35 likes · 1 reposts · 22 bookmarks · 7 replies (as of 2026-12-08) |
+| Original post | 8.5k views · 35 likes · 1 reposts · 22 bookmarks · 7 replies (as of 2026-12-11) |
 
 ## Side-by-side output
 

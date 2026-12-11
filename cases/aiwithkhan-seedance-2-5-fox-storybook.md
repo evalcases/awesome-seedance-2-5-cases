@@ -7,9 +7,9 @@ AIwithkhan used Seedance 2.5 to make a continuous-shot short in which a watercol
 | | |
 |---|---|
 | Model | [Seedance 2.5](../README.md) |
-| Category | [video-other](https://www.evalcases.com/categories/video-other) |
+| Category | [video-ad-mv](https://www.evalcases.com/categories/video-ad-mv) |
 | Author | [@AIwithkhan](https://x.com/AIwithkhan) |
-| Original post | 15k views · 154 likes · 12 reposts · 67 bookmarks · 65 replies (as of 2026-12-08) |
+| Original post | 16k views · 156 likes · 12 reposts · 67 bookmarks · 64 replies (as of 2026-12-11) |
 
 ## Prompt
 
