@@ -9,7 +9,7 @@ A short episode of a girl, a dragon, and a bouquet of flowers, made with Seedanc
 | Model | [Seedance 2.5](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@AiWithSaira](https://x.com/AiWithSaira) |
-| Original post | 1.3k views · 54 likes · 5 reposts · 13 bookmarks · 11 replies (as of 2026-12-08) |
+| Original post | 1.4k views · 55 likes · 5 reposts · 14 bookmarks · 11 replies (as of 2026-12-11) |
 
 ## Output
 
