@@ -7,7 +7,7 @@ AmiraNoor996 posted a 30-second vertical video made with Seedance 2.5, sharing o
 | | |
 |---|---|
 | Model | [Seedance 2.5](../README.md) |
-| Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
+| Category | [video-other](https://www.evalcases.com/categories/video-other) |
 | Author | [@AmiraNoor996](https://x.com/AmiraNoor996) |
 | Original post | 5.5k views · 2 likes · 0 reposts · 0 bookmarks · 0 replies (as of 2026-12-08) |
 

@@ -7,7 +7,7 @@ Sunra ran HappyWan and Seedance 2.5 on the same prompt for a frozen-time explosi
 | | |
 |---|---|
 | Models | [HappyWan](https://github.com/evalcases/awesome-happywan-cases) vs [Seedance 2.5](../README.md) |
-| Category | [Animation & video](https://www.evalcases.com/categories/animation-music), [Comparisons](https://www.evalcases.com/categories/comparison) |
+| Category | [Comparisons](https://www.evalcases.com/categories/comparison), [video-other](https://www.evalcases.com/categories/video-other) |
 | Author | [@sunra_ai](https://x.com/sunra_ai) |
 | Original post | 6.9k views · 5 likes · 0 reposts · 0 bookmarks · 0 replies (as of 2026-12-09) |
 

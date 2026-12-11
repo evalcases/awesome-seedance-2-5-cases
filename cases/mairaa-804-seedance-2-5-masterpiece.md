@@ -7,7 +7,7 @@ Mairaa_804 posted an 80-second video made with Seedance 2.5, calling it a master
 | | |
 |---|---|
 | Model | [Seedance 2.5](../README.md) |
-| Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
+| Category | [video-other](https://www.evalcases.com/categories/video-other) |
 | Author | [@Mairaa_804](https://x.com/Mairaa_804) |
 | Original post | 13k views · 105 likes · 43 reposts · 11 bookmarks · 16 replies (as of 2026-12-08) |
 

@@ -7,7 +7,7 @@ AiwithLariab generated an action-fantasy short with Seedance 2.5 about a girl bu
 | | |
 |---|---|
 | Model | [Seedance 2.5](../README.md) |
-| Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
+| Category | [video-other](https://www.evalcases.com/categories/video-other) |
 | Author | [@AiwithLariab](https://x.com/AiwithLariab) |
 | Original post | 5.5k views · 108 likes · 6 reposts · 13 bookmarks · 81 replies (as of 2026-12-08) |
 

@@ -7,7 +7,7 @@ nawalsehar shares a whimsical Parisian animated short created with Seedance 2.5 
 | | |
 |---|---|
 | Model | [Seedance 2.5](../README.md) |
-| Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
+| Category | [video-other](https://www.evalcases.com/categories/video-other) |
 | Author | [@nawalsehar](https://x.com/nawalsehar) |
 | Original post | 25k views · 354 likes · 43 reposts · 20 bookmarks · 51 replies (as of 2026-12-09) |
 

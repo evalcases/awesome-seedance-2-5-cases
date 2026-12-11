@@ -7,7 +7,7 @@ Day 8 of the author's grotesque little comedies: a Seedance 2.5 short about a bu
 | | |
 |---|---|
 | Model | [Seedance 2.5](../README.md) |
-| Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
+| Category | [video-other](https://www.evalcases.com/categories/video-other) |
 | Author | [@Solopopsss](https://x.com/Solopopsss) |
 | Original post | 54k views · 1.1k likes · 90 reposts · 379 bookmarks · 36 replies (as of 2026-12-09) |
 

@@ -7,7 +7,7 @@ orenmeetsworld puts Seedance 2.5 on the left and HappyWan Prime on the right, us
 | | |
 |---|---|
 | Models | [Seedance 2.5](../README.md) vs [HappyWan](https://github.com/evalcases/awesome-happywan-cases) |
-| Category | [Animation & video](https://www.evalcases.com/categories/animation-music), [Comparisons](https://www.evalcases.com/categories/comparison) |
+| Category | [Comparisons](https://www.evalcases.com/categories/comparison), [video-other](https://www.evalcases.com/categories/video-other) |
 | Author | [@orenmeetsworld](https://x.com/orenmeetsworld) |
 | Original post | 10k views · 102 likes · 3 reposts · 85 bookmarks · 16 replies (as of 2026-12-09) |
 

@@ -7,7 +7,7 @@ Zarnab_with_Ai used Seedance 2.5 and a long published prompt to make a vertical 
 | | |
 |---|---|
 | Model | [Seedance 2.5](../README.md) |
-| Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
+| Category | [video-other](https://www.evalcases.com/categories/video-other) |
 | Author | [@Zarnab_with_Ai](https://x.com/Zarnab_with_Ai) |
 | Original post | 637k views · 4.1k likes · 139 reposts · 767 bookmarks · 42 replies (as of 2026-12-09) |
 

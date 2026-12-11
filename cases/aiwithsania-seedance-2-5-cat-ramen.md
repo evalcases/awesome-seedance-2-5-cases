@@ -7,7 +7,7 @@ AiWithSania used Seedance 2.5 to make a short about a cat that will not put down
 | | |
 |---|---|
 | Model | [Seedance 2.5](../README.md) |
-| Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
+| Category | [video-other](https://www.evalcases.com/categories/video-other) |
 | Author | [@AiWithSania](https://x.com/AiWithSania) |
 | Original post | 6.5k views · 82 likes · 12 reposts · 29 bookmarks · 20 replies (as of 2026-12-08) |
 

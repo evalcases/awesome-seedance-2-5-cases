@@ -7,7 +7,7 @@ claire44 shares a solo vlog of one day in Japan, from breakfast in Tokyo to rain
 | | |
 |---|---|
 | Model | [Seedance 2.5](../README.md) |
-| Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
+| Category | [video-other](https://www.evalcases.com/categories/video-other) |
 | Author | [@claire44](https://x.com/claire44) |
 | Original post | 3.9k views · 78 likes · 20 reposts · 7 bookmarks · 50 replies (as of 2026-12-09) |
 

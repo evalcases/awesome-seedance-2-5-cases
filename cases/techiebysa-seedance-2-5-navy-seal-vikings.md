@@ -7,7 +7,7 @@ TechieBySA posted a Seedance 2.5 short asking what if a Navy SEAL fought vikings
 | | |
 |---|---|
 | Model | [Seedance 2.5](../README.md) |
-| Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
+| Category | [video-other](https://www.evalcases.com/categories/video-other) |
 | Author | [@TechieBySA](https://x.com/TechieBySA) |
 | Original post | 5.5k views · 83 likes · 6 reposts · 25 bookmarks · 21 replies (as of 2026-12-09) |
 

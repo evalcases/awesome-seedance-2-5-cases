@@ -7,7 +7,7 @@
 | | |
 |---|---|
 | Models | [HappyWan](https://github.com/evalcases/awesome-happywan-cases) vs [Seedance 2.5](../README.md) |
-| Category | [Animation & video](https://www.evalcases.com/categories/animation-music), [Comparisons](https://www.evalcases.com/categories/comparison) |
+| Category | [Comparisons](https://www.evalcases.com/categories/comparison), [video-other](https://www.evalcases.com/categories/video-other) |
 | Author | [@Aira368](https://x.com/Aira368) |
 | Original post | 7.8k views · 3 likes · 1 reposts · 1 bookmarks · 1 replies (as of 2026-12-09) |
 

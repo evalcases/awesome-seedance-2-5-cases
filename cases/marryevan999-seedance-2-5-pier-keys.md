@@ -7,7 +7,7 @@ marryevan999 wrote a script and had Migoo render it with Seedance 2.5 as a cinem
 | | |
 |---|---|
 | Model | [Seedance 2.5](../README.md) |
-| Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
+| Category | [video-other](https://www.evalcases.com/categories/video-other) |
 | Author | [@marryevan999](https://x.com/marryevan999) |
 | Original post | 48k views · 134 likes · 115 reposts · 90 bookmarks · 76 replies (as of 2026-12-08) |
 

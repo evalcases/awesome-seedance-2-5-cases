@@ -7,7 +7,7 @@ iam_mian7 shares a vertical stack: a reference video on top, HappyWan on Flova i
 | | |
 |---|---|
 | Models | [HappyWan](https://github.com/evalcases/awesome-happywan-cases) vs [Seedance 2.5](../README.md) |
-| Category | [Animation & video](https://www.evalcases.com/categories/animation-music), [Comparisons](https://www.evalcases.com/categories/comparison) |
+| Category | [Comparisons](https://www.evalcases.com/categories/comparison), [video-other](https://www.evalcases.com/categories/video-other) |
 | Author | [@iam_mian7](https://x.com/iam_mian7) |
 | Original post | 36k views · 395 likes · 1 reposts · 2 bookmarks · 38 replies (as of 2026-12-09) |
 

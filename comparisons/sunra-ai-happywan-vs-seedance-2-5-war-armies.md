@@ -7,7 +7,7 @@ Sunra stacked HappyWan on top and Seedance 2.5 below on the same war-movie promp
 | | |
 |---|---|
 | Models | [HappyWan](https://github.com/evalcases/awesome-happywan-cases) vs [Seedance 2.5](../README.md) |
-| Category | [Animation & video](https://www.evalcases.com/categories/animation-music), [Comparisons](https://www.evalcases.com/categories/comparison) |
+| Category | [Comparisons](https://www.evalcases.com/categories/comparison), [video-other](https://www.evalcases.com/categories/video-other) |
 | Author | [@sunra_ai](https://x.com/sunra_ai) |
 | Original post | 28k views · 44 likes · 2 reposts · 5 bookmarks · 6 replies (as of 2026-12-09) |
 

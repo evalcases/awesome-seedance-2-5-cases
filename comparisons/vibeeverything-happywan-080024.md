@@ -7,7 +7,7 @@
 | | |
 |---|---|
 | Models | [HappyWan](https://github.com/evalcases/awesome-happywan-cases) vs [Seedance 2.5](../README.md) |
-| Category | [Animation & video](https://www.evalcases.com/categories/animation-music), [Comparisons](https://www.evalcases.com/categories/comparison) |
+| Category | [Comparisons](https://www.evalcases.com/categories/comparison), [video-other](https://www.evalcases.com/categories/video-other) |
 | Author | [@VibeEverything](https://x.com/VibeEverything) |
 | Original post | 110k views · 824 likes · 114 reposts · 658 bookmarks · 90 replies (as of 2026-12-11) |
 

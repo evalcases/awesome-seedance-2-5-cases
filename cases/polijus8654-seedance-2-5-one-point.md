@@ -7,7 +7,7 @@ polijus8654 created a Seedance 2.5 British-drama short on YouArtStudio, Episode 
 | | |
 |---|---|
 | Model | [Seedance 2.5](../README.md) |
-| Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
+| Category | [video-other](https://www.evalcases.com/categories/video-other) |
 | Author | [@polijus8654](https://x.com/polijus8654) |
 | Original post | 16k views · 1.2k likes · 119 reposts · 426 bookmarks · 9 replies (as of 2026-12-09) |
 

@@ -7,7 +7,7 @@ SimplyAnnisa shared a 30-second Seedance 2.5 vlog that follows a woman through a
 | | |
 |---|---|
 | Model | [Seedance 2.5](../README.md) |
-| Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
+| Category | [video-other](https://www.evalcases.com/categories/video-other) |
 | Author | [@SimplyAnnisa](https://x.com/SimplyAnnisa) |
 | Original post | 1.9k views · 73 likes · 7 reposts · 9 bookmarks · 52 replies (as of 2026-12-09) |
 

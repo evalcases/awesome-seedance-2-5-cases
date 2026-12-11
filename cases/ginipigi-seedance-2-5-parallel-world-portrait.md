@@ -7,7 +7,7 @@ ginipigi shares a close portrait and says this video was made with Seedance 2.5,
 | | |
 |---|---|
 | Model | [Seedance 2.5](../README.md) |
-| Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
+| Category | [video-other](https://www.evalcases.com/categories/video-other) |
 | Author | [@ginipigi](https://x.com/ginipigi) |
 | Original post | 15k views · 21 likes · 0 reposts · 21 bookmarks · 1 replies (as of 2026-12-09) |
 

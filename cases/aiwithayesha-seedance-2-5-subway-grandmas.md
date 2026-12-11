@@ -7,7 +7,7 @@ AiWithAyesha made a Seedance 2.5 short, entirely with that model, in which two g
 | | |
 |---|---|
 | Model | [Seedance 2.5](../README.md) |
-| Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
+| Category | [video-other](https://www.evalcases.com/categories/video-other) |
 | Author | [@AiWithAyesha](https://x.com/AiWithAyesha) |
 | Original post | 14k views · 84 likes · 5 reposts · 13 bookmarks · 32 replies (as of 2026-12-09) |
 

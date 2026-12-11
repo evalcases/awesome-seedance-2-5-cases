@@ -7,7 +7,7 @@ ObsceneSelene shares a Seedance 2.5 clip on WivyAI of pink sneakers stepping on 
 | | |
 |---|---|
 | Model | [Seedance 2.5](../README.md) |
-| Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
+| Category | [video-other](https://www.evalcases.com/categories/video-other) |
 | Author | [@ObsceneSelene](https://x.com/ObsceneSelene) |
 | Original post | 2.5k views · 63 likes · 10 reposts · 7 bookmarks · 13 replies (as of 2026-12-09) |
 

@@ -7,7 +7,7 @@ thisismariaa25 made a short film with Seedance 2.5 about a woman running from th
 | | |
 |---|---|
 | Model | [Seedance 2.5](../README.md) |
-| Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
+| Category | [video-other](https://www.evalcases.com/categories/video-other) |
 | Author | [@thisismariaa25](https://x.com/thisismariaa25) |
 | Original post | 30k views · 188 likes · 2 reposts · 2 bookmarks · 80 replies (as of 2026-12-08) |
 

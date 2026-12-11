@@ -7,7 +7,7 @@ ToAPIs compared HappyWan and Seedance 2.5 with the same prompt and reference. Th
 | | |
 |---|---|
 | Models | [HappyWan](https://github.com/evalcases/awesome-happywan-cases) vs [Seedance 2.5](../README.md) |
-| Category | [Animation & video](https://www.evalcases.com/categories/animation-music), [Comparisons](https://www.evalcases.com/categories/comparison) |
+| Category | [Comparisons](https://www.evalcases.com/categories/comparison), [video-other](https://www.evalcases.com/categories/video-other) |
 | Author | [@MaddieSmitxfs1](https://x.com/MaddieSmitxfs1) |
 | Original post | 43k views · 23 likes · 1 reposts · 0 bookmarks · 22 replies (as of 2026-12-09) |
 

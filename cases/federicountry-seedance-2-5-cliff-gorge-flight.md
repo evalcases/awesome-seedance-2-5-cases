@@ -7,7 +7,7 @@ federicountry generated a Seedance 2.5 clip in Picsart from a single prompt, in 
 | | |
 |---|---|
 | Model | [Seedance 2.5](../README.md) |
-| Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
+| Category | [video-other](https://www.evalcases.com/categories/video-other) |
 | Tags | One-shot |
 | Author | [@federicountry](https://x.com/federicountry) |
 | Original post | 153k views · 42 likes · 1 reposts · 17 bookmarks · 0 replies (as of 2026-12-09) |

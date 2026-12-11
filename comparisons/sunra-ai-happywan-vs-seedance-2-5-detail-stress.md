@@ -7,7 +7,7 @@ Sunra compared HappyWan and Seedance 2.5 on a detail stress test with tiny props
 | | |
 |---|---|
 | Models | [HappyWan](https://github.com/evalcases/awesome-happywan-cases) vs [Seedance 2.5](../README.md) |
-| Category | [Animation & video](https://www.evalcases.com/categories/animation-music), [Comparisons](https://www.evalcases.com/categories/comparison) |
+| Category | [Comparisons](https://www.evalcases.com/categories/comparison), [video-other](https://www.evalcases.com/categories/video-other) |
 | Author | [@sunra_ai](https://x.com/sunra_ai) |
 | Original post | 7.8k views · 36 likes · 1 reposts · 3 bookmarks · 2 replies (as of 2026-12-09) |
 

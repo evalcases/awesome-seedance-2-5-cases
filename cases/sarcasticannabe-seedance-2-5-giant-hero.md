@@ -7,7 +7,7 @@ SarcasticAnnabe posted a Seedance 2.5 short in which the giant people feared bec
 | | |
 |---|---|
 | Model | [Seedance 2.5](../README.md) |
-| Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
+| Category | [video-other](https://www.evalcases.com/categories/video-other) |
 | Author | [@SarcasticAnnabe](https://x.com/SarcasticAnnabe) |
 | Original post | 38k views · 832 likes · 120 reposts · 431 bookmarks · 22 replies (as of 2026-12-09) |
 
