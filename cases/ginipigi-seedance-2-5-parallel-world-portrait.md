@@ -9,7 +9,7 @@ ginipigi shares a close portrait and says this video was made with Seedance 2.5,
 | Model | [Seedance 2.5](../README.md) |
 | Category | [video-ad-mv](https://www.evalcases.com/categories/video-ad-mv) |
 | Author | [@ginipigi](https://x.com/ginipigi) |
-| Original post | 15k views · 21 likes · 0 reposts · 21 bookmarks · 1 replies (as of 2026-12-09) |
+| Original post | 17k views · 23 likes · 0 reposts · 22 bookmarks · 1 replies (as of 2026-12-11) |
 
 ## Output
 
