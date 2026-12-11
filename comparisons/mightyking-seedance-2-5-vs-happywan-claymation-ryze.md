@@ -9,7 +9,7 @@ Mightyking compared Seedance 2.5 and Happy WAN on a one-shot RYZE claymation ad 
 | Models | [Seedance 2.5](../README.md) vs [HappyWan](https://github.com/evalcases/awesome-happywan-cases) |
 | Category | [Comparisons](https://www.evalcases.com/categories/comparison), [video-other](https://www.evalcases.com/categories/video-other) |
 | Author | [@mightyking](https://x.com/mightyking) |
-| Original post | 12k views · 114 likes · 3 reposts · 69 bookmarks · 12 replies (as of 2026-12-09) |
+| Original post | 12k views · 118 likes · 3 reposts · 70 bookmarks · 12 replies (as of 2026-12-11) |
 
 ## Side-by-side output
 

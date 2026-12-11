@@ -7,9 +7,9 @@ wiliam_web3 posted another Family Guy-style episode made with Seedance 2.5.
 | | |
 |---|---|
 | Model | [Seedance 2.5](../README.md) |
-| Category | [video-other](https://www.evalcases.com/categories/video-other) |
+| Category | [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@wiliam_web3](https://x.com/wiliam_web3) |
-| Original post | 40k views · 978 likes · 259 reposts · 417 bookmarks · 47 replies (as of 2026-12-09) |
+| Original post | 41k views · 974 likes · 262 reposts · 413 bookmarks · 47 replies (as of 2026-12-11) |
 
 ## Output
 

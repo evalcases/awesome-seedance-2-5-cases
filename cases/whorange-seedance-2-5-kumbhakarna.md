@@ -7,9 +7,9 @@ whorange__ made a Seedance 2.5 Ramayana-inspired short on PixVerse in which drum
 | | |
 |---|---|
 | Model | [Seedance 2.5](../README.md) |
-| Category | [video-other](https://www.evalcases.com/categories/video-other) |
+| Category | [video-fantasy-scifi](https://www.evalcases.com/categories/video-fantasy-scifi) |
 | Author | [@whorange__](https://x.com/whorange__) |
-| Original post | 3k views · 115 likes · 12 reposts · 19 bookmarks · 7 replies (as of 2026-12-09) |
+| Original post | 3k views · 115 likes · 12 reposts · 19 bookmarks · 7 replies (as of 2026-12-11) |
 
 ## Output
 

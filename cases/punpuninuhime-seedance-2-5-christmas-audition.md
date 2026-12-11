@@ -7,7 +7,7 @@ PUNPUNinuhime used Seedance 2.5, together with Pollo AI MCP 2.0 and ChatGPT, to 
 | | |
 |---|---|
 | Model | [Seedance 2.5](../README.md) |
-| Category | [video-other](https://www.evalcases.com/categories/video-other) |
+| Category | [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@PUNPUNinuhime](https://x.com/PUNPUNinuhime) |
 | Original post | 7.6k views · 65 likes · 3 reposts · 0 bookmarks · 1 replies (as of 2026-12-11) |
 

@@ -7,9 +7,9 @@ Xmbluee posted a Seedance 2.5 video about ancients who were capable of bringing 
 | | |
 |---|---|
 | Model | [Seedance 2.5](../README.md) |
-| Category | [video-other](https://www.evalcases.com/categories/video-other) |
+| Category | [video-fantasy-scifi](https://www.evalcases.com/categories/video-fantasy-scifi) |
 | Author | [@Xmbluee](https://x.com/Xmbluee) |
-| Original post | 69k views · 784 likes · 117 reposts · 374 bookmarks · 18 replies (as of 2026-12-09) |
+| Original post | 69k views · 782 likes · 119 reposts · 376 bookmarks · 18 replies (as of 2026-12-11) |
 
 ## Output
 

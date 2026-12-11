@@ -7,7 +7,7 @@ szounft made a Seedance 2.5 Christmas comedy on SousakuAI in which a courier rac
 | | |
 |---|---|
 | Model | [Seedance 2.5](../README.md) |
-| Category | [video-other](https://www.evalcases.com/categories/video-other) |
+| Category | [video-daily-comedy](https://www.evalcases.com/categories/video-daily-comedy) |
 | Author | [@szounft](https://x.com/szounft) |
 | Original post | 2.5k views · 68 likes · 2 reposts · 2 bookmarks · 0 replies (as of 2026-12-09) |
 

@@ -7,7 +7,7 @@ MohdAdnanA86218 created a Seedance 2.5 video that brings a tiny world to life.
 | | |
 |---|---|
 | Model | [Seedance 2.5](../README.md) |
-| Category | [video-other](https://www.evalcases.com/categories/video-other) |
+| Category | [video-daily-comedy](https://www.evalcases.com/categories/video-daily-comedy) |
 | Author | [@MohdAdnanA86218](https://x.com/MohdAdnanA86218) |
 | Original post | 8.7k views · 78 likes · 1 reposts · 8 bookmarks · 34 replies (as of 2026-12-11) |
 

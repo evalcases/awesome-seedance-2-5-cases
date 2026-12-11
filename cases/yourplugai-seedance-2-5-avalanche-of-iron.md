@@ -7,7 +7,7 @@ yourPlugAI shares Avalanche of Iron, a 30-second Seedance 2.5 alpine action shor
 | | |
 |---|---|
 | Model | [Seedance 2.5](../README.md) |
-| Category | [video-other](https://www.evalcases.com/categories/video-other) |
+| Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@yourPlugAI](https://x.com/yourPlugAI) |
 | Original post | 1.3k views · 84 likes · 9 reposts · 2 bookmarks · 72 replies (as of 2026-12-09) |
 

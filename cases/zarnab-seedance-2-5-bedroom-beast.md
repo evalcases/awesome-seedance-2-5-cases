@@ -7,7 +7,7 @@ Zarnab_with_Ai used Seedance 2.5 to make a 30-second vertical 3D animated horror
 | | |
 |---|---|
 | Model | [Seedance 2.5](../README.md) |
-| Category | [video-other](https://www.evalcases.com/categories/video-other) |
+| Category | [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@Zarnab_with_Ai](https://x.com/Zarnab_with_Ai) |
 | Original post | 86k views · 597 likes · 69 reposts · 212 bookmarks · 70 replies (as of 2026-12-11) |
 
