@@ -9,7 +9,7 @@ Sunra stacked HappyWan on top and Seedance 2.5 below on the same horror prompt w
 | Models | [HappyWan](https://github.com/evalcases/awesome-happywan-cases) vs [Seedance 2.5](../README.md) |
 | Category | [Comparisons](https://www.evalcases.com/categories/comparison), [video-other](https://www.evalcases.com/categories/video-other) |
 | Author | [@sunra_ai](https://x.com/sunra_ai) |
-| Original post | 7k views · 25 likes · 1 reposts · 3 bookmarks · 1 replies (as of 2026-12-11) |
+| Original post | 7.1k views · 25 likes · 1 reposts · 3 bookmarks · 1 replies (as of 2026-12-12) |
 
 ## Side-by-side output
 

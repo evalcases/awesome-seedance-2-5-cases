@@ -9,7 +9,7 @@ sunra_ai stacks the same prompt as a 1990s hand-drawn anime kaiju scene, with Ha
 | Models | [HappyWan](https://github.com/evalcases/awesome-happywan-cases) vs [Seedance 2.5](../README.md) |
 | Category | [Comparisons](https://www.evalcases.com/categories/comparison), [video-other](https://www.evalcases.com/categories/video-other) |
 | Author | [@sunra_ai](https://x.com/sunra_ai) |
-| Original post | 31k views · 1.3k likes · 62 reposts · 231 bookmarks · 7 replies (as of 2026-12-11) |
+| Original post | 31k views · 1.3k likes · 62 reposts · 231 bookmarks · 7 replies (as of 2026-12-12) |
 
 ## Side-by-side output
 

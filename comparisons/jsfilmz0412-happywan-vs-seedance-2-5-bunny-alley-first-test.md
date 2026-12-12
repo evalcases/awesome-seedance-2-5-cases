@@ -9,7 +9,7 @@ JSFILMZ posted a first HappyWan vs Seedance 2.5 test clip from Topview. The stac
 | Models | [HappyWan](https://github.com/evalcases/awesome-happywan-cases) vs [Seedance 2.5](../README.md) |
 | Category | [Comparisons](https://www.evalcases.com/categories/comparison), [video-other](https://www.evalcases.com/categories/video-other) |
 | Author | [@JSFILMZ0412](https://x.com/JSFILMZ0412) |
-| Original post | 8.6k views · 91 likes · 1 reposts · 35 bookmarks · 20 replies (as of 2026-12-11) |
+| Original post | 8.8k views · 94 likes · 2 reposts · 35 bookmarks · 20 replies (as of 2026-12-12) |
 
 ## Side-by-side output
 

@@ -9,7 +9,7 @@ Vladdubchak compared Seedance 2.5 and Happy WAN on a one-shot UGC Gruns ad via M
 | Models | [Seedance 2.5](../README.md) vs [HappyWan](https://github.com/evalcases/awesome-happywan-cases) |
 | Category | [Comparisons](https://www.evalcases.com/categories/comparison), [video-other](https://www.evalcases.com/categories/video-other) |
 | Author | [@vladdubchak_x](https://x.com/vladdubchak_x) |
-| Original post | 25k views · 193 likes · 5 reposts · 122 bookmarks · 23 replies (as of 2026-12-11) |
+| Original post | 26k views · 197 likes · 5 reposts · 126 bookmarks · 24 replies (as of 2026-12-12) |
 
 ## Side-by-side output
 

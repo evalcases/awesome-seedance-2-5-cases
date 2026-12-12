@@ -9,7 +9,7 @@ abxxai said Seedance 2.5 nailed a Vox-style documentary, made in a Fish Creative
 | Model | [Seedance 2.5](../README.md) |
 | Category | [video-ad-mv](https://www.evalcases.com/categories/video-ad-mv) |
 | Author | [@abxxai](https://x.com/abxxai) |
-| Original post | 32k views · 215 likes · 35 reposts · 144 bookmarks · 37 replies (as of 2026-12-11) |
+| Original post | 32k views · 214 likes · 35 reposts · 144 bookmarks · 36 replies (as of 2026-12-12) |
 
 ## Output
 

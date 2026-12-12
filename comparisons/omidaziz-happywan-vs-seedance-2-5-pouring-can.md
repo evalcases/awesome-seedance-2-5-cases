@@ -9,7 +9,7 @@ Omid Aziz put HappyWan against Seedance 2.5 on opening and pouring a can. The st
 | Models | [HappyWan](https://github.com/evalcases/awesome-happywan-cases) vs [Seedance 2.5](../README.md) |
 | Category | [Comparisons](https://www.evalcases.com/categories/comparison), [video-other](https://www.evalcases.com/categories/video-other) |
 | Author | [@omidaziz](https://x.com/omidaziz) |
-| Original post | 46k views · 222 likes · 8 reposts · 87 bookmarks · 38 replies (as of 2026-12-11) |
+| Original post | 47k views · 222 likes · 8 reposts · 87 bookmarks · 38 replies (as of 2026-12-12) |
 
 ## Side-by-side output
 
