@@ -9,7 +9,7 @@ xmliisu posted a Seedance 2.5 animation of One Punch Baby saving the world, sayi
 | Model | [Seedance 2.5](../README.md) |
 | Category | [video-daily-comedy](https://www.evalcases.com/categories/video-daily-comedy) |
 | Author | [@xmliisu](https://x.com/xmliisu) |
-| Original post | 2.3M views · 11k likes · 1.3k reposts · 3.5k bookmarks · 193 replies (as of 2026-12-09) |
+| Original post | 3M views · 13k likes · 1.5k reposts · 4k bookmarks · 206 replies (as of 2026-12-11) |
 
 ## Output
 

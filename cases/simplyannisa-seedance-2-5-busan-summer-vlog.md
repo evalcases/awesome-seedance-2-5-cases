@@ -9,7 +9,7 @@ SimplyAnnisa shared a 30-second Seedance 2.5 vlog that follows a woman through a
 | Model | [Seedance 2.5](../README.md) |
 | Category | [video-daily-comedy](https://www.evalcases.com/categories/video-daily-comedy) |
 | Author | [@SimplyAnnisa](https://x.com/SimplyAnnisa) |
-| Original post | 1.9k views · 73 likes · 7 reposts · 9 bookmarks · 52 replies (as of 2026-12-09) |
+| Original post | 1.9k views · 74 likes · 7 reposts · 9 bookmarks · 52 replies (as of 2026-12-11) |
 
 ## Prompt
 

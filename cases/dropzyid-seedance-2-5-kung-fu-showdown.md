@@ -9,7 +9,7 @@ DropzyID created a Seedance 2.5 action short on AZ8 in which one woman takes on 
 | Model | [Seedance 2.5](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@DropzyID](https://x.com/DropzyID) |
-| Original post | 136k views · 604 likes · 41 reposts · 235 bookmarks · 10 replies (as of 2026-12-09) |
+| Original post | 162k views · 730 likes · 48 reposts · 274 bookmarks · 14 replies (as of 2026-12-11) |
 
 ## Output
 

@@ -9,7 +9,7 @@ MissDelulu9 shares a photorealistic smartphone travel vlog of a young woman in a
 | Model | [Seedance 2.5](../README.md) |
 | Category | [video-ad-mv](https://www.evalcases.com/categories/video-ad-mv) |
 | Author | [@MissDelulu9](https://x.com/MissDelulu9) |
-| Original post | 2.9k views · 106 likes · 10 reposts · 12 bookmarks · 68 replies (as of 2026-12-09) |
+| Original post | 3.4k views · 108 likes · 11 reposts · 13 bookmarks · 68 replies (as of 2026-12-11) |
 
 ## Prompt
 

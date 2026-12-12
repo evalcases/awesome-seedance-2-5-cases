@@ -9,7 +9,7 @@
 | Model | [Seedance 2.5](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@TechieBySA](https://x.com/TechieBySA) |
-| Original post | 15k views · 287 likes · 36 reposts · 94 bookmarks · 20 replies (as of 2026-12-11) |
+| Original post | 15k views · 287 likes · 36 reposts · 94 bookmarks · 20 replies (as of 2026-12-12) |
 
 ## Output
 

@@ -9,7 +9,7 @@ Fujimoto_hina shares Four broken worlds, mended by one quiet hand, a Seedance 2.
 | Model | [Seedance 2.5](../README.md) |
 | Category | [video-scenery](https://www.evalcases.com/categories/video-scenery) |
 | Author | [@Fujimoto_hina](https://x.com/Fujimoto_hina) |
-| Original post | 2.2k views · 73 likes · 7 reposts · 24 bookmarks · 32 replies (as of 2026-12-09) |
+| Original post | 2.6k views · 76 likes · 7 reposts · 25 bookmarks · 32 replies (as of 2026-12-11) |
 
 ## Prompt
 

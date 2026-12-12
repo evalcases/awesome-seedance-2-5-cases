@@ -9,7 +9,7 @@ Mairaa_804 used Seedance 2.5 to make a short film imagining how the pyramids wer
 | Model | [Seedance 2.5](../README.md) |
 | Category | [video-fantasy-scifi](https://www.evalcases.com/categories/video-fantasy-scifi) |
 | Author | [@Mairaa_804](https://x.com/Mairaa_804) |
-| Original post | 536k views · 847 likes · 80 reposts · 261 bookmarks · 16 replies (as of 2026-12-09) |
+| Original post | 599k views · 978 likes · 97 reposts · 295 bookmarks · 16 replies (as of 2026-12-11) |
 
 ## Output
 

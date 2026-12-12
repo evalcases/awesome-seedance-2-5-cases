@@ -9,7 +9,7 @@ AIwithSynthia shares The Little Penguin's Magical Journey Through the Frozen Kin
 | Model | [Seedance 2.5](../README.md) |
 | Category | [video-ad-mv](https://www.evalcases.com/categories/video-ad-mv) |
 | Author | [@AIwithSynthia](https://x.com/AIwithSynthia) |
-| Original post | 7.1k views · 54 likes · 4 reposts · 3 bookmarks · 44 replies (as of 2026-12-09) |
+| Original post | 9.1k views · 54 likes · 4 reposts · 4 bookmarks · 44 replies (as of 2026-12-11) |
 
 ## Prompt
 
