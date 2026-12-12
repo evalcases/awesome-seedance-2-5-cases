@@ -9,7 +9,7 @@ Zarnab_with_Ai used Seedance 2.5 and a long published prompt to make a vertical 
 | Model | [Seedance 2.5](../README.md) |
 | Category | [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@Zarnab_with_Ai](https://x.com/Zarnab_with_Ai) |
-| Original post | 696k views · 4.5k likes · 148 reposts · 834 bookmarks · 41 replies (as of 2026-12-11) |
+| Original post | 696k views · 4.5k likes · 148 reposts · 833 bookmarks · 41 replies (as of 2026-12-12) |
 
 ## Prompt
 

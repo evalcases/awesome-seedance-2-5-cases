@@ -9,7 +9,7 @@ Zarnab_with_Ai shared a vertical Seedance 2.5 short in which a toddler touches d
 | Model | [Seedance 2.5](../README.md) |
 | Category | [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@Zarnab_with_Ai](https://x.com/Zarnab_with_Ai) |
-| Original post | 17k views · 252 likes · 48 reposts · 57 bookmarks · 44 replies (as of 2026-12-11) |
+| Original post | 17k views · 250 likes · 48 reposts · 57 bookmarks · 44 replies (as of 2026-12-12) |
 
 ## Prompt
 
