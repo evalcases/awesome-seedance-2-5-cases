@@ -9,7 +9,7 @@ JSFILMZ0412 used Seedance 2.5 in Dreamina to stitch a three-minute long take in 
 | Model | [Seedance 2.5](../README.md) |
 | Category | [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@JSFILMZ0412](https://x.com/JSFILMZ0412) |
-| Original post | 32k views · 399 likes · 23 reposts · 92 bookmarks · 27 replies (as of 2026-12-11) |
+| Original post | 38k views · 449 likes · 28 reposts · 105 bookmarks · 28 replies (as of 2026-12-12) |
 
 ## Output
 

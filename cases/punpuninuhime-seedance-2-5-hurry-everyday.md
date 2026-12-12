@@ -9,7 +9,7 @@ PUNPUNinuhime used Seedance 2.5 to make a 60-second animated short about rushing
 | Model | [Seedance 2.5](../README.md) |
 | Category | [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@PUNPUNinuhime](https://x.com/PUNPUNinuhime) |
-| Original post | 4.3k views · 68 likes · 5 reposts · 2 bookmarks · 3 replies (as of 2026-12-11) |
+| Original post | 4.3k views · 68 likes · 5 reposts · 2 bookmarks · 3 replies (as of 2026-12-12) |
 
 ## Output
 
