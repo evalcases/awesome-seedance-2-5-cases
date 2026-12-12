@@ -9,7 +9,7 @@ chetaslua shares a HappyWan (Black Falcon) clip: Tiny figures climb onto the han
 | Models | [HappyWan](https://github.com/evalcases/awesome-happywan-cases) vs [Seedance 2.5](../README.md) |
 | Category | [Comparisons](https://www.evalcases.com/categories/comparison), [video-other](https://www.evalcases.com/categories/video-other) |
 | Author | [@chetaslua](https://x.com/chetaslua) |
-| Original post | 37k views · 489 likes · 37 reposts · 185 bookmarks · 31 replies (as of 2026-12-11) |
+| Original post | 37k views · 491 likes · 36 reposts · 187 bookmarks · 31 replies (as of 2026-12-12) |
 
 ## Side-by-side output
 

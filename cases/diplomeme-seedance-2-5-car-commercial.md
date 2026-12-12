@@ -9,7 +9,7 @@ Diplomeme shares a high-end car commercial generated with Seedance 2.5 on OpenAr
 | Model | [Seedance 2.5](../README.md) |
 | Category | [video-ad-mv](https://www.evalcases.com/categories/video-ad-mv) |
 | Author | [@Diplomeme](https://x.com/Diplomeme) |
-| Original post | 6.7k views · 185 likes · 8 reposts · 10 bookmarks · 38 replies (as of 2026-12-11) |
+| Original post | 6.8k views · 183 likes · 8 reposts · 10 bookmarks · 38 replies (as of 2026-12-12) |
 
 ## Prompt
 
