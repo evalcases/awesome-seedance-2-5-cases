@@ -9,7 +9,7 @@ federicountry generated a Seedance 2.5 clip in Picsart from a single prompt, in 
 | Model | [Seedance 2.5](../README.md) |
 | Category | [video-ad-mv](https://www.evalcases.com/categories/video-ad-mv) |
 | Author | [@federicountry](https://x.com/federicountry) |
-| Original post | 154k views · 43 likes · 1 reposts · 18 bookmarks · 0 replies (as of 2026-12-11) |
+| Original post | 155k views · 43 likes · 1 reposts · 18 bookmarks · 0 replies (as of 2026-12-12) |
 
 ## Prompt
 
