@@ -9,7 +9,7 @@ sarischerika shares a short Seedance 2.5 clip made with Higgsfield while on a br
 | Model | [Seedance 2.5](../README.md) |
 | Category | [video-daily-comedy](https://www.evalcases.com/categories/video-daily-comedy) |
 | Author | [@sarischerika](https://x.com/sarischerika) |
-| Original post | 1.9k views · 126 likes · 15 reposts · 6 bookmarks · 1 replies (as of 2026-12-12) |
+| Original post | 1.9k views · 127 likes · 15 reposts · 6 bookmarks · 1 replies (as of 2026-12-13) |
 
 ## Output
 
