@@ -8,7 +8,7 @@ The best real-world Seedance 2.5 outputs people posted, picked by [EvalCases](ht
 **Released:** 2026-08-06  
 **On EvalCases:** https://www.evalcases.com/models/seedance-2-5
 
-## Cases (74)
+## Cases (73)
 
 <table>
 <tr>
@@ -121,7 +121,6 @@ The best real-world Seedance 2.5 outputs people posted, picked by [EvalCases](ht
 </tr>
 <tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/christmas-ski-lift-chase-seedance-2-5"><img src="assets/thumbs/christmas-ski-lift-chase-seedance-2-5.jpg" width="200" alt="Christmas Ski Lift Chase"></a><br><a href="cases/christmas-ski-lift-chase-seedance-2-5.md">Christmas Ski Lift Chase</a> · 👍 55</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/amiranoor996-seedance-2-5-vertical-cinematic"><img src="assets/thumbs/amiranoor996-seedance-2-5-vertical-cinematic.jpg" width="200" alt="Seedance 2.5 Vertical Ultra-Realistic Cinematic"></a><br><a href="cases/amiranoor996-seedance-2-5-vertical-cinematic.md">Seedance 2.5 Vertical Ultra-Realistic Cinematic</a> · 👍 2</td>
 </tr>
 </table>
 
