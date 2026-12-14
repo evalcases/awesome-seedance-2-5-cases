@@ -9,7 +9,7 @@ ZarnishNael shares an icebreaker moving through a frozen Arctic ocean, made with
 | Model | [Seedance 2.5](../README.md) |
 | Category | [video-scenery](https://www.evalcases.com/categories/video-scenery) |
 | Author | [@ZarnishNael](https://x.com/ZarnishNael) |
-| Original post | 36k views · 221 likes · 9 reposts · 27 bookmarks · 33 replies (as of 2026-12-13) |
+| Original post | 36k views · 220 likes · 9 reposts · 27 bookmarks · 33 replies (as of 2026-12-14) |
 
 ## Prompt
 

@@ -9,7 +9,7 @@ A Seedance 2.5 narrative short follows a woman standing under a stone arch with 
 | Model | [Seedance 2.5](../README.md) |
 | Category | [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@mythstudio_](https://x.com/mythstudio_) |
-| Original post | 36k views · 249 likes · 3 reposts · 1 bookmarks · 123 replies (as of 2026-12-13) |
+| Original post | 36k views · 247 likes · 3 reposts · 1 bookmarks · 123 replies (as of 2026-12-14) |
 
 ## Output
 
