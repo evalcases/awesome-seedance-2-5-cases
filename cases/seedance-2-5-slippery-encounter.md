@@ -9,7 +9,7 @@
 | Model | [Seedance 2.5](../README.md) |
 | Category | [video-fantasy-scifi](https://www.evalcases.com/categories/video-fantasy-scifi) |
 | Author | [@Dustfinger2077](https://x.com/Dustfinger2077) |
-| Original post | 9.1k views · 364 likes · 30 reposts · 42 bookmarks · 21 replies (as of 2026-12-14) |
+| Original post | 9.3k views · 366 likes · 30 reposts · 43 bookmarks · 21 replies (as of 2026-12-14) |
 
 ## Prompt
 
