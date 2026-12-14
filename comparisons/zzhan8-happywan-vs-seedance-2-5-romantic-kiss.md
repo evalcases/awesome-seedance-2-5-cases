@@ -9,7 +9,7 @@ Same two characters, four reference images, and one sunset romantic kiss storybo
 | Models | [HappyWan](https://github.com/evalcases/awesome-happywan-cases) vs [Seedance 2.5](../README.md) |
 | Category | [Comparisons](https://www.evalcases.com/categories/comparison), [video-other](https://www.evalcases.com/categories/video-other) |
 | Author | [@zzhan8](https://x.com/zzhan8) |
-| Original post | 25k views · 685 likes · 65 reposts · 319 bookmarks · 10 replies (as of 2026-12-13) |
+| Original post | 26k views · 692 likes · 65 reposts · 324 bookmarks · 10 replies (as of 2026-12-14) |
 
 ## Side-by-side output
 
