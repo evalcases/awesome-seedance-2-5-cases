@@ -9,7 +9,7 @@ marryevan999 wrote a script and had Migoo render it with Seedance 2.5 as a cinem
 | Model | [Seedance 2.5](../README.md) |
 | Category | [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@marryevan999](https://x.com/marryevan999) |
-| Original post | 50k views · 128 likes · 109 reposts · 87 bookmarks · 76 replies (as of 2026-12-13) |
+| Original post | 50k views · 127 likes · 109 reposts · 87 bookmarks · 76 replies (as of 2026-12-14) |
 
 ## Output
 

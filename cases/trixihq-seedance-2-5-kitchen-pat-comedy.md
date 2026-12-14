@@ -9,7 +9,7 @@ TrixiHQ used Seedance 2.5 to make a 15-second vertical Pixar-style wordless roma
 | Model | [Seedance 2.5](../README.md) |
 | Category | [video-daily-comedy](https://www.evalcases.com/categories/video-daily-comedy) |
 | Author | [@TrixiHQ](https://x.com/TrixiHQ) |
-| Original post | 75k views · 198 likes · 12 reposts · 87 bookmarks · 6 replies (as of 2026-12-13) |
+| Original post | 78k views · 203 likes · 13 reposts · 89 bookmarks · 6 replies (as of 2026-12-14) |
 
 ## Prompt
 
