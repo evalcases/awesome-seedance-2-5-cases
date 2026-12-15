@@ -9,7 +9,7 @@ AiWithAyesha made a Seedance 2.5 short, entirely with that model, in which two g
 | Model | [Seedance 2.5](../README.md) |
 | Category | [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@AiWithAyesha](https://x.com/AiWithAyesha) |
-| Original post | 19k views · 102 likes · 7 reposts · 17 bookmarks · 34 replies (as of 2026-12-14) |
+| Original post | 19k views · 101 likes · 7 reposts · 17 bookmarks · 34 replies (as of 2026-12-15) |
 
 ## Output
 
