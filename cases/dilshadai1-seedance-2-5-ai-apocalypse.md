@@ -9,7 +9,7 @@ DilshadAI1 posted a short titled "the ai apocalypse," made with Seedance 2.5.
 | Model | [Seedance 2.5](../README.md) |
 | Category | [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@DilshadAI1](https://x.com/DilshadAI1) |
-| Original post | 1.3M views · 1.4k likes · 77 reposts · 469 bookmarks · 8 replies (as of 2026-12-14) |
+| Original post | 1.3M views · 1.4k likes · 78 reposts · 469 bookmarks · 8 replies (as of 2026-12-15) |
 
 ## Output
 
