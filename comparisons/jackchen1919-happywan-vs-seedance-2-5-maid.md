@@ -9,7 +9,7 @@ jackchen1919 stacks HappyWan 1080p above Seedance 2.5 720p on the same prompt, a
 | Models | [HappyWan](https://github.com/evalcases/awesome-happywan-cases) vs [Seedance 2.5](../README.md) |
 | Category | [Comparisons](https://www.evalcases.com/categories/comparison), [video-other](https://www.evalcases.com/categories/video-other) |
 | Author | [@jackchen1919](https://x.com/jackchen1919) |
-| Original post | 21k views · 126 likes · 19 reposts · 65 bookmarks · 46 replies (as of 2026-12-14) |
+| Original post | 22k views · 131 likes · 19 reposts · 69 bookmarks · 47 replies (as of 2026-12-15) |
 
 ## Side-by-side output
 
