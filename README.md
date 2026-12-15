@@ -8,7 +8,7 @@ The best real-world Seedance 2.5 outputs people posted, picked by [EvalCases](ht
 **Released:** 2026-08-06  
 **On EvalCases:** https://www.evalcases.com/models/seedance-2-5
 
-## Cases (84)
+## Cases (85)
 
 <table>
 <tr>
@@ -128,13 +128,16 @@ The best real-world Seedance 2.5 outputs people posted, picked by [EvalCases](ht
 <tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/szounft-seedance-2-5-santa-not-home"><img src="assets/thumbs/szounft-seedance-2-5-santa-not-home.jpg" width="200" alt="Seedance 2.5 サンタ宅、ご不在ッス"></a><br><a href="cases/szounft-seedance-2-5-santa-not-home.md">Seedance 2.5 サンタ宅、ご不在ッス</a> · 👍 68</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/ginipigi-seedance-2-5-parallel-world-portrait"><img src="assets/thumbs/ginipigi-seedance-2-5-parallel-world-portrait.jpg" width="200" alt="Seedance 2.5: Parallel-World Portrait"></a><br><a href="cases/ginipigi-seedance-2-5-parallel-world-portrait.md">Seedance 2.5: Parallel-World Portrait</a> · 👍 23</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/frozen-lake-noodle-lunch-action-twist"><img src="assets/thumbs/frozen-lake-noodle-lunch-action-twist.jpg" width="200" alt="Peaceful noodle lunch on a frozen lake turns into an action scene"></a><br><a href="cases/frozen-lake-noodle-lunch-action-twist.md">Peaceful noodle lunch on a frozen lake turns into an action scene</a> · 👍 62</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/kitchen-wife-annoyed-until-he-stops"><img src="assets/thumbs/kitchen-wife-annoyed-until-he-stops.jpg" width="200" alt="Wife chopping carrots while he stands behind her"></a><br><a href="cases/kitchen-wife-annoyed-until-he-stops.md">Wife chopping carrots while he stands behind her</a> · 👍 36</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/punpuninuhime-seedance-2-5-christmas-audition"><img src="assets/thumbs/punpuninuhime-seedance-2-5-christmas-audition.jpg" width="200" alt="Seedance 2.5: Christmas Audition Short with a Teddy Bear"></a><br><a href="cases/punpuninuhime-seedance-2-5-christmas-audition.md">Seedance 2.5: Christmas Audition Short with a Teddy Bear</a> · 👍 65</td>
 </tr>
 <tr>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/punpuninuhime-seedance-2-5-christmas-audition"><img src="assets/thumbs/punpuninuhime-seedance-2-5-christmas-audition.jpg" width="200" alt="Seedance 2.5: Christmas Audition Short with a Teddy Bear"></a><br><a href="cases/punpuninuhime-seedance-2-5-christmas-audition.md">Seedance 2.5: Christmas Audition Short with a Teddy Bear</a> · 👍 65</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/aiwithsynthia-seedance-2-5-little-penguin-journey"><img src="assets/thumbs/aiwithsynthia-seedance-2-5-little-penguin-journey.jpg" width="200" alt="Seedance 2.5: The Little Penguin's Journey"></a><br><a href="cases/aiwithsynthia-seedance-2-5-little-penguin-journey.md">Seedance 2.5: The Little Penguin's Journey</a> · 👍 54</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/tiny-chefs-korean-bibimbap-seedance-2-5"><img src="assets/thumbs/tiny-chefs-korean-bibimbap-seedance-2-5.jpg" width="200" alt="Tiny Chefs Cook Korean Bibimbap"></a><br><a href="cases/tiny-chefs-korean-bibimbap-seedance-2-5.md">Tiny Chefs Cook Korean Bibimbap</a> · 👍 62</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/christmas-ski-lift-chase-seedance-2-5"><img src="assets/thumbs/christmas-ski-lift-chase-seedance-2-5.jpg" width="200" alt="Christmas Ski Lift Chase"></a><br><a href="cases/christmas-ski-lift-chase-seedance-2-5.md">Christmas Ski Lift Chase</a> · 👍 55</td>
+</tr>
+<tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/short-hair-rider-with-cigarette-in-storm"><img src="assets/thumbs/short-hair-rider-with-cigarette-in-storm.jpg" width="200" alt="Short-haired rider lighting a cigarette beside her helmet"></a><br><a href="cases/short-hair-rider-with-cigarette-in-storm.md">Short-haired rider lighting a cigarette beside her helmet</a> · 👍 28</td>
 </tr>
 </table>
