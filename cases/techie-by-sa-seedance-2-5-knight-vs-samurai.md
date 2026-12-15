@@ -9,7 +9,7 @@ TechieBySA posted a Seedance 2.5 video of a medieval knight versus a samurai, ma
 | Model | [Seedance 2.5](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@TechieBySA](https://x.com/TechieBySA) |
-| Original post | 3.4k views · 109 likes · 15 reposts · 39 bookmarks · 13 replies (as of 2026-12-14) |
+| Original post | 3.5k views · 109 likes · 15 reposts · 39 bookmarks · 13 replies (as of 2026-12-15) |
 
 ## Output
 

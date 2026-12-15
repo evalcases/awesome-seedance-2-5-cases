@@ -9,7 +9,7 @@ A Seedance 2.5 single-prompt clip of a carbon hyperbike unveiled to executives i
 | Model | [Seedance 2.5](../README.md) |
 | Category | [video-ad-mv](https://www.evalcases.com/categories/video-ad-mv) |
 | Author | [@federicountry](https://x.com/federicountry) |
-| Original post | 44k views · 53 likes · 6 reposts · 17 bookmarks · 2 replies (as of 2026-12-14) |
+| Original post | 71k views · 76 likes · 10 reposts · 26 bookmarks · 2 replies (as of 2026-12-15) |
 
 ## Output
 
