@@ -9,7 +9,7 @@ A stormy close-up of a woman in green fingerless gloves with a cigarette, motorc
 | Model | [Seedance 2.5](../README.md) |
 | Category | [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@i](https://x.com/i) |
-| Original post | 10k views · 28 likes · 2 reposts · 0 bookmarks · 3 replies (as of 2026-12-14) |
+| Original post | 48k views · 70 likes · 6 reposts · 0 bookmarks · 47 replies (as of 2026-12-15) |
 
 ## Output
 

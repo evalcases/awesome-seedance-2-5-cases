@@ -9,7 +9,7 @@ A heartwarming Pixar-inspired 3D animated short made with Seedance 2.5 about a l
 | Model | [Seedance 2.5](../README.md) |
 | Category | [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@abs_crea8or](https://x.com/abs_crea8or) |
-| Original post | 2.6k views · 55 likes · 6 reposts · 19 bookmarks · 22 replies (as of 2026-12-14) |
+| Original post | 2.9k views · 57 likes · 7 reposts · 22 bookmarks · 22 replies (as of 2026-12-15) |
 
 ## Prompt
 
