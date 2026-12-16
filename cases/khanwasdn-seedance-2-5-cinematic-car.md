@@ -9,7 +9,7 @@ KhanWasdn created a Seedance 2.5 cinematic short centered on a powerful car and 
 | Model | [Seedance 2.5](../README.md) |
 | Category | [video-ad-mv](https://www.evalcases.com/categories/video-ad-mv) |
 | Author | [@KhanWasdn](https://x.com/KhanWasdn) |
-| Original post | 2.5k views · 206 likes · 18 reposts · 13 bookmarks · 24 replies (as of 2026-12-15) |
+| Original post | 2.5k views · 205 likes · 18 reposts · 12 bookmarks · 24 replies (as of 2026-12-16) |
 
 ## Output
 
