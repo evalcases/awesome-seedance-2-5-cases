@@ -9,7 +9,7 @@ A cinematic live-action style story: a giant woman lies on a tropical beach whil
 | Model | [Seedance 2.5](../README.md) |
 | Category | [video-fantasy-scifi](https://www.evalcases.com/categories/video-fantasy-scifi) |
 | Author | [@devgetsit](https://x.com/devgetsit) |
-| Original post | 5k views · 51 likes · 4 reposts · 26 bookmarks · 7 replies (as of 2026-12-15) |
+| Original post | 12k views · 70 likes · 5 reposts · 39 bookmarks · 8 replies (as of 2026-12-16) |
 
 ## Output
 
