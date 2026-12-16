@@ -9,7 +9,7 @@ A 3D animated martial arts fight: karate fighters in white gis face Shaolin monk
 | Model | [Seedance 2.5](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@TechieBySA](https://x.com/TechieBySA) |
-| Original post | 3.1k views · 115 likes · 17 reposts · 37 bookmarks · 9 replies (as of 2026-12-15) |
+| Original post | 3.3k views · 116 likes · 17 reposts · 37 bookmarks · 9 replies (as of 2026-12-16) |
 
 ## Output
 

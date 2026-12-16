@@ -8,7 +8,7 @@ The best real-world Seedance 2.5 outputs people posted, picked by [EvalCases](ht
 **Released:** 2026-08-06  
 **On EvalCases:** https://www.evalcases.com/models/seedance-2-5
 
-## Cases (93)
+## Cases (94)
 
 <table>
 <tr>
@@ -80,7 +80,7 @@ The best real-world Seedance 2.5 outputs people posted, picked by [EvalCases](ht
 <tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/zunairasaeedai-seedance-2-5-dragon-life-ep14"><img src="assets/thumbs/zunairasaeedai-seedance-2-5-dragon-life-ep14.jpg" width="200" alt="Seedance 2.5: Dragon Life Episode 14, Ice Dragon and Bubble Magic"></a><br><a href="cases/zunairasaeedai-seedance-2-5-dragon-life-ep14.md">Seedance 2.5: Dragon Life Episode 14, Ice Dragon and Bubble Magic</a> · 👍 131</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/xaroon-x-seedance-2-5-supernatural-battle"><img src="assets/thumbs/xaroon-x-seedance-2-5-supernatural-battle.jpg" width="200" alt="Seedance 2.5 Supernatural Red-Energy Battle"></a><br><a href="cases/xaroon-x-seedance-2-5-supernatural-battle.md">Seedance 2.5 Supernatural Red-Energy Battle</a> · 👍 168</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/karate-vs-shaolin-martial-arts-fight"><img src="assets/thumbs/karate-vs-shaolin-martial-arts-fight.jpg" width="200" alt="Karate versus Shaolin martial arts fight in a temple courtyard"></a><br><a href="cases/karate-vs-shaolin-martial-arts-fight.md">Karate versus Shaolin martial arts fight in a temple courtyard</a> · 👍 115</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/karate-vs-shaolin-martial-arts-fight"><img src="assets/thumbs/karate-vs-shaolin-martial-arts-fight.jpg" width="200" alt="Karate versus Shaolin martial arts fight in a temple courtyard"></a><br><a href="cases/karate-vs-shaolin-martial-arts-fight.md">Karate versus Shaolin martial arts fight in a temple courtyard</a> · 👍 116</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/navy-seal-vs-aztec-warriors-fight"><img src="assets/thumbs/navy-seal-vs-aztec-warriors-fight.jpg" width="200" alt="Navy SEAL vs Aztec Warriors Fight by a Pool"></a><br><a href="cases/navy-seal-vs-aztec-warriors-fight.md">Navy SEAL vs Aztec Warriors Fight by a Pool</a> · 👍 88</td>
 </tr>
 <tr>
@@ -151,6 +151,7 @@ The best real-world Seedance 2.5 outputs people posted, picked by [EvalCases](ht
 </tr>
 <tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/christmas-ski-lift-chase-seedance-2-5"><img src="assets/thumbs/christmas-ski-lift-chase-seedance-2-5.jpg" width="200" alt="Christmas Ski Lift Chase"></a><br><a href="cases/christmas-ski-lift-chase-seedance-2-5.md">Christmas Ski Lift Chase</a> · 👍 56</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/girlfriend-bedroom-door-race-comedy-animation"><img src="assets/thumbs/girlfriend-bedroom-door-race-comedy-animation.jpg" width="200" alt="3D animated comedy of a gamer nailing planks over the bedroom door"></a><br><a href="cases/girlfriend-bedroom-door-race-comedy-animation.md">3D animated comedy of a gamer nailing planks over the bedroom door</a> · 👍 25</td>
 </tr>
 </table>
 
