@@ -9,7 +9,7 @@ A photoreal kitchen comedy: she chops carrots at the counter; he is partially vi
 | Model | [Seedance 2.5](../README.md) |
 | Category | [video-daily-comedy](https://www.evalcases.com/categories/video-daily-comedy) |
 | Author | [@i](https://x.com/i) |
-| Original post | 34k views · 79 likes · 5 reposts · 33 bookmarks · 10 replies (as of 2026-12-16) |
+| Original post | 37k views · 101 likes · 7 reposts · 45 bookmarks · 10 replies (as of 2026-12-17) |
 
 ## Output
 
