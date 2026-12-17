@@ -9,7 +9,7 @@ luche_whitewing shares 3時の美女, generated with Seedance 2.5 on CapCut, lin
 | Model | [Seedance 2.5](../README.md) |
 | Category | [video-ad-mv](https://www.evalcases.com/categories/video-ad-mv) |
 | Author | [@luche_whitewing](https://x.com/luche_whitewing) |
-| Original post | 2.3k views · 55 likes · 8 reposts · 10 bookmarks · 1 replies (as of 2026-12-16) |
+| Original post | 2.3k views · 55 likes · 8 reposts · 10 bookmarks · 1 replies (as of 2026-12-17) |
 
 ## Output
 
