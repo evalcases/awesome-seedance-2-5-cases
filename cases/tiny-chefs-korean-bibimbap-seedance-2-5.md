@@ -9,7 +9,7 @@ Tiny chefs turn fresh ingredients into a bowl of Korean bibimbap, from sizzling 
 | Model | [Seedance 2.5](../README.md) |
 | Category | [video-daily-comedy](https://www.evalcases.com/categories/video-daily-comedy) |
 | Author | [@olivajaneAI](https://x.com/olivajaneAI) |
-| Original post | 322 views · 68 likes · 3 reposts · 0 bookmarks · 28 replies (as of 2026-12-16) |
+| Original post | 368 views · 69 likes · 4 reposts · 0 bookmarks · 28 replies (as of 2026-12-17) |
 
 ## Output
 

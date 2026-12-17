@@ -9,7 +9,7 @@ AIwithNatalia used Seedance 2.5 to make a 30-second live-action-style dark fanta
 | Model | [Seedance 2.5](../README.md) |
 | Category | [video-fantasy-scifi](https://www.evalcases.com/categories/video-fantasy-scifi) |
 | Author | [@AIwithNatalia](https://x.com/AIwithNatalia) |
-| Original post | 6.2k views · 132 likes · 1 reposts · 3 bookmarks · 47 replies (as of 2026-12-16) |
+| Original post | 6.2k views · 130 likes · 1 reposts · 3 bookmarks · 47 replies (as of 2026-12-17) |
 
 ## Prompt
 
