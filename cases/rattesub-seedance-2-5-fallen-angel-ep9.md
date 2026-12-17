@@ -9,7 +9,7 @@ Ratte's ninth episode, with video credited to Seedance 2.5, follows a nameless d
 | Model | [Seedance 2.5](../README.md) |
 | Category | [video-fantasy-scifi](https://www.evalcases.com/categories/video-fantasy-scifi) |
 | Author | [@RatteSub](https://x.com/RatteSub) |
-| Original post | 124k views · 1.2k likes · 200 reposts · 19 bookmarks · 36 replies (as of 2026-12-16) |
+| Original post | 124k views · 1.2k likes · 202 reposts · 18 bookmarks · 36 replies (as of 2026-12-17) |
 
 ## Output
 

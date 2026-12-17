@@ -9,7 +9,7 @@ A "what if" fight video of a Navy SEAL facing Aztec warriors beside a backyard p
 | Model | [Seedance 2.5](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@TechieBySA](https://x.com/TechieBySA) |
-| Original post | 21k views · 88 likes · 10 reposts · 50 bookmarks · 5 replies (as of 2026-12-16) |
+| Original post | 250k views · 598 likes · 52 reposts · 302 bookmarks · 48 replies (as of 2026-12-17) |
 
 ## Output
 
