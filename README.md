@@ -85,9 +85,9 @@ The best real-world Seedance 2.5 outputs people posted, picked by [EvalCases](ht
 </tr>
 <tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/wrong-store-to-rob-action-comedy"><img src="assets/thumbs/wrong-store-to-rob-action-comedy.jpg" width="200" alt="Convenience-store robbery flipped by the cashier"></a><br><a href="cases/wrong-store-to-rob-action-comedy.md">Convenience-store robbery flipped by the cashier</a> · 👍 164</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/karate-vs-shaolin-martial-arts-fight"><img src="assets/thumbs/karate-vs-shaolin-martial-arts-fight.jpg" width="200" alt="Karate versus Shaolin martial arts fight in a temple courtyard"></a><br><a href="cases/karate-vs-shaolin-martial-arts-fight.md">Karate versus Shaolin martial arts fight in a temple courtyard</a> · 👍 120</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/diplomeme-seedance-2-5-car-commercial"><img src="assets/thumbs/diplomeme-seedance-2-5-car-commercial.jpg" width="200" alt="Seedance 2.5: High-End Car Commercial"></a><br><a href="cases/diplomeme-seedance-2-5-car-commercial.md">Seedance 2.5: High-End Car Commercial</a> · 👍 179</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/zunairasaeedai-seedance-2-5-dragon-life-ep14"><img src="assets/thumbs/zunairasaeedai-seedance-2-5-dragon-life-ep14.jpg" width="200" alt="Seedance 2.5: Dragon Life Episode 14, Ice Dragon and Bubble Magic"></a><br><a href="cases/zunairasaeedai-seedance-2-5-dragon-life-ep14.md">Seedance 2.5: Dragon Life Episode 14, Ice Dragon and Bubble Magic</a> · 👍 130</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/karate-vs-shaolin-martial-arts-fight"><img src="assets/thumbs/karate-vs-shaolin-martial-arts-fight.jpg" width="200" alt="Karate versus Shaolin martial arts fight in a temple courtyard"></a><br><a href="cases/karate-vs-shaolin-martial-arts-fight.md">Karate versus Shaolin martial arts fight in a temple courtyard</a> · 👍 118</td>
 </tr>
 <tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/kitchen-wife-annoyed-until-he-stops"><img src="assets/thumbs/kitchen-wife-annoyed-until-he-stops.jpg" width="200" alt="Wife chopping carrots while he stands behind her"></a><br><a href="cases/kitchen-wife-annoyed-until-he-stops.md">Wife chopping carrots while he stands behind her</a> · 👍 101</td>
@@ -163,7 +163,7 @@ The best real-world Seedance 2.5 outputs people posted, picked by [EvalCases](ht
 </tr>
 <tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/christmas-ski-lift-chase-seedance-2-5"><img src="assets/thumbs/christmas-ski-lift-chase-seedance-2-5.jpg" width="200" alt="Christmas Ski Lift Chase"></a><br><a href="cases/christmas-ski-lift-chase-seedance-2-5.md">Christmas Ski Lift Chase</a> · 👍 57</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/girlfriend-bedroom-door-race-comedy-animation"><img src="assets/thumbs/girlfriend-bedroom-door-race-comedy-animation.jpg" width="200" alt="3D animated comedy of a gamer nailing planks over the bedroom door"></a><br><a href="cases/girlfriend-bedroom-door-race-comedy-animation.md">3D animated comedy of a gamer nailing planks over the bedroom door</a> · 👍 26</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/girlfriend-bedroom-door-race-comedy-animation"><img src="assets/thumbs/girlfriend-bedroom-door-race-comedy-animation.jpg" width="200" alt="3D animated comedy of a gamer nailing planks over the bedroom door"></a><br><a href="cases/girlfriend-bedroom-door-race-comedy-animation.md">3D animated comedy of a gamer nailing planks over the bedroom door</a> · 👍 29</td>
 </tr>
 </table>
 
