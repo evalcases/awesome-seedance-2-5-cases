@@ -9,7 +9,7 @@ A realistic transformation video credited to Seedance 2.5: a woman in a hospital
 | Model | [Seedance 2.5](../README.md) |
 | Category | [video-fantasy-scifi](https://www.evalcases.com/categories/video-fantasy-scifi) |
 | Author | [@Naiknelofar788](https://x.com/Naiknelofar788) |
-| Original post | 4.7k views · 59 likes · 4 reposts · 24 bookmarks · 13 replies (as of 2026-12-17) |
+| Original post | 27k views · 293 likes · 21 reposts · 111 bookmarks · 32 replies (as of 2026-12-18) |
 
 ## Output
 

@@ -9,7 +9,7 @@ A day-in-Rome vlog following a woman from waking in an old apartment to a flower
 | Model | [Seedance 2.5](../README.md) |
 | Category | [video-daily-comedy](https://www.evalcases.com/categories/video-daily-comedy) |
 | Author | [@codewithhajra](https://x.com/codewithhajra) |
-| Original post | 16k views · 202 likes · 7 reposts · 4 bookmarks · 40 replies (as of 2026-12-17) |
+| Original post | 23k views · 203 likes · 7 reposts · 4 bookmarks · 40 replies (as of 2026-12-18) |
 
 ## Prompt
 
