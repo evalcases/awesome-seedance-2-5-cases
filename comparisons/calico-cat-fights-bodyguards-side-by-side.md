@@ -9,7 +9,7 @@ Same prompt, two 10-second 1080p clips: a calico cat takes down five hotel bodyg
 | Models | [MAGI-2](https://github.com/evalcases/awesome-magi-2-cases) vs [Seedance 2.5](../README.md) |
 | Category | [Comparisons](https://www.evalcases.com/categories/comparison), [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@i](https://x.com/i) |
-| Original post | 71k views · 195 likes · 9 reposts · 63 bookmarks · 43 replies (as of 2026-12-17) |
+| Original post | 72k views · 195 likes · 9 reposts · 63 bookmarks · 43 replies (as of 2026-12-18) |
 
 ## Side-by-side output
 
