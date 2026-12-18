@@ -9,7 +9,7 @@ A 17-minute seamless experience created as background visuals for a conference, 
 | Model | [Seedance 2.5](../README.md) |
 | Category | [video-scenery](https://www.evalcases.com/categories/video-scenery) |
 | Author | [@DavidAriew](https://x.com/DavidAriew) |
-| Original post | 2.7k views · 65 likes · 4 reposts · 32 bookmarks · 15 replies (as of 2026-12-18) |
+| Original post | 6.9k views · 155 likes · 5 reposts · 75 bookmarks · 29 replies (as of 2026-12-18) |
 
 ## Output
 
