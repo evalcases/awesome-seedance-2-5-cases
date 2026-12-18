@@ -9,7 +9,7 @@ A fantasy scene of a sorceress in a flowing white dress among misty ruins: she h
 | Model | [Seedance 2.5](../README.md) |
 | Category | [video-fantasy-scifi](https://www.evalcases.com/categories/video-fantasy-scifi) |
 | Author | [@XNXX_EN](https://x.com/XNXX_EN) |
-| Original post | 15k views · 252 likes · 5 reposts · 7 bookmarks · 189 replies (as of 2026-12-17) |
+| Original post | 16k views · 252 likes · 5 reposts · 7 bookmarks · 190 replies (as of 2026-12-18) |
 
 ## Prompt
 
