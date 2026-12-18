@@ -9,7 +9,7 @@ JSFILMZ compared HappyWan and Seedance 2.5 at 45 seconds each. The stacked video
 | Models | [HappyWan](https://github.com/evalcases/awesome-happywan-cases) vs [Seedance 2.5](../README.md) |
 | Category | [Comparisons](https://www.evalcases.com/categories/comparison), [video-other](https://www.evalcases.com/categories/video-other) |
 | Author | [@JSFILMZ0412](https://x.com/JSFILMZ0412) |
-| Original post | 29k views · 155 likes · 10 reposts · 75 bookmarks · 46 replies (as of 2026-12-17) |
+| Original post | 29k views · 155 likes · 10 reposts · 75 bookmarks · 46 replies (as of 2026-12-18) |
 
 ## Side-by-side output
 
