@@ -8,7 +8,7 @@ The best real-world Seedance 2.5 outputs people posted, picked by [EvalCases](ht
 **Released:** 2026-08-06  
 **On EvalCases:** https://www.evalcases.com/models/seedance-2-5
 
-## Cases (103)
+## Cases (104)
 
 <table>
 <tr>
@@ -164,6 +164,7 @@ The best real-world Seedance 2.5 outputs people posted, picked by [EvalCases](ht
 <tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/aiwithsynthia-seedance-2-5-little-penguin-journey"><img src="assets/thumbs/aiwithsynthia-seedance-2-5-little-penguin-journey.jpg" width="200" alt="Seedance 2.5: The Little Penguin's Journey"></a><br><a href="cases/aiwithsynthia-seedance-2-5-little-penguin-journey.md">Seedance 2.5: The Little Penguin's Journey</a> · 👍 53</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/christmas-ski-lift-chase-seedance-2-5"><img src="assets/thumbs/christmas-ski-lift-chase-seedance-2-5.jpg" width="200" alt="Christmas Ski Lift Chase"></a><br><a href="cases/christmas-ski-lift-chase-seedance-2-5.md">Christmas Ski Lift Chase</a> · 👍 57</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/superman-vs-homelander-fight-extended-seedance-2-5"><img src="assets/thumbs/superman-vs-homelander-fight-extended-seedance-2-5.jpg" width="200" alt="Superman vs Homelander Fight, Extended Version"></a><br><a href="cases/superman-vs-homelander-fight-extended-seedance-2-5.md">Superman vs Homelander Fight, Extended Version</a> · 👍 44</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/girlfriend-bedroom-door-race-comedy-animation"><img src="assets/thumbs/girlfriend-bedroom-door-race-comedy-animation.jpg" width="200" alt="3D animated comedy of a gamer nailing planks over the bedroom door"></a><br><a href="cases/girlfriend-bedroom-door-race-comedy-animation.md">3D animated comedy of a gamer nailing planks over the bedroom door</a> · 👍 29</td>
 </tr>
 </table>
