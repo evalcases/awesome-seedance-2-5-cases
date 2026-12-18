@@ -9,7 +9,7 @@ A filmmaker's short film closing out the year, with cinematic scenes of children
 | Model | [Seedance 2.5](../README.md) |
 | Category | [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@Wytsekoetse](https://x.com/Wytsekoetse) |
-| Original post | 89k views · 372 likes · 31 reposts · 163 bookmarks · 46 replies (as of 2026-12-17) |
+| Original post | 161k views · 1.3k likes · 158 reposts · 1k bookmarks · 225 replies (as of 2026-12-18) |
 
 ## Output
 
