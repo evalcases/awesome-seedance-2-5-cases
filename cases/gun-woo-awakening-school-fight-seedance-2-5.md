@@ -9,7 +9,7 @@ A 30-second cinematic martial-arts scene made with Seedance 2.5: in a dark Korea
 | Model | [Seedance 2.5](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@doctorwasif](https://x.com/doctorwasif) |
-| Original post | 3.2k views · 101 likes · 3 reposts · 2 bookmarks · 6 replies (as of 2026-12-18) |
+| Original post | 3.8k views · 138 likes · 3 reposts · 7 bookmarks · 16 replies (as of 2026-12-19) |
 
 ## Prompt
 
