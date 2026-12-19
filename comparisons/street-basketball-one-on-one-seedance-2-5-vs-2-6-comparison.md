@@ -9,7 +9,7 @@ A side-by-side comparison of a street basketball one-on-one on an outdoor court,
 | Models | [Seedance 2.5](../README.md) vs [Seedance 2.6](https://github.com/evalcases/awesome-seedance-2-6-cases) |
 | Category | [Comparisons](https://www.evalcases.com/categories/comparison), [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@WolfRiccardo](https://x.com/WolfRiccardo) |
-| Original post | 16k views · 79 likes · 6 reposts · 35 bookmarks · 12 replies (as of 2026-12-18) |
+| Original post | 18k views · 82 likes · 6 reposts · 35 bookmarks · 12 replies (as of 2026-12-19) |
 
 ## Side-by-side output
 

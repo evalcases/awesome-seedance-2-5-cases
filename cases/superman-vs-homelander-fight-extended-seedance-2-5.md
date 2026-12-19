@@ -9,7 +9,7 @@ An extended fight scene between Superman and Homelander in a ruined city, made w
 | Model | [Seedance 2.5](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@Eshika43](https://x.com/Eshika43) |
-| Original post | 5.9k views · 44 likes · 9 reposts · 9 bookmarks · 9 replies (as of 2026-12-18) |
+| Original post | 66k views · 440 likes · 55 reposts · 129 bookmarks · 29 replies (as of 2026-12-19) |
 
 ## Output
 
