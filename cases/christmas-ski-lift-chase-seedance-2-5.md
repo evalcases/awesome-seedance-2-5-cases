@@ -9,7 +9,7 @@ A woman fleeing a chase grabs a moving ski lift, slides off a snowy rooftop, and
 | Model | [Seedance 2.5](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@Hassanlaurent](https://x.com/Hassanlaurent) |
-| Original post | 4.4k views · 57 likes · 1 reposts · 3 bookmarks · 4 replies (as of 2026-12-18) |
+| Original post | 4.4k views · 57 likes · 1 reposts · 3 bookmarks · 4 replies (as of 2026-12-19) |
 
 ## Prompt
 
