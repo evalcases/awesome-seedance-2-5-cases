@@ -9,7 +9,7 @@ The author's second anime movie, created with GPT-6.3 Astra and Seedance 2.5 via
 | Model | [Seedance 2.5](../README.md) |
 | Category | [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@DeryaTR_](https://x.com/DeryaTR_) |
-| Original post | 11k views · 201 likes · 12 reposts · 46 bookmarks · 14 replies (as of 2026-12-18) |
+| Original post | 11k views · 202 likes · 12 reposts · 47 bookmarks · 14 replies (as of 2026-12-19) |
 
 ## Output
 
