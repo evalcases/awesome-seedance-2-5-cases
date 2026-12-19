@@ -9,7 +9,7 @@ Dustfinger2077 shares a Seedance 2.5 short titled Ruby & The Eight-legged Mischi
 | Model | [Seedance 2.5](../README.md) |
 | Category | [video-fantasy-scifi](https://www.evalcases.com/categories/video-fantasy-scifi) |
 | Author | [@Dustfinger2077](https://x.com/Dustfinger2077) |
-| Original post | 52k views · 910 likes · 68 reposts · 157 bookmarks · 31 replies (as of 2026-12-19) |
+| Original post | 52k views · 916 likes · 68 reposts · 155 bookmarks · 31 replies (as of 2026-12-19) |
 
 ## Output
 

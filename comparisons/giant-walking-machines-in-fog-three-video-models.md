@@ -9,7 +9,7 @@ Three side-by-side cuts of the same prompt: giant dome-shaped walking machines s
 | Models | [Seedance 2.5](../README.md) vs [HappyWan](https://github.com/evalcases/awesome-happywan-cases) vs [Kling 4.5 Preview](https://github.com/evalcases/awesome-kling-4-5-preview-cases) |
 | Category | [Comparisons](https://www.evalcases.com/categories/comparison), [video-fantasy-scifi](https://www.evalcases.com/categories/video-fantasy-scifi) |
 | Author | [@VeniceAI](https://x.com/VeniceAI) |
-| Original post | 17k views · 183 likes · 6 reposts · 36 bookmarks · 24 replies (as of 2026-12-19) |
+| Original post | 17k views · 182 likes · 6 reposts · 36 bookmarks · 24 replies (as of 2026-12-19) |
 
 ## Side-by-side output
 
