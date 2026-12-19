@@ -9,7 +9,7 @@ A Seedance 2.5 photoreal action-comedy short where a cashier turns the tables on
 | Model | [Seedance 2.5](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@sophiaparkerr_](https://x.com/sophiaparkerr_) |
-| Original post | 46k views · 162 likes · 8 reposts · 20 bookmarks · 48 replies (as of 2026-12-18) |
+| Original post | 46k views · 162 likes · 8 reposts · 21 bookmarks · 48 replies (as of 2026-12-19) |
 
 ## Prompt
 

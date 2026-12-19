@@ -9,7 +9,7 @@ A Seedance 2.5 short that feels like a rediscovered 1950s fairy-tale cartoon in 
 | Model | [Seedance 2.5](../README.md) |
 | Category | [video-fantasy-scifi](https://www.evalcases.com/categories/video-fantasy-scifi) |
 | Author | [@i](https://x.com/i) |
-| Original post | 85k views · 1.7k likes · 177 reposts · 695 bookmarks · 48 replies (as of 2026-12-18) |
+| Original post | 87k views · 1.7k likes · 182 reposts · 706 bookmarks · 49 replies (as of 2026-12-19) |
 
 ## Output
 
