@@ -9,7 +9,7 @@ aiwithleo1 shares a Seedance 2.5 scene of two people beside a car on a desert ro
 | Model | [Seedance 2.5](../README.md) |
 | Category | [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@aiwithleo1](https://x.com/aiwithleo1) |
-| Original post | 1.9k views · 161 likes · 23 reposts · 107 bookmarks · 22 replies (as of 2026-12-19) |
+| Original post | 1.9k views · 160 likes · 23 reposts · 106 bookmarks · 22 replies (as of 2026-12-20) |
 
 ## Output
 
