@@ -9,7 +9,7 @@ MissDelulu9 created a Seedance 2.5 cinematic gym vlog from a long prompt that as
 | Model | [Seedance 2.5](../README.md) |
 | Category | [video-daily-comedy](https://www.evalcases.com/categories/video-daily-comedy) |
 | Author | [@MissDelulu9](https://x.com/MissDelulu9) |
-| Original post | 113k views · 1.1k likes · 66 reposts · 725 bookmarks · 81 replies (as of 2026-12-19) |
+| Original post | 114k views · 1.1k likes · 67 reposts · 726 bookmarks · 81 replies (as of 2026-12-20) |
 
 ## Prompt
 

@@ -9,7 +9,7 @@ Alexx__ai posted a Seedance 2.5 video crossing GTA San Andreas with Vice City.
 | Model | [Seedance 2.5](../README.md) |
 | Category | [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@Alexx__ai](https://x.com/Alexx__ai) |
-| Original post | 2.7k views · 220 likes · 81 reposts · 157 bookmarks · 18 replies (as of 2026-12-19) |
+| Original post | 2.7k views · 219 likes · 80 reposts · 156 bookmarks · 18 replies (as of 2026-12-20) |
 
 ## Output
 

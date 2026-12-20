@@ -9,7 +9,7 @@ AiWithTariq created a Seedance 2.5 short in ElevenLabs Creative in which a muddy
 | Model | [Seedance 2.5](../README.md) |
 | Category | [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@AiWithTariq](https://x.com/AiWithTariq) |
-| Original post | 117k views · 309 likes · 26 reposts · 124 bookmarks · 31 replies (as of 2026-12-19) |
+| Original post | 117k views · 307 likes · 26 reposts · 124 bookmarks · 31 replies (as of 2026-12-20) |
 
 ## Output
 
