@@ -9,7 +9,7 @@ dopamin_wxy posts an emotional Seedance 2.5 Draft Mode short about a mother’s 
 | Model | [Seedance 2.5](../README.md) |
 | Category | [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@dopamin_wxy](https://x.com/dopamin_wxy) |
-| Original post | 58k views · 153 likes · 14 reposts · 64 bookmarks · 7 replies (as of 2026-12-19) |
+| Original post | 58k views · 153 likes · 14 reposts · 63 bookmarks · 7 replies (as of 2026-12-20) |
 
 ## Output
 
