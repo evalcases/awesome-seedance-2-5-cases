@@ -9,7 +9,7 @@ A cinematic short film set in a bar: her beer is spiked, and the men who did it 
 | Model | [Seedance 2.5](../README.md) |
 | Category | [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@AiwithNomi](https://x.com/AiwithNomi) |
-| Original post | 11k views · 148 likes · 24 reposts · 104 bookmarks · 9 replies (as of 2026-12-20) |
+| Original post | 11k views · 148 likes · 24 reposts · 103 bookmarks · 9 replies (as of 2026-12-21) |
 
 ## Output
 
