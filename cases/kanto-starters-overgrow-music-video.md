@@ -9,7 +9,7 @@ An anime music video called OVERGROW featuring human versions of the Kanto start
 | Model | [Seedance 2.5](../README.md) |
 | Category | [video-ad-mv](https://www.evalcases.com/categories/video-ad-mv) |
 | Author | [@Riny1212AI](https://x.com/Riny1212AI) |
-| Original post | 8.9k views · 170 likes · 15 reposts · 25 bookmarks · 5 replies (as of 2026-12-20) |
+| Original post | 9k views · 170 likes · 15 reposts · 25 bookmarks · 5 replies (as of 2026-12-21) |
 
 ## Output
 
