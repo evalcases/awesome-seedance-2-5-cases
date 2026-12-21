@@ -9,7 +9,7 @@ A photorealistic 30-second vertical street fight on an outdoor basketball court:
 | Model | [Seedance 2.5](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@Zyvex_0x](https://x.com/Zyvex_0x) |
-| Original post | 19k views · 94 likes · 7 reposts · 19 bookmarks · 3 replies (as of 2026-12-20) |
+| Original post | 20k views · 97 likes · 7 reposts · 19 bookmarks · 3 replies (as of 2026-12-21) |
 
 ## Prompt
 
