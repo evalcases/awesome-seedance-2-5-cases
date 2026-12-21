@@ -9,7 +9,7 @@ sophiaparkerr_ used Seedance 2.5 to make a short in the style of a 2003 romantic
 | Model | [Seedance 2.5](../README.md) |
 | Category | [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@sophiaparkerr_](https://x.com/sophiaparkerr_) |
-| Original post | 32k views · 144 likes · 4 reposts · 4 bookmarks · 58 replies (as of 2026-12-20) |
+| Original post | 32k views · 141 likes · 4 reposts · 4 bookmarks · 58 replies (as of 2026-12-21) |
 
 ## Output
 
