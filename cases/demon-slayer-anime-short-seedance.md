@@ -9,7 +9,7 @@ An anime short about a demon slayer, generated with Seedance 2.5 through fal, wi
 | Model | [Seedance 2.5](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@DeryaTR_](https://x.com/DeryaTR_) |
-| Original post | 11k views · 173 likes · 2 reposts · 26 bookmarks · 14 replies (as of 2026-12-22) |
+| Original post | 11k views · 172 likes · 2 reposts · 26 bookmarks · 14 replies (as of 2026-12-23) |
 
 ## Output
 
