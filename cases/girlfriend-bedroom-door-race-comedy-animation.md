@@ -9,7 +9,7 @@ A stylized 3D animated comedy in one continuous take: a bearded man in a green s
 | Model | [Seedance 2.5](../README.md) |
 | Category | [video-daily-comedy](https://www.evalcases.com/categories/video-daily-comedy) |
 | Author | [@Mavern_0x](https://x.com/Mavern_0x) |
-| Original post | 25k views · 38 likes · 3 reposts · 26 bookmarks · 6 replies (as of 2026-12-23) |
+| Original post | 26k views · 38 likes · 3 reposts · 25 bookmarks · 6 replies (as of 2026-12-24) |
 
 ## Prompt
 
