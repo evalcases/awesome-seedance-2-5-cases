@@ -9,7 +9,7 @@ A music video for the love story "The Man Who Carried A Door": a man carries a d
 | Model | [Seedance 2.5](../README.md) |
 | Category | [video-ad-mv](https://www.evalcases.com/categories/video-ad-mv) |
 | Author | [@kellyeld](https://x.com/kellyeld) |
-| Original post | 9.6k views · 501 likes · 127 reposts · 93 bookmarks · 63 replies (as of 2026-12-23) |
+| Original post | 9.8k views · 504 likes · 128 reposts · 95 bookmarks · 65 replies (as of 2026-12-24) |
 
 ## Output
 
