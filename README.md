@@ -61,8 +61,8 @@ The best real-world Seedance 2.5 outputs people posted, picked by [EvalCases](ht
 </tr>
 <tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/abxxai-seedance-2-5-vox-documentary"><img src="assets/thumbs/abxxai-seedance-2-5-vox-documentary.jpg" width="200" alt="Seedance 2.5 Vox-Style Documentary"></a><br><a href="cases/abxxai-seedance-2-5-vox-documentary.md">Seedance 2.5 Vox-Style Documentary</a> · 👍 211</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/draconia-christmas-gift-exchange-seedance-2-5"><img src="assets/thumbs/draconia-christmas-gift-exchange-seedance-2-5.jpg" width="200" alt="Draconia Christmas Gift Exchange by the Fireplace"></a><br><a href="cases/draconia-christmas-gift-exchange-seedance-2-5.md">Draconia Christmas Gift Exchange by the Fireplace</a> · 👍 381</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/seedance-2-5-spartan-vs-samurai"><img src="assets/thumbs/seedance-2-5-spartan-vs-samurai.jpg" width="200" alt="Seedance 2.5 短片：Spartan vs Samurai"></a><br><a href="cases/seedance-2-5-spartan-vs-samurai.md">Seedance 2.5 短片：Spartan vs Samurai</a> · 👍 290</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/draconia-christmas-gift-exchange-seedance-2-5"><img src="assets/thumbs/draconia-christmas-gift-exchange-seedance-2-5.jpg" width="200" alt="Draconia Christmas Gift Exchange by the Fireplace"></a><br><a href="cases/draconia-christmas-gift-exchange-seedance-2-5.md">Draconia Christmas Gift Exchange by the Fireplace</a> · 👍 368</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/seedance-2-5-slippery-encounter"><img src="assets/thumbs/seedance-2-5-slippery-encounter.jpg" width="200" alt="Seedance 2.5 冰原骑兽短片"></a><br><a href="cases/seedance-2-5-slippery-encounter.md">Seedance 2.5 冰原骑兽短片</a> · 👍 370</td>
 </tr>
 <tr>
