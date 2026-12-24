@@ -9,7 +9,7 @@ A Seedance 2.5 horror-comedy short where a customer sits for a wash in a zombie 
 | Model | [Seedance 2.5](../README.md) |
 | Category | [video-fantasy-scifi](https://www.evalcases.com/categories/video-fantasy-scifi) |
 | Author | [@Adnan_Ai2](https://x.com/Adnan_Ai2) |
-| Original post | 1.2M views · 1.9k likes · 114 reposts · 775 bookmarks · 24 replies (as of 2026-12-23) |
+| Original post | 1.2M views · 1.9k likes · 115 reposts · 776 bookmarks · 25 replies (as of 2026-12-24) |
 
 ## Output
 
