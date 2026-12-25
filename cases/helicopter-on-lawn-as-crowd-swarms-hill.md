@@ -9,7 +9,7 @@ A photoreal backyard siege: a black helicopter on the grass, three people and a 
 | Model | [Seedance 2.5](../README.md) |
 | Category | [video-fantasy-scifi](https://www.evalcases.com/categories/video-fantasy-scifi) |
 | Author | [@i](https://x.com/i) |
-| Original post | 112k views · 137 likes · 14 reposts · 80 bookmarks · 6 replies (as of 2026-12-24) |
+| Original post | 112k views · 137 likes · 14 reposts · 79 bookmarks · 6 replies (as of 2026-12-25) |
 
 ## Output
 

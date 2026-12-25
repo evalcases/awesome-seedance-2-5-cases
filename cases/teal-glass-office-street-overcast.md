@@ -9,7 +9,7 @@ Street-level pass by a reflective teal glass office facade and traffic under a g
 | Model | [Seedance 2.5](../README.md) |
 | Category | [video-scenery](https://www.evalcases.com/categories/video-scenery) |
 | Author | [@i](https://x.com/i) |
-| Original post | 59k views · 836 likes · 110 reposts · 394 bookmarks · 21 replies (as of 2026-12-24) |
+| Original post | 59k views · 836 likes · 110 reposts · 394 bookmarks · 21 replies (as of 2026-12-25) |
 
 ## Output
 

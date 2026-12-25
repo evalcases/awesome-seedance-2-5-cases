@@ -9,7 +9,7 @@ A comedic Seedance 2.5 edit of Malfoy finding ways to find real love.
 | Model | [Seedance 2.5](../README.md) |
 | Category | [video-daily-comedy](https://www.evalcases.com/categories/video-daily-comedy) |
 | Author | [@YaseenK7212](https://x.com/YaseenK7212) |
-| Original post | 8.5k views · 441 likes · 82 reposts · 259 bookmarks · 10 replies (as of 2026-12-24) |
+| Original post | 8.5k views · 440 likes · 82 reposts · 258 bookmarks · 10 replies (as of 2026-12-25) |
 
 ## Output
 
