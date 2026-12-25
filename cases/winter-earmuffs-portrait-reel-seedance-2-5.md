@@ -9,7 +9,7 @@ A 41-second photorealistic portrait showcase video of a young woman wearing red 
 | Model | [Seedance 2.5](../README.md) |
 | Category | [video-other](https://www.evalcases.com/categories/video-other) |
 | Author | [@sophiawithai](https://x.com/sophiawithai) |
-| Original post | 175k views · 668 likes · 56 reposts · 214 bookmarks · 12 replies (as of 2026-12-24) |
+| Original post | 244k views · 893 likes · 78 reposts · 303 bookmarks · 12 replies (as of 2026-12-25) |
 
 ## Output
 
