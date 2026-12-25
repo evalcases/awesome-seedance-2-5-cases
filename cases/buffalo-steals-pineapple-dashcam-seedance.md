@@ -9,7 +9,7 @@ A 10-second dashcam-style clip: two trucks stop side by side, a cape buffalo lea
 | Model | [Seedance 2.5](../README.md) |
 | Category | [video-daily-comedy](https://www.evalcases.com/categories/video-daily-comedy) |
 | Author | [@KirSolo193083](https://x.com/KirSolo193083) |
-| Original post | 177k views · 75 likes · 1 reposts · 13 bookmarks · 20 replies (as of 2026-12-24) |
+| Original post | 177k views · 75 likes · 1 reposts · 13 bookmarks · 20 replies (as of 2026-12-25) |
 
 ## Output
 

@@ -9,7 +9,7 @@ An early side-by-side comparison using the same prompt, with Seedance 2.5 on the
 | Models | [Seedance 2.5](../README.md) vs [Seedance 2.6](https://github.com/evalcases/awesome-seedance-2-6-cases) |
 | Category | [Comparisons](https://www.evalcases.com/categories/comparison), [video-fantasy-scifi](https://www.evalcases.com/categories/video-fantasy-scifi) |
 | Author | [@kodavid](https://x.com/kodavid) |
-| Original post | 7.3k views · 32 likes · 6 reposts · 9 bookmarks · 6 replies (as of 2026-12-24) |
+| Original post | 7.3k views · 32 likes · 6 reposts · 9 bookmarks · 6 replies (as of 2026-12-25) |
 
 ## Side-by-side output
 
