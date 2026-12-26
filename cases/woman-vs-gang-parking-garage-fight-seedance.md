@@ -9,7 +9,7 @@ An action scene of one woman fighting an entire gang in a parking garage, with f
 | Model | [Seedance 2.5](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@Zoyavelle](https://x.com/Zoyavelle) |
-| Original post | 5.9k views · 139 likes · 24 reposts · 2 bookmarks · 10 replies (as of 2026-12-26) |
+| Original post | 8k views · 144 likes · 24 reposts · 2 bookmarks · 10 replies (as of 2026-12-26) |
 
 ## Output
 

@@ -9,7 +9,7 @@ A cinematic sequence of huge dark spacecraft above clouds and a city at dusk, wi
 | Model | [Seedance 2.5](../README.md) |
 | Category | [video-fantasy-scifi](https://www.evalcases.com/categories/video-fantasy-scifi) |
 | Author | [@xEmiliayy](https://x.com/xEmiliayy) |
-| Original post | 6.6k views · 286 likes · 65 reposts · 154 bookmarks · 5 replies (as of 2026-12-26) |
+| Original post | 6.6k views · 285 likes · 64 reposts · 154 bookmarks · 5 replies (as of 2026-12-26) |
 
 ## Output
 
