@@ -9,7 +9,7 @@ Part XXXIII of The Viking Saga: Sigrid covers Astrid's mouth and tells her not t
 | Model | [Seedance 2.5](../README.md) |
 | Category | [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@voyzai](https://x.com/voyzai) |
-| Original post | 5.4k views · 35 likes · 3 reposts · 18 bookmarks · 10 replies (as of 2026-12-25) |
+| Original post | 5.5k views · 35 likes · 3 reposts · 18 bookmarks · 10 replies (as of 2026-12-26) |
 
 ## Output
 
