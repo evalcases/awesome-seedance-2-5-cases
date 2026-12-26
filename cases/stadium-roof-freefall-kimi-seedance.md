@@ -9,7 +9,7 @@ A one-shot sequence of a person running across a stadium roof at night, jumping 
 | Model | [Seedance 2.5](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@tool_hopper](https://x.com/tool_hopper) |
-| Original post | 160k views · 28 likes · 3 reposts · 16 bookmarks · 6 replies (as of 2026-12-25) |
+| Original post | 239k views · 70 likes · 5 reposts · 33 bookmarks · 10 replies (as of 2026-12-26) |
 
 ## Output
 
