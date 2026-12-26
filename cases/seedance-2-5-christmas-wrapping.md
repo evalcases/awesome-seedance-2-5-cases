@@ -9,7 +9,7 @@ A Seedance 2.5 Christmas scene shows two characters in holiday sweaters, one wea
 | Model | [Seedance 2.5](../README.md) |
 | Category | [video-daily-comedy](https://www.evalcases.com/categories/video-daily-comedy) |
 | Author | [@LadyWasabee](https://x.com/LadyWasabee) |
-| Original post | 3.5k views · 349 likes · 58 reposts · 66 bookmarks · 19 replies (as of 2026-12-25) |
+| Original post | 3.8k views · 357 likes · 59 reposts · 67 bookmarks · 19 replies (as of 2026-12-26) |
 
 ## Output
 
