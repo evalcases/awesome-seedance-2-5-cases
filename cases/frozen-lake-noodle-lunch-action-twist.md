@@ -9,7 +9,7 @@ A group camps and eats noodles on a frozen lake until the scene suddenly turns i
 | Model | [Seedance 2.5](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@Waseem_890Ai](https://x.com/Waseem_890Ai) |
-| Original post | 307 views · 62 likes · 0 reposts · 2 bookmarks · 67 replies (as of 2026-12-25) |
+| Original post | 309 views · 62 likes · 0 reposts · 2 bookmarks · 67 replies (as of 2026-12-26) |
 
 ## Output
 

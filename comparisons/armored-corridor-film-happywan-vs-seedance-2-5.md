@@ -9,7 +9,7 @@ The same film shown side by side: HappyWan 4K Mode on the left and Seedance 2.5 
 | Models | [HappyWan](https://github.com/evalcases/awesome-happywan-cases) vs [Seedance 2.5](../README.md) |
 | Category | [Comparisons](https://www.evalcases.com/categories/comparison), [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@manishkumar_dev](https://x.com/manishkumar_dev) |
-| Original post | 53k views · 336 likes · 81 reposts · 42 bookmarks · 21 replies (as of 2026-12-25) |
+| Original post | 53k views · 334 likes · 81 reposts · 42 bookmarks · 21 replies (as of 2026-12-26) |
 
 ## Side-by-side output
 
