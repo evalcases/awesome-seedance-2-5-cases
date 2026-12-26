@@ -9,7 +9,7 @@ A 26-second Seedance short: a figure washes ashore, and the island wants to know
 | Model | [Seedance 2.5](../README.md) |
 | Category | [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@i](https://x.com/i) |
-| Original post | 72k views · 329 likes · 17 reposts · 150 bookmarks · 13 replies (as of 2026-12-25) |
+| Original post | 72k views · 332 likes · 17 reposts · 151 bookmarks · 13 replies (as of 2026-12-26) |
 
 ## Prompt
 
