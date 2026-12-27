@@ -9,7 +9,7 @@ Part 9 of the Breathe fight series, Steven Seagal vs Yuri Boyka, made with Seeda
 | Model | [Seedance 2.5](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@Yamigekii](https://x.com/Yamigekii) |
-| Original post | 25k views · 658 likes · 90 reposts · 245 bookmarks · 12 replies (as of 2026-12-26) |
+| Original post | 27k views · 728 likes · 98 reposts · 262 bookmarks · 12 replies (as of 2026-12-27) |
 
 ## Output
 
