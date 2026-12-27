@@ -9,7 +9,7 @@ A beach scene where a glowing green creature lies in the sand near a sleeping ma
 | Model | [Seedance 2.5](../README.md) |
 | Category | [video-daily-comedy](https://www.evalcases.com/categories/video-daily-comedy) |
 | Author | [@claire44](https://x.com/claire44) |
-| Original post | 57k views · 342 likes · 28 reposts · 169 bookmarks · 16 replies (as of 2026-12-26) |
+| Original post | 59k views · 359 likes · 27 reposts · 174 bookmarks · 16 replies (as of 2026-12-27) |
 
 ## Output
 
