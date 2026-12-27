@@ -9,7 +9,7 @@ A cinematic mall chase in which a calm heroine outplays a clumsy gang, ending on
 | Model | [Seedance 2.5](../README.md) |
 | Category | [video-daily-comedy](https://www.evalcases.com/categories/video-daily-comedy) |
 | Author | [@sophiawithai](https://x.com/sophiawithai) |
-| Original post | 16k views · 111 likes · 7 reposts · 41 bookmarks · 7 replies (as of 2026-12-26) |
+| Original post | 21k views · 126 likes · 11 reposts · 50 bookmarks · 7 replies (as of 2026-12-27) |
 
 ## Prompt
 
