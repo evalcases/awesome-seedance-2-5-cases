@@ -9,7 +9,7 @@ Anime clip titled Night Paws, showing a person resting on a couch with a black c
 | Model | [Seedance 2.5](../README.md) |
 | Category | [video-daily-comedy](https://www.evalcases.com/categories/video-daily-comedy) |
 | Author | [@24Kenva](https://x.com/24Kenva) |
-| Original post | 300k views · 4.6k likes · 635 reposts · 712 bookmarks · 12 replies (as of 2026-12-26) |
+| Original post | 326k views · 4.7k likes · 652 reposts · 739 bookmarks · 12 replies (as of 2026-12-27) |
 
 ## Output
 
