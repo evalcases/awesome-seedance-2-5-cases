@@ -9,7 +9,7 @@ Day 9 of 12 Days of Draconia Christmas: two white-haired figures exchange a wrap
 | Model | [Seedance 2.5](../README.md) |
 | Category | [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@LadyWasabee](https://x.com/LadyWasabee) |
-| Original post | 3.2k views · 387 likes · 62 reposts · 57 bookmarks · 24 replies (as of 2026-12-27) |
+| Original post | 3.2k views · 387 likes · 62 reposts · 57 bookmarks · 24 replies (as of 2026-12-28) |
 
 ## Output
 
