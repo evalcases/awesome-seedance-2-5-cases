@@ -9,7 +9,7 @@ A Seedance 2.5 test video of giant women towering over a city.
 | Model | [Seedance 2.5](../README.md) |
 | Category | [video-fantasy-scifi](https://www.evalcases.com/categories/video-fantasy-scifi) |
 | Author | [@1644lin](https://x.com/1644lin) |
-| Original post | 8.5k views · 158 likes · 10 reposts · 73 bookmarks · 0 replies (as of 2026-12-27) |
+| Original post | 9.8k views · 165 likes · 12 reposts · 73 bookmarks · 0 replies (as of 2026-12-28) |
 
 ## Output
 

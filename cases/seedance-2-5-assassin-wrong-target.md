@@ -9,7 +9,7 @@ Short action clip generated with Seedance 2.5 where an assassin picks the wrong 
 | Model | [Seedance 2.5](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@claire44](https://x.com/claire44) |
-| Original post | 4M views · 1.8k likes · 70 reposts · 830 bookmarks · 30 replies (as of 2026-12-27) |
+| Original post | 4.2M views · 1.9k likes · 72 reposts · 861 bookmarks · 32 replies (as of 2026-12-28) |
 
 ## Output
 
