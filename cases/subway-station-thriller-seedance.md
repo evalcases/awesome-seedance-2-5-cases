@@ -9,7 +9,7 @@ A photorealistic action scene shows a woman with a short black bob fighting men 
 | Model | [Seedance 2.5](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@SeeratFatima112](https://x.com/SeeratFatima112) |
-| Original post | 6.5k views · 44 likes · 1 reposts · 9 bookmarks · 14 replies (as of 2026-12-27) |
+| Original post | 6.5k views · 44 likes · 1 reposts · 9 bookmarks · 14 replies (as of 2026-12-28) |
 
 ## Prompt
 
