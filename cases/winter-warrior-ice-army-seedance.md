@@ -9,7 +9,7 @@ A winter warrior uses ice powers against soldiers on a wet city street.
 | Model | [Seedance 2.5](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@laviniavelle](https://x.com/laviniavelle) |
-| Original post | 14k views · 129 likes · 16 reposts · 6 bookmarks · 15 replies (as of 2026-12-27) |
+| Original post | 14k views · 129 likes · 17 reposts · 7 bookmarks · 15 replies (as of 2026-12-28) |
 
 ## Prompt
 
