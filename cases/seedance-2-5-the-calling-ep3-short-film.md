@@ -9,7 +9,7 @@ Cinematic live-action style short film episode set in a dark forest, generated w
 | Model | [Seedance 2.5](../README.md) |
 | Category | [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@NiphermeDave](https://x.com/NiphermeDave) |
-| Original post | 7.2k views · 212 likes · 106 reposts · 22 bookmarks · 104 replies (as of 2026-12-28) |
+| Original post | 11k views · 320 likes · 142 reposts · 31 bookmarks · 141 replies (as of 2026-12-29) |
 
 ## Output
 
