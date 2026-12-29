@@ -9,7 +9,7 @@ A realistic school-corridor scene shows Maya holding books while a group of unif
 | Model | [Seedance 2.5](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@Aiwithanum](https://x.com/Aiwithanum) |
-| Original post | 10k views · 116 likes · 4 reposts · 2 bookmarks · 5 replies (as of 2026-12-28) |
+| Original post | 10k views · 114 likes · 4 reposts · 2 bookmarks · 5 replies (as of 2026-12-29) |
 
 ## Prompt
 

@@ -9,7 +9,7 @@ A 1990s-style romcom scene shows a woman in a Halloween witch outfit walking int
 | Model | [Seedance 2.5](../README.md) |
 | Category | [video-daily-comedy](https://www.evalcases.com/categories/video-daily-comedy) |
 | Author | [@AIPulseNewsX](https://x.com/AIPulseNewsX) |
-| Original post | 79k views · 498 likes · 35 reposts · 172 bookmarks · 7 replies (as of 2026-12-28) |
+| Original post | 88k views · 598 likes · 40 reposts · 203 bookmarks · 8 replies (as of 2026-12-29) |
 
 ## Output
 

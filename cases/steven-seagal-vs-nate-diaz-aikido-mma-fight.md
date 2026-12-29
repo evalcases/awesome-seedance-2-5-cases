@@ -9,7 +9,7 @@ BREATHE PT.1, a fight video where old-school Aikido martial arts meets modern MM
 | Model | [Seedance 2.5](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@Yamigekii](https://x.com/Yamigekii) |
-| Original post | 153k views · 487 likes · 73 reposts · 168 bookmarks · 23 replies (as of 2026-12-28) |
+| Original post | 153k views · 487 likes · 73 reposts · 168 bookmarks · 23 replies (as of 2026-12-29) |
 
 ## Output
 

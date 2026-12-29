@@ -9,7 +9,7 @@ Episode 7 of a Korean soup-restaurant series shows the chairman arriving and a w
 | Model | [Seedance 2.5](../README.md) |
 | Category | [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@ramztd](https://x.com/ramztd) |
-| Original post | 54k views · 116 likes · 14 reposts · 43 bookmarks · 2 replies (as of 2026-12-28) |
+| Original post | 57k views · 125 likes · 14 reposts · 43 bookmarks · 2 replies (as of 2026-12-29) |
 
 ## Output
 
