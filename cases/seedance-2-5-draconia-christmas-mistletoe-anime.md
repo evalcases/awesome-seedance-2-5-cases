@@ -9,7 +9,7 @@ A 37-second anime-style holiday character story clip ('Day 11: Mistletoe') gener
 | Model | [Seedance 2.5](../README.md) |
 | Category | [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@LadyWasabee](https://x.com/LadyWasabee) |
-| Original post | 3.7k views · 367 likes · 71 reposts · 61 bookmarks · 21 replies (as of 2026-12-28) |
+| Original post | 3.8k views · 369 likes · 71 reposts · 61 bookmarks · 21 replies (as of 2026-12-29) |
 
 ## Output
 
