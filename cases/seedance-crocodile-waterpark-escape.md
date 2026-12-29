@@ -9,7 +9,7 @@ A woman is thrown into a waterpark pool filled with crocodiles and runs across f
 | Model | [Seedance 2.5](../README.md) |
 | Category | [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@claire44](https://x.com/claire44) |
-| Original post | 2.8k views · 98 likes · 40 reposts · 19 bookmarks · 39 replies (as of 2026-12-28) |
+| Original post | 3.1k views · 105 likes · 43 reposts · 21 bookmarks · 42 replies (as of 2026-12-29) |
 
 ## Output
 
