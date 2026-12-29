@@ -9,7 +9,7 @@ A short fight scene in a school cafeteria, made with Seedance 2.5. The quiet gir
 | Model | [Seedance 2.5](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@itsfiazhussain](https://x.com/itsfiazhussain) |
-| Original post | 15k views · 84 likes · 18 reposts · 16 bookmarks · 2 replies (as of 2026-12-28) |
+| Original post | 398k views · 3.2k likes · 197 reposts · 586 bookmarks · 33 replies (as of 2026-12-29) |
 
 ## Output
 
