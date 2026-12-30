@@ -9,7 +9,7 @@ A shopper swings on a rainbow rope above a supermarket aisle and a shopping cart
 | Model | [Seedance 2.5](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@AiwithBloodline](https://x.com/AiwithBloodline) |
-| Original post | 7.9k views · 60 likes · 6 reposts · 11 bookmarks · 31 replies (as of 2026-12-29) |
+| Original post | 8k views · 60 likes · 6 reposts · 11 bookmarks · 31 replies (as of 2026-12-30) |
 
 ## Output
 

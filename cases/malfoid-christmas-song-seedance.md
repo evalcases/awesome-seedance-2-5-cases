@@ -9,7 +9,7 @@ An anime Christmas scene shows two characters facing each other under mistletoe 
 | Model | [Seedance 2.5](../README.md) |
 | Category | [video-ad-mv](https://www.evalcases.com/categories/video-ad-mv) |
 | Author | [@LadyWasabee](https://x.com/LadyWasabee) |
-| Original post | 6.1k views · 496 likes · 108 reposts · 103 bookmarks · 51 replies (as of 2026-12-29) |
+| Original post | 6.2k views · 497 likes · 108 reposts · 104 bookmarks · 51 replies (as of 2026-12-30) |
 
 ## Output
 
