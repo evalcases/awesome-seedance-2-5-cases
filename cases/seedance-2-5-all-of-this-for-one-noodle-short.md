@@ -9,7 +9,7 @@ Stylized 3D animated kitchen comedy short titled 'All of this... for one noodle'
 | Model | [Seedance 2.5](../README.md) |
 | Category | [video-daily-comedy](https://www.evalcases.com/categories/video-daily-comedy) |
 | Author | [@Dyyaiworker](https://x.com/Dyyaiworker) |
-| Original post | 66k views · 2.5k likes · 350 reposts · 960 bookmarks · 20 replies (as of 2026-12-29) |
+| Original post | 84k views · 2.8k likes · 379 reposts · 1.1k bookmarks · 24 replies (as of 2026-12-30) |
 
 ## Output
 
