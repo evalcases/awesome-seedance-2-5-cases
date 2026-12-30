@@ -9,7 +9,7 @@ A cinematic action comedy generated with Seedance 2.5: a woman eating noodles fi
 | Model | [Seedance 2.5](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@sophiawithai](https://x.com/sophiawithai) |
-| Original post | 36k views · 123 likes · 11 reposts · 37 bookmarks · 6 replies (as of 2026-12-29) |
+| Original post | 50k views · 172 likes · 12 reposts · 51 bookmarks · 6 replies (as of 2026-12-30) |
 
 ## Prompt
 
