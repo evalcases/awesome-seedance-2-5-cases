@@ -9,7 +9,7 @@ A realistic Harry Potter classroom clip titled Malfoy is Hot Blooded, made with 
 | Model | [Seedance 2.5](../README.md) |
 | Category | [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@AiwithLucas_](https://x.com/AiwithLucas_) |
-| Original post | 45k views · 1.1k likes · 62 reposts · 398 bookmarks · 14 replies (as of 2026-12-29) |
+| Original post | 59k views · 1.4k likes · 70 reposts · 550 bookmarks · 14 replies (as of 2026-12-30) |
 
 ## Output
 
