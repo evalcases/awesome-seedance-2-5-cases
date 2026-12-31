@@ -9,7 +9,7 @@ A Korean action-comedy short follows an oblivious girl whose extraordinary luck 
 | Model | [Seedance 2.5](../README.md) |
 | Category | [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@sophiawithai](https://x.com/sophiawithai) |
-| Original post | 1.2M views · 4.1k likes · 276 reposts · 1.5k bookmarks · 21 replies (as of 2026-12-30) |
+| Original post | 1.8M views · 6.2k likes · 395 reposts · 2.2k bookmarks · 29 replies (as of 2026-12-31) |
 
 ## Prompt
 
