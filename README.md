@@ -21,7 +21,7 @@ Copy-ready prompts verified on evalcases.com — click **Copy full prompt** on a
 - **[Full prompt included] Seedance 2.5 冰原骑兽短片** — Seedance 2.5 · video-fantasy-scifi · [View & copy prompt](https://www.evalcases.com/cases/seedance-2-5-slippery-encounter)
 - **[Full prompt included] Noodle Shop Fight Won with Flip-Flops** — Seedance 2.5 · video-action · [View & copy prompt](https://www.evalcases.com/cases/noodle-flipflop-fight-seedance)
 
-## Cases (135)
+## Cases (136)
 
 <table>
 <tr>
@@ -226,6 +226,7 @@ Copy-ready prompts verified on evalcases.com — click **Copy full prompt** on a
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/aiwithsynthia-seedance-2-5-little-penguin-journey"><img src="assets/thumbs/aiwithsynthia-seedance-2-5-little-penguin-journey.jpg" width="200" alt="Seedance 2.5: The Little Penguin's Journey"></a><br><a href="cases/aiwithsynthia-seedance-2-5-little-penguin-journey.md">Seedance 2.5: The Little Penguin's Journey</a> · 👍 51<br><small>Full prompt included</small></td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/christmas-ski-lift-chase-seedance-2-5"><img src="assets/thumbs/christmas-ski-lift-chase-seedance-2-5.jpg" width="200" alt="Christmas Ski Lift Chase"></a><br><a href="cases/christmas-ski-lift-chase-seedance-2-5.md">Christmas Ski Lift Chase</a> · 👍 57<br><small>Full prompt included</small></td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/subway-station-thriller-seedance"><img src="assets/thumbs/subway-station-thriller-seedance.jpg" width="200" alt="Woman Fights Attackers on a Japanese Subway Platform"></a><br><a href="cases/subway-station-thriller-seedance.md">Woman Fights Attackers on a Japanese Subway Platform</a> · 👍 44<br><small>Full prompt included</small></td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/girl-summons-giant-spirit-against-grim-reaper"><img src="assets/thumbs/girl-summons-giant-spirit-against-grim-reaper.jpg" width="200" alt="Girl Summons a Giant Spirit Against the Grim Reaper"></a><br><a href="cases/girl-summons-giant-spirit-against-grim-reaper.md">Girl Summons a Giant Spirit Against the Grim Reaper</a> · 👍 17<br><small>Full prompt included</small></td>
 </tr>
 </table>
 
