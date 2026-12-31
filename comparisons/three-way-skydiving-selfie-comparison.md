@@ -9,7 +9,7 @@ Three video models generate a skydiving selfie scene from the same prompt.
 | Models | [Seedance 2.5](../README.md) vs [HappyWan Prime](https://github.com/evalcases/awesome-happywan-prime-cases) vs [Muse Video 2](https://github.com/evalcases/awesome-muse-video-2-cases) |
 | Category | [Comparisons](https://www.evalcases.com/categories/comparison), [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@HeyOpenAI](https://x.com/HeyOpenAI) |
-| Original post | 3.8k views · 157 likes · 7 reposts · 16 bookmarks · 3 replies (as of 2026-12-30) |
+| Original post | 3.9k views · 157 likes · 7 reposts · 16 bookmarks · 3 replies (as of 2026-12-31) |
 
 ## Side-by-side output
 
