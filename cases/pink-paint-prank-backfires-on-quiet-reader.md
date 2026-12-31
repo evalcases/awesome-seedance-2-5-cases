@@ -9,7 +9,7 @@ Someone tries to embarrass a quiet girl with pink paint, but the prank backfires
 | Model | [Seedance 2.5](../README.md) |
 | Category | [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@AbelAIx](https://x.com/AbelAIx) |
-| Original post | 5.9k views · 143 likes · 13 reposts · 11 bookmarks · 22 replies (as of 2026-12-30) |
+| Original post | 10k views · 169 likes · 13 reposts · 44 bookmarks · 22 replies (as of 2026-12-31) |
 
 ## Output
 
