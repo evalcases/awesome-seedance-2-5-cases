@@ -9,7 +9,7 @@ A photorealistic fantasy fight in which a dragon warrior battles a colossal demo
 | Model | [Seedance 2.5](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@AetherAi12](https://x.com/AetherAi12) |
-| Original post | 11k views · 112 likes · 9 reposts · 5 bookmarks · 4 replies (as of 2026-12-30) |
+| Original post | 11k views · 112 likes · 9 reposts · 5 bookmarks · 4 replies (as of 2026-12-31) |
 
 ## Prompt
 

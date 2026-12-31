@@ -9,7 +9,7 @@ A fantasy clip titled A Pretty Catch with an elf and a dragon, made with Seedanc
 | Model | [Seedance 2.5](../README.md) |
 | Category | [video-fantasy-scifi](https://www.evalcases.com/categories/video-fantasy-scifi) |
 | Author | [@Dustfinger2077](https://x.com/Dustfinger2077) |
-| Original post | 206k views · 3.7k likes · 191 reposts · 1.2k bookmarks · 62 replies (as of 2026-12-30) |
+| Original post | 215k views · 3.8k likes · 195 reposts · 1.3k bookmarks · 63 replies (as of 2026-12-31) |
 
 ## Output
 
