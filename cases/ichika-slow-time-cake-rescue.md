@@ -9,7 +9,7 @@ A cat-eared character uses shoes that slow time for one second to catch a plate,
 | Model | [Seedance 2.5](../README.md) |
 | Category | [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@szounft](https://x.com/szounft) |
-| Original post | 3.1k views · 67 likes · 4 reposts · 3 bookmarks · 1 replies (as of 2026-12-31) |
+| Original post | 3.1k views · 67 likes · 4 reposts · 3 bookmarks · 1 replies (as of 2027-01-01) |
 
 ## Output
 
