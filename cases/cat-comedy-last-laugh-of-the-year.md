@@ -9,7 +9,7 @@ Two cartoon animals perform a comedy routine on a traditional Japanese stage whi
 | Model | [Seedance 2.5](../README.md) |
 | Category | [video-daily-comedy](https://www.evalcases.com/categories/video-daily-comedy) |
 | Author | [@keshiAIart](https://x.com/keshiAIart) |
-| Original post | 11k views · 669 likes · 103 reposts · 71 bookmarks · 31 replies (as of 2027-01-01) |
+| Original post | 12k views · 714 likes · 106 reposts · 76 bookmarks · 32 replies (as of 2027-01-01) |
 
 ## Output
 
