@@ -9,7 +9,7 @@ A fantasy short titled expectation versus reality, with creature-like figures on
 | Model | [Seedance 2.5](../README.md) |
 | Category | [video-fantasy-scifi](https://www.evalcases.com/categories/video-fantasy-scifi) |
 | Author | [@ezSnippet](https://x.com/ezSnippet) |
-| Original post | 15k views · 76 likes · 5 reposts · 30 bookmarks · 28 replies (as of 2026-12-31) |
+| Original post | 15k views · 76 likes · 5 reposts · 30 bookmarks · 28 replies (as of 2027-01-01) |
 
 ## Output
 
