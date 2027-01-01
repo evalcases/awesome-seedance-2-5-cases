@@ -9,7 +9,7 @@ A Seedance 2.5 comedy in which three pranksters set traps and fall into every on
 | Model | [Seedance 2.5](../README.md) |
 | Category | [video-daily-comedy](https://www.evalcases.com/categories/video-daily-comedy) |
 | Author | [@AiwithSafiya](https://x.com/AiwithSafiya) |
-| Original post | 3.6k views · 50 likes · 4 reposts · 13 bookmarks · 15 replies (as of 2026-12-31) |
+| Original post | 3.7k views · 52 likes · 4 reposts · 13 bookmarks · 15 replies (as of 2027-01-01) |
 
 ## Output
 
