@@ -9,7 +9,7 @@ A girl confronts the Grim Reaper outside a convenience store and summons a giant
 | Model | [Seedance 2.5](../README.md) |
 | Category | [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@ClaraOnAI](https://x.com/ClaraOnAI) |
-| Original post | 5.4k views · 17 likes · 14 reposts · 3 bookmarks · 3 replies (as of 2026-12-31) |
+| Original post | 5.8k views · 84 likes · 19 reposts · 7 bookmarks · 3 replies (as of 2027-01-01) |
 
 ## Prompt
 
