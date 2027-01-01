@@ -9,7 +9,7 @@ A magical competition in a ballroom, where beauty, mystery, and unexpected trans
 | Model | [Seedance 2.5](../README.md) |
 | Category | [video-fantasy-scifi](https://www.evalcases.com/categories/video-fantasy-scifi) |
 | Author | [@claire44](https://x.com/claire44) |
-| Original post | 38k views · 255 likes · 22 reposts · 61 bookmarks · 14 replies (as of 2026-12-31) |
+| Original post | 38k views · 254 likes · 22 reposts · 60 bookmarks · 14 replies (as of 2027-01-01) |
 
 ## Output
 
